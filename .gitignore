@@ -1,1 +1,5 @@
 *.zip
+/mdg-authoring/date-check/*.qea*
+/mdg-authoring/date-check/Images/
+/mdg-authoring/date-check/date-profile.xml
+/docs

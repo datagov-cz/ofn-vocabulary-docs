@@ -3,7 +3,7 @@
 )
 
 $ErrorActionPreference = 'Stop'
-$mdgPath = Join-Path $PSScriptRoot '..\slovníkyMDG-datasets.xml'
+$mdgPath = Join-Path $PSScriptRoot '..\mdg\slovníkyMDG-datasets.xml'
 $basePath = 'C:\Program Files\Sparx Systems\EA\EABase.qea'
 
 if (-not (Test-Path $ProjectPath)) {
@@ -119,6 +119,9 @@ try {
 
     $profileElements = @{}
     $enumerations = @{}
+    $dateType = Add-Element $umlPackage $umlDiagram 'DateProperty' '' '' 'Type=Date;' 1600 50
+    $dateType.Type = 'DataType'
+    Save-EA $dateType 'DateProperty datatype'
     $stereotypes = $mdg.SelectNodes('/MDG.Technology/UMLProfiles/UMLProfile/Content/Stereotypes/Stereotype')
     for ($i = 0; $i -lt $stereotypes.Count; $i++) {
         $definition = $stereotypes[$i]
@@ -150,6 +153,10 @@ try {
                 }
                 $tagType = $enumerations[$values].Name
                 $classifierId = $enumerations[$values].ElementID
+            }
+            elseif ($tag.GetAttribute('type') -eq 'DateProperty') {
+                $tagType = 'DateProperty'
+                $classifierId = $dateType.ElementID
             }
             Add-Attribute $element $tagName $tagType $tag.GetAttribute('default') $tag.GetAttribute('description') $classifierId
         }

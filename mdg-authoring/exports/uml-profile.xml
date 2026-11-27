@@ -8,9 +8,16 @@
 					<Apply type="Package"/>
 				</AppliesTo>
 				<TaggedValues>
-					<Tag name="adresa LKD" type="String" description="Povinné absolutní https:// IRI jmenného prostoru pro datové sady a pojmy." unit="" values="" default=""/>
 					<Tag name="adresa lokálního katalogu dat, ve kterém bude slovník registrován" type="String" description="" unit="" values="" default=""/>
 					<Tag name="popis slovníku" type="String" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="rozhraniPackage" notes="">
+				<AppliesTo>
+					<Apply type="Package"/>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="adresa LKD" type="String" description="Povinné absolutní https:// IRI jmenného prostoru pro datové sady a pojmy." unit="" values="" default=""/>
 				</TaggedValues>
 			</Stereotype>
 			<Stereotype name="typObjektu" alias="Typ objektu" metatype="Typ objektu" notes="">
@@ -87,6 +94,12 @@
 					<Tag name="3. rpp - je pojem veřejný?" type="enumeration" description="" unit="" values="Ano,Ne" default=""/>
 					<Tag name="3. rpp - ustanovení dokládající neveřejnost pojmu" type="String" description="" unit="" values="" default=""/>
 					<Tag name="identifikátor" type="String" description="" unit="" values="" default=""/>
+				<Tag name="4. 360/2023 - typ obsahu údaje" type="enumeration" description="" unit="" values="Identifikační,Evidenční,Statistické" default="" />
+
+				<Tag name="4. 360/2023 - způsob sdílení údaje" type="enumeration" description="" unit="" values="Veřejně přístupné,Poskytované na žádost,Zpřístupňované pro výkon agendy,Nesdílené" default="" />
+
+				<Tag name="4. 360/2023 - způsob získání údaje" type="enumeration" description="" unit="" values="Základních registrů,Jiných agend,Vlastní,Provozní" default="" />
+
 				</TaggedValues>
 			</Stereotype>
 			<Stereotype name="datovaSada" alias="Datová sada" metatype="Datová sada" notes="">
@@ -94,8 +107,8 @@
 					<Apply type="Class"/>
 				</AppliesTo>
 				<TaggedValues>
-					<Tag name="časové pokrytí - konec" type="String" description="" unit="" values="" default=""/>
-					<Tag name="časové pokrytí - začátek" type="String" description="" unit="" values="" default=""/>
+					<Tag name="časové pokrytí - konec" type="DateProperty" description="" unit="" values="" default=""/>
+					<Tag name="časové pokrytí - začátek" type="DateProperty" description="" unit="" values="" default=""/>
 					<Tag name="dokumentace" type="String" description="" unit="" values="" default=""/>
 					<Tag name="je zahrnuta v isvs" type="String" description="" unit="" values="" default=""/>
 					<Tag name="klíčové slovo" type="String" description="" unit="" values="" default=""/>
@@ -131,9 +144,9 @@
 					<Tag name="typ média" type="String" description="" unit="" values="" default=""/>
 					<Tag name="typ média balíčku" type="String" description="" unit="" values="" default=""/>
 					<Tag name="typ média komprese" type="String" description="" unit="" values="" default=""/>
-					<Tag name="typ obsahu sdílených údajů" type="String" description="Více hodnot oddělte středníkem; možnosti: Identifikační,Evidenční,Statistické" unit="" values="" default=""/>
-					<Tag name="způsob sdílení údajů" type="enumeration" description="" unit="" values="Veřejně přístupné,Poskytované na žádost,Zpřístupňované pro výkon agendy,Nesdílené" default=""/>
-					<Tag name="způsob získání sdílených údajů" type="String" description="Více hodnot oddělte středníkem; možnosti: Základních registrů,Jiných agend,Vlastní,Provozní" unit="" values="" default=""/>
+					<Tag name="4. 360/2023 - typ obsahu údaje" type="enumeration" description="" unit="" values="Identifikační,Evidenční,Statistické" default=""/>
+					<Tag name="4. 360/2023 - způsob sdílení údaje" type="enumeration" description="" unit="" values="Veřejně přístupné,Poskytované na žádost,Zpřístupňované pro výkon agendy,Nesdílené" default=""/>
+					<Tag name="4. 360/2023 - způsob získání údaje" type="enumeration" description="" unit="" values="Základních registrů,Jiných agend,Vlastní,Provozní" default=""/>
 				</TaggedValues>
 			</Stereotype>
 			<Stereotype name="distribuceDatovaSluzba" alias="Distribuce – datová služba" metatype="Distribuce – datová služba" notes="">
@@ -154,30 +167,30 @@
 					<Tag name="přístupová služba - přístupový bod" type="String" description="" unit="" values="" default=""/>
 					<Tag name="přístupová služba - specifikace" type="String" description="" unit="" values="" default=""/>
 					<Tag name="přístupové url" type="String" description="" unit="" values="" default=""/>
-					<Tag name="typ obsahu sdílených údajů" type="String" description="Více hodnot oddělte středníkem; možnosti: Identifikační,Evidenční,Statistické" unit="" values="" default=""/>
-					<Tag name="způsob sdílení údajů" type="enumeration" description="" unit="" values="Veřejně přístupné,Poskytované na žádost,Zpřístupňované pro výkon agendy,Nesdílené" default=""/>
-					<Tag name="způsob získání sdílených údajů" type="String" description="Více hodnot oddělte středníkem; možnosti: Základních registrů,Jiných agend,Vlastní,Provozní" unit="" values="" default=""/>
+					<Tag name="4. 360/2023 - typ obsahu údaje" type="enumeration" description="" unit="" values="Identifikační,Evidenční,Statistické" default=""/>
+					<Tag name="4. 360/2023 - způsob sdílení údaje" type="enumeration" description="" unit="" values="Veřejně přístupné,Poskytované na žádost,Zpřístupňované pro výkon agendy,Nesdílené" default=""/>
+					<Tag name="4. 360/2023 - způsob získání údaje" type="enumeration" description="" unit="" values="Základních registrů,Jiných agend,Vlastní,Provozní" default=""/>
 				</TaggedValues>
 			</Stereotype>
-			<Stereotype name="vazbaDatoveSadyDistribuce" alias="má distribuci" metatype="má distribuci" notes="Propojuje datovou sadu s distribucí.">
+			<Stereotype name="zpristupneniDatoveSady" alias="má distribuci" metatype="má distribuci" notes="Propojuje datovou sadu s distribucí.">
 				<AppliesTo>
 					<Apply type="Association"/>
 				</AppliesTo>
 			</Stereotype>
-			<Stereotype name="sdileniUdaju" alias="týká se pojmu" metatype="týká se pojmu" notes="Asociace datové sady a pojmu; všechny tři hodnoty jsou nutné pro výstup sdílí_údaj.">
+			<Stereotype name="tykaSePojmu" alias="týká se pojmu" metatype="týká se pojmu" notes="Asociace datové sady a pojmu; všechny tři hodnoty jsou nutné pro výstup sdílí_údaj.">
 				<AppliesTo>
 					<Apply type="Association"/>
 				</AppliesTo>
 				<TaggedValues>
-					<Tag name="typ obsahu sdílených údajů" type="enumeration" description="" unit="" values="Identifikační,Evidenční,Statistické" default=""/>
-					<Tag name="způsob sdílení údajů" type="enumeration" description="" unit="" values="Veřejně přístupné,Poskytované na žádost,Zpřístupňované pro výkon agendy,Nesdílené" default=""/>
-					<Tag name="způsob získání sdílených údajů" type="enumeration" description="" unit="" values="Základních registrů,Jiných agend,Vlastní,Provozní" default=""/>
+					<Tag name="4. 360/2023 - typ obsahu údaje" type="enumeration" description="" unit="" values="Identifikační,Evidenční,Statistické" default=""/>
+					<Tag name="4. 360/2023 - způsob sdílení údaje" type="enumeration" description="" unit="" values="Veřejně přístupné,Poskytované na žádost,Zpřístupňované pro výkon agendy,Nesdílené" default=""/>
+					<Tag name="4. 360/2023 - způsob získání údaje" type="enumeration" description="" unit="" values="Základních registrů,Jiných agend,Vlastní,Provozní" default=""/>
 				</TaggedValues>
 			</Stereotype>
 		</Stereotypes>
-		<TaggedValueTypes/>
+		<TaggedValueTypes><TaggedValueType property="DateProperty" description="" notes="Type=Date;"/></TaggedValueTypes>
 		<ViewDefinitions/>
 		<Metamodel/>
-		<QuickLink data="Class,typObjektu,Class,typSubjektu,,,,Association,typVztahu,directed,Typ vztahu,,TRUE,,,TRUE,,0,,,,,&#xA;Class,typObjektu,,,,Class,typSubjektu,Association,typVztahu,directed,,Typ vztahu → Typ subjektu,TRUE,TRUE,,TRUE,,0,,,,,&#xA;Class,typObjektu,Class,typObjektu,,,,Association,typVztahu,directed,Typ vztahu,,TRUE,,,TRUE,,0,,,,,&#xA;Class,typObjektu,,,,Class,typObjektu,Association,typVztahu,directed,,Typ vztahu → Typ objektu,TRUE,TRUE,,TRUE,,0,,,,,&#xA;Class,typSubjektu,Class,typSubjektu,,,,Association,typVztahu,directed,Typ vztahu,,TRUE,,,TRUE,,0,,,,,&#xA;Class,typSubjektu,,,,Class,typSubjektu,Association,typVztahu,directed,,Typ vztahu → Typ subjektu,TRUE,TRUE,,TRUE,,0,,,,,&#xA;Class,typSubjektu,Class,typObjektu,,,,Association,typVztahu,directed,Typ vztahu,,TRUE,,,TRUE,,0,,,,,&#xA;Class,typSubjektu,,,,Class,typObjektu,Association,typVztahu,directed,,Typ vztahu → Typ objektu,TRUE,TRUE,,TRUE,,0,,,,,&#xA;Class,typVlastnosti,Class,typSubjektu,,,,Composition,,to,je vlastností,,TRUE,,,TRUE,,0,,,,,&#xA;Class,typVlastnosti,,,,Class,typSubjektu,Composition,,to,,je vlastností → Typ subjektu,TRUE,TRUE,,TRUE,,0,,,,,&#xA;Class,typVlastnosti,Class,typObjektu,,,,Composition,,to,je vlastností,,TRUE,,,TRUE,,0,,,,,&#xA;Class,typVlastnosti,,,,Class,typObjektu,Composition,,to,,je vlastností → Typ objektu,TRUE,TRUE,,TRUE,,0,,,,,&#xA;Class,typObjektu,Class,typObjektu,,,,Generalization,,to,má nadřazený pojem,,TRUE,,,TRUE,,0,,,,,&#xA;Class,typObjektu,,,,Class,typObjektu,Generalization,,to,,má nadřazený pojem → Typ objektu,TRUE,TRUE,,TRUE,,0,,,,,&#xA;Class,typVlastnosti,Class,typVlastnosti,,,,Generalization,,to,má nadřazený pojem,,TRUE,,,TRUE,,0,,,,,&#xA;Class,typVlastnosti,,,,Class,typVlastnosti,Generalization,,to,,má nadřazený pojem → Typ vlastnosti,TRUE,TRUE,,TRUE,,0,,,,,&#xA;Class,typSubjektu,Class,typSubjektu,,,,Generalization,,to,má nadřazený pojem,,TRUE,,,TRUE,,0,,,,,&#xA;Class,typSubjektu,,,,Class,typSubjektu,Generalization,,to,,má nadřazený pojem → Typ subjektu,TRUE,TRUE,,TRUE,,0,,,,,&#xA;Class,datovaSada,Class,distribuceSouborKeStazeni,,,,Association,vazbaDatoveSadyDistribuce,directed,má distribuci,,TRUE,,,TRUE,,0,,,,,&#xA;Class,datovaSada,,,,Class,distribuceSouborKeStazeni,Association,vazbaDatoveSadyDistribuce,directed,,má distribuci → Distribuce – soubor ke stažení,TRUE,TRUE,,TRUE,,0,,,,,&#xA;Class,datovaSada,Class,distribuceDatovaSluzba,,,,Association,vazbaDatoveSadyDistribuce,directed,má distribuci,,TRUE,,,TRUE,,0,,,,,&#xA;Class,datovaSada,,,,Class,distribuceDatovaSluzba,Association,vazbaDatoveSadyDistribuce,directed,,má distribuci → Distribuce – datová služba,TRUE,TRUE,,TRUE,,0,,,,,&#xA;Class,datovaSada,Class,typSubjektu,,,,Association,sdileniUdaju,directed,týká se pojmu,,TRUE,,,TRUE,,0,,,,,&#xA;Class,datovaSada,,,,Class,typSubjektu,Association,sdileniUdaju,directed,,týká se pojmu → Typ subjektu,TRUE,TRUE,,TRUE,,0,,,,,&#xA;Class,datovaSada,Class,typObjektu,,,,Association,sdileniUdaju,directed,týká se pojmu,,TRUE,,,TRUE,,0,,,,,&#xA;Class,datovaSada,,,,Class,typObjektu,Association,sdileniUdaju,directed,,týká se pojmu → Typ objektu,TRUE,TRUE,,TRUE,,0,,,,,&#xA;Class,datovaSada,Class,typVlastnosti,,,,Association,sdileniUdaju,directed,týká se pojmu,,TRUE,,,TRUE,,0,,,,,&#xA;Class,datovaSada,,,,Class,typVlastnosti,Association,sdileniUdaju,directed,,týká se pojmu → Typ vlastnosti,TRUE,TRUE,,TRUE,,0,,,,,&#xA;"/>
+		<QuickLink data="Class,typObjektu,Class,typSubjektu,,,,Association,typVztahu,directed,Typ vztahu,,TRUE,,,TRUE,,0,,,,,&#xA;Class,typObjektu,,,,Class,typSubjektu,Association,typVztahu,directed,,Typ vztahu → Typ subjektu,TRUE,TRUE,,TRUE,,0,,,,,&#xA;Class,typObjektu,Class,typObjektu,,,,Association,typVztahu,directed,Typ vztahu,,TRUE,,,TRUE,,0,,,,,&#xA;Class,typObjektu,,,,Class,typObjektu,Association,typVztahu,directed,,Typ vztahu → Typ objektu,TRUE,TRUE,,TRUE,,0,,,,,&#xA;Class,typSubjektu,Class,typSubjektu,,,,Association,typVztahu,directed,Typ vztahu,,TRUE,,,TRUE,,0,,,,,&#xA;Class,typSubjektu,,,,Class,typSubjektu,Association,typVztahu,directed,,Typ vztahu → Typ subjektu,TRUE,TRUE,,TRUE,,0,,,,,&#xA;Class,typSubjektu,Class,typObjektu,,,,Association,typVztahu,directed,Typ vztahu,,TRUE,,,TRUE,,0,,,,,&#xA;Class,typSubjektu,,,,Class,typObjektu,Association,typVztahu,directed,,Typ vztahu → Typ objektu,TRUE,TRUE,,TRUE,,0,,,,,&#xA;Class,typVlastnosti,Class,typSubjektu,,,,Composition,,to,je vlastností,,TRUE,,,TRUE,,0,,,,,&#xA;Class,typVlastnosti,,,,Class,typSubjektu,Composition,,to,,je vlastností → Typ subjektu,TRUE,TRUE,,TRUE,,0,,,,,&#xA;Class,typVlastnosti,Class,typObjektu,,,,Composition,,to,je vlastností,,TRUE,,,TRUE,,0,,,,,&#xA;Class,typVlastnosti,,,,Class,typObjektu,Composition,,to,,je vlastností → Typ objektu,TRUE,TRUE,,TRUE,,0,,,,,&#xA;Class,typObjektu,Class,typObjektu,,,,Generalization,,to,má nadřazený pojem,,TRUE,,,TRUE,,0,,,,,&#xA;Class,typObjektu,,,,Class,typObjektu,Generalization,,to,,má nadřazený pojem → Typ objektu,TRUE,TRUE,,TRUE,,0,,,,,&#xA;Class,typVlastnosti,Class,typVlastnosti,,,,Generalization,,to,má nadřazený pojem,,TRUE,,,TRUE,,0,,,,,&#xA;Class,typVlastnosti,,,,Class,typVlastnosti,Generalization,,to,,má nadřazený pojem → Typ vlastnosti,TRUE,TRUE,,TRUE,,0,,,,,&#xA;Class,typSubjektu,Class,typSubjektu,,,,Generalization,,to,má nadřazený pojem,,TRUE,,,TRUE,,0,,,,,&#xA;Class,typSubjektu,,,,Class,typSubjektu,Generalization,,to,,má nadřazený pojem → Typ subjektu,TRUE,TRUE,,TRUE,,0,,,,,&#xA;Class,datovaSada,Class,distribuceSouborKeStazeni,,,,Association,zpristupneniDatoveSady,undirected,má distribuci,,TRUE,,,TRUE,,0,,,,,&#xA;Class,datovaSada,,,,Class,distribuceSouborKeStazeni,Association,zpristupneniDatoveSady,undirected,,má distribuci → Distribuce – soubor ke stažení,TRUE,TRUE,,TRUE,,0,,,,,&#xA;Class,datovaSada,Class,distribuceDatovaSluzba,,,,Association,zpristupneniDatoveSady,undirected,má distribuci,,TRUE,,,TRUE,,0,,,,,&#xA;Class,datovaSada,,,,Class,distribuceDatovaSluzba,Association,zpristupneniDatoveSady,undirected,,má distribuci → Distribuce – datová služba,TRUE,TRUE,,TRUE,,0,,,,,&#xA;Class,datovaSada,Class,typSubjektu,,,,Association,tykaSePojmu,undirected,týká se pojmu,,TRUE,,,TRUE,,0,,,,,&#xA;Class,datovaSada,,,,Class,typSubjektu,Association,tykaSePojmu,undirected,,týká se pojmu → Typ subjektu,TRUE,TRUE,,TRUE,,0,,,,,&#xA;Class,datovaSada,Class,typObjektu,,,,Association,tykaSePojmu,undirected,týká se pojmu,,TRUE,,,TRUE,,0,,,,,&#xA;Class,datovaSada,,,,Class,typObjektu,Association,tykaSePojmu,undirected,,týká se pojmu → Typ objektu,TRUE,TRUE,,TRUE,,0,,,,,&#xA;Class,datovaSada,Class,typVlastnosti,,,,Association,tykaSePojmu,undirected,týká se pojmu,,TRUE,,,TRUE,,0,,,,,&#xA;Class,datovaSada,,,,Class,typVlastnosti,Association,tykaSePojmu,undirected,,týká se pojmu → Typ vlastnosti,TRUE,TRUE,,TRUE,,0,,,,,&#xA;"/>
 	</Content>
 </UMLProfile>

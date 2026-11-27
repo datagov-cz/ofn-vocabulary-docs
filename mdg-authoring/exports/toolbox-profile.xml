@@ -8,6 +8,8 @@
 					<Apply type="ToolboxPage"/>
 				</AppliesTo>
 				<TaggedValues>
+					<Tag name="Slovníky::slovnikyPackage(UML::Package)" type="String" description="" unit="" values="" default="Slovník"/>
+					<Tag name="Slovníky::rozhraniPackage(UML::Package)" type="String" description="" unit="" values="" default="Rozhraní"/>
 					<Tag name="Slovníky::typObjektu(UML::Class)" type="String" description="" unit="" values="" default="Typ objektu"/>
 					<Tag name="Slovníky::typSubjektu(UML::Class)" type="String" description="" unit="" values="" default="Typ subjektu"/>
 					<Tag name="Slovníky::typVlastnosti(UML::Class)" type="String" description="" unit="" values="" default="Typ vlastnosti"/>
@@ -24,8 +26,8 @@
 					<Tag name="Slovníky::datovaSada(UML::Class)" type="String" description="" unit="" values="" default="Datová sada"/>
 					<Tag name="Slovníky::distribuceDatovaSluzba(UML::Class)" type="String" description="" unit="" values="" default="Distribuce – datová služba"/>
 					<Tag name="Slovníky::distribuceSouborKeStazeni(UML::Class)" type="String" description="" unit="" values="" default="Distribuce – soubor ke stažení"/>
-					<Tag name="Slovníky::sdileniUdaju(UML::Association)" type="String" description="" unit="" values="" default="týká se pojmu"/>
-					<Tag name="Slovníky::vazbaDatoveSadyDistribuce(UML::Association)" type="String" description="" unit="" values="" default="má distribuci"/>
+					<Tag name="Slovníky::tykaSePojmu(UML::Association)" type="String" description="" unit="" values="" default="týká se pojmu"/>
+					<Tag name="Slovníky::zpristupneniDatoveSady(UML::Association)" type="String" description="" unit="" values="" default="má distribuci"/>
 				</TaggedValues>
 			</Stereotype>
 		</Stereotypes>

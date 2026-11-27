@@ -1,4 +1,4 @@
-"""Add the real model template to an EA-generated MDG and package its files."""
+"""Add the configured model templates to an EA-generated MDG and package their files."""
 
 import argparse
 from pathlib import Path
@@ -8,8 +8,6 @@ import xml.etree.ElementTree as ET
 
 HERE = Path(__file__).resolve().parent
 REFERENCE_MDG = HERE.parent / "mdg" / "slovníkyMDG-datasets.xml"
-PATTERN = HERE.parent / "mdg" / "slovníkyPattern.xml"
-PATTERN_DESCRIPTION = PATTERN.with_suffix(".rtf")
 
 
 def finalize(mdg_path: Path) -> None:
@@ -18,15 +16,20 @@ def finalize(mdg_path: Path) -> None:
         raise ValueError(f"MDG file does not exist: {mdg_path}")
 
     source_root = ET.parse(REFERENCE_MDG).getroot()
-    template = source_root.find("./ModelTemplates/Model")
-    if template is None or template.get("name") == "Template Name":
-        raise ValueError("The reference MDG has no configured model template")
-    location = template.get("location")
-    if not location or Path(location).name != location:
-        raise ValueError("The template location must be a filename beside the MDG")
-    ET.parse(PATTERN)
-    if not PATTERN_DESCRIPTION.is_file():
-        raise ValueError(f"Pattern description does not exist: {PATTERN_DESCRIPTION}")
+    templates = source_root.find("ModelTemplates")
+    if templates is None or not templates.findall("Model"):
+        raise ValueError("The reference MDG has no configured model templates")
+    files = []
+    for template in templates.findall("Model"):
+        location = template.get("location")
+        if not location or Path(location).name != location or Path(location).suffix != ".xml":
+            raise ValueError("The template location must be an XML filename beside the MDG")
+        pattern = REFERENCE_MDG.parent / location
+        description = pattern.with_suffix(".rtf")
+        ET.parse(pattern)
+        if not description.is_file():
+            raise ValueError(f"Pattern description does not exist: {description}")
+        files.extend((pattern, description))
 
     tree = ET.parse(mdg_path)
     root = tree.getroot()
@@ -34,21 +37,16 @@ def finalize(mdg_path: Path) -> None:
         raise ValueError("Expected an MDG.Technology XML file")
     for old in root.findall("ModelTemplates"):
         root.remove(old)
-    templates = ET.SubElement(root, "ModelTemplates")
-    ET.SubElement(templates, "Model", template.attrib)
+    root.append(templates)
 
-    # Write only after all inputs have been checked. EA resolves this pattern
-    # from the MDG folder when the files are installed together.
+    # EA resolves patterns and descriptions beside the installed MDG.
+    for source in files:
+        destination = mdg_path.parent / source.name
+        if source.resolve() != destination.resolve():
+            shutil.copy2(source, destination)
+        print(f"Packaged: {destination}")
     tree.write(mdg_path, encoding="utf-8", xml_declaration=True)
-    destination = mdg_path.parent / location
-    if PATTERN.resolve() != destination.resolve():
-        shutil.copy2(PATTERN, destination)
-    description_destination = destination.with_suffix(".rtf")
-    if PATTERN_DESCRIPTION.resolve() != description_destination.resolve():
-        shutil.copy2(PATTERN_DESCRIPTION, description_destination)
-    print(f"Packaged {template.get('name')} in {mdg_path}")
-    print(f"Pattern: {destination}")
-    print(f"Description: {description_destination}")
+    print(f"Updated: {mdg_path}")
 
 
 if __name__ == "__main__":

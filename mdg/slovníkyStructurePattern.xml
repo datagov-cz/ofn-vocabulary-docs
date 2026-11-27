@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmi:XMI xmlns:Slovníky="http://www.sparxsystems.com/profiles/Slovníky/1.1.0" xmlns:uml="http://schema.omg.org/spec/UML/2.1" xmlns:xmi="http://schema.omg.org/spec/XMI/2.1" xmi:version="2.1">
+	<xmi:Documentation exporter="Enterprise Architect" exporterVersion="6.5" exporterID="1712"/>
+	<uml:Model xmi:type="uml:Model" name="EA_Model" visibility="public">
+		<packagedElement xmi:type="uml:Package" xmi:id="EAPK_A19C853B_DA6F_482A_8C4E_AA0B92187774" name="Model slovníku a rozhraní" visibility="public">
+			<packagedElement xmi:type="uml:Package" xmi:id="EAPK_4DB75751_4919_4867_B447_F859253B0050" name="Slovník" visibility="public"/>
+			<packagedElement xmi:type="uml:Package" xmi:id="EAPK_5B522C80_0364_471A_8D4B_212675DC9540" name="Rozhraní" visibility="public"/>
+		</packagedElement>
+	</uml:Model>
+	<Slovníky:slovnikyPackage base_Package="EAPK_4DB75751_4919_4867_B447_F859253B0050"/>
+	<Slovníky:rozhraniPackage base_Package="EAPK_5B522C80_0364_471A_8D4B_212675DC9540"/>
+	<xmi:Extension extender="Enterprise Architect" extenderID="6.5">
+		<elements>
+			<element xmi:idref="EAPK_A19C853B_DA6F_482A_8C4E_AA0B92187774" xmi:type="uml:Package" name="Model slovníku a rozhraní" scope="public">
+				<model package2="EAID_A19C853B_DA6F_482A_8C4E_AA0B92187774" tpos="0" ea_localid="1" ea_eleType="package"/>
+				<properties isSpecification="false" sType="Package" nType="0" scope="public"/>
+				<packageproperties version="1.0" tpos="0"/>
+			</element>
+			<element xmi:idref="EAPK_4DB75751_4919_4867_B447_F859253B0050" xmi:type="uml:Package" name="Slovník" scope="public">
+				<model package2="EAID_4DB75751_4919_4867_B447_F859253B0050" package="EAPK_A19C853B_DA6F_482A_8C4E_AA0B92187774" tpos="0" ea_localid="2" ea_eleType="package"/>
+				<properties isSpecification="false" sType="Package" nType="0" scope="public" stereotype="slovnikyPackage"/>
+				<xrefs value="$XREFPROP=$XID={69F2DACB-7CBB-42EA-9A85-55CD0D837353}$XID;$NAM=Stereotypes$NAM;$TYP=element property$TYP;$PAR=0$PAR;$DES=@STEREO;Name=slovnikyPackage;FQName=Slovníky::slovnikyPackage;@ENDSTEREO;$DES;$CLT={4DB75751-4919-4867-B447-F859253B0050}$CLT;$ENDXREF;"/>
+				<packageproperties version="1.0" tpos="0"/>
+			</element>
+			<element xmi:idref="EAPK_5B522C80_0364_471A_8D4B_212675DC9540" xmi:type="uml:Package" name="Rozhraní" scope="public">
+				<model package2="EAID_5B522C80_0364_471A_8D4B_212675DC9540" package="EAPK_A19C853B_DA6F_482A_8C4E_AA0B92187774" tpos="1" ea_localid="3" ea_eleType="package"/>
+				<properties isSpecification="false" sType="Package" nType="0" scope="public" stereotype="rozhraniPackage"/>
+				<xrefs value="$XREFPROP=$XID={D598BFBC-BC64-42A7-84D1-AAD9A76064ED}$XID;$NAM=Stereotypes$NAM;$TYP=element property$TYP;$PAR=0$PAR;$DES=@STEREO;Name=rozhraniPackage;FQName=Slovníky::rozhraniPackage;@ENDSTEREO;$DES;$CLT={5B522C80-0364-471A-8D4B-212675DC9540}$CLT;$ENDXREF;"/>
+				<packageproperties version="1.0" tpos="1"/>
+			</element>
+		</elements>
+		<diagrams>
+			<diagram xmi:id="EAID_CC519662_6D09_415F_A6ED_416E98400C09">
+				<model package="EAPK_4DB75751_4919_4867_B447_F859253B0050" localID="1" owner="EAPK_4DB75751_4919_4867_B447_F859253B0050"/>
+				<properties name="Slovník" type="Logical"/>
+				<style2 value="MDGDgm=Slovníky::Slovníky;"/>
+				<elements/>
+			</diagram>
+			<diagram xmi:id="EAID_57942536_60DB_4F03_AC5D_6B6D93AA046B">
+				<model package="EAPK_5B522C80_0364_471A_8D4B_212675DC9540" localID="2" owner="EAPK_5B522C80_0364_471A_8D4B_212675DC9540"/>
+				<properties name="Rozhraní" type="Logical"/>
+				<style2 value="MDGDgm=Slovníky::Slovníky;"/>
+				<elements/>
+			</diagram>
+		</diagrams>
+	</xmi:Extension>
+</xmi:XMI>

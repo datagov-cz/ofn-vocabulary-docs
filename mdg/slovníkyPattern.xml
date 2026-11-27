@@ -1,151 +1,156 @@
-<?xml  version='1.0' encoding='utf-8' ?>
-<xmi:XMI xmlns:xmi="http://schema.omg.org/spec/XMI/2.1" xmi:version="2.1" xmlns:uml="http://schema.omg.org/spec/UML/2.1" xmlns:Slovníky="http://www.sparxsystems.com/profiles/Slovníky/1.1.0">
+<?xml version='1.0' encoding='utf-8'?>
+<xmi:XMI xmlns:Slovníky="http://www.sparxsystems.com/profiles/Slovníky/1.1.0" xmlns:ns3="http://schema.omg.org/spec/UML/2.1/" xmlns:uml="http://schema.omg.org/spec/UML/2.1" xmlns:xmi="http://schema.omg.org/spec/XMI/2.1" xmi:version="2.1">
 	<xmi:Documentation exporter="Enterprise Architect" exporterVersion="6.5" exporterID="1712"/>
 	<uml:Model xmi:type="uml:Model" name="EA_Model" visibility="public">
-		<packagedElement xmi:type="uml:Package" xmi:id="EAPK_842AFC0C_7020_E3B8_952D_7A5247F840C6" name="Příkladový slovník z metodiky popisu dat" visibility="public">
-			<packagedElement xmi:type="uml:Class" xmi:id="EAID_97BD9428_9838_568E_B9E1_CCF26D28EC5A" name="Adresa" visibility="public"/>
-			<packagedElement xmi:type="uml:Association" xmi:id="EAID_BE7F3FD6_884F_5E14_A0FD_E13E818DA6EA" name="sídlí na adrese" visibility="public">
-				<memberEnd xmi:idref="EAID_dst7F3FD6_884F_5E14_A0FD_E13E818DA6EA"/>
-				<memberEnd xmi:idref="EAID_src7F3FD6_884F_5E14_A0FD_E13E818DA6EA"/>
-				<ownedEnd xmi:type="uml:Property" xmi:id="EAID_src7F3FD6_884F_5E14_A0FD_E13E818DA6EA" visibility="public" association="EAID_BE7F3FD6_884F_5E14_A0FD_E13E818DA6EA" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
-					<type xmi:idref="EAID_8A6F1E76_C02D_E21C_ABF6_A2B1A84316B6"/>
-				</ownedEnd>
+		<packagedElement xmi:type="uml:Package" xmi:id="EAPK_9E282B45_D2F2_4C8B_9B97_656060C2E401" name="Příkladový model slovníku a rozhraní" visibility="public">
+			<packagedElement xmi:type="uml:Package" xmi:id="EAPK_842AFC0C_7020_E3B8_952D_7A5247F840C6" name="Příkladový slovník z metodiky popisu dat" visibility="public">
+				<packagedElement xmi:type="uml:Class" xmi:id="EAID_97BD9428_9838_568E_B9E1_CCF26D28EC5A" name="Adresa" visibility="public"/>
+				<packagedElement xmi:type="uml:Association" xmi:id="EAID_BE7F3FD6_884F_5E14_A0FD_E13E818DA6EA" name="sídlí na adrese" visibility="public">
+					<memberEnd xmi:idref="EAID_dst7F3FD6_884F_5E14_A0FD_E13E818DA6EA"/>
+					<memberEnd xmi:idref="EAID_src7F3FD6_884F_5E14_A0FD_E13E818DA6EA"/>
+					<ownedEnd xmi:type="uml:Property" xmi:id="EAID_src7F3FD6_884F_5E14_A0FD_E13E818DA6EA" visibility="public" association="EAID_BE7F3FD6_884F_5E14_A0FD_E13E818DA6EA" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+						<type xmi:idref="EAID_8A6F1E76_C02D_E21C_ABF6_A2B1A84316B6"/>
+					</ownedEnd>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Class" xmi:id="EAID_8DA38A87_2365_CD71_A089_0C8E95A84DA5" name="Jméno držitele řidičského průkazu" visibility="public">
+					<ownedAttribute xmi:type="uml:Property" xmi:id="EAID_dst28B60A_CAE5_6BFC_A026_C164A98B4DD6" visibility="public" association="EAID_8328B60A_CAE5_6BFC_A026_C164A98B4DD6" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+						<type xmi:idref="EAID_89DEDEE3_EE64_509D_BBDF_9A7E04C4F437"/>
+					</ownedAttribute>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Association" xmi:id="EAID_8328B60A_CAE5_6BFC_A026_C164A98B4DD6" visibility="public">
+					<memberEnd xmi:idref="EAID_dst28B60A_CAE5_6BFC_A026_C164A98B4DD6"/>
+					<memberEnd xmi:idref="EAID_src28B60A_CAE5_6BFC_A026_C164A98B4DD6"/>
+					<ownedEnd xmi:type="uml:Property" xmi:id="EAID_src28B60A_CAE5_6BFC_A026_C164A98B4DD6" visibility="public" association="EAID_8328B60A_CAE5_6BFC_A026_C164A98B4DD6" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="composite">
+						<type xmi:idref="EAID_8DA38A87_2365_CD71_A089_0C8E95A84DA5"/>
+					</ownedEnd>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Class" xmi:id="EAID_B651C3DA_B1FB_97AB_95F5_0A8CFA4A5BF7" name="Název obecního úřadu obce s rozšířenou působností" visibility="public">
+					<ownedAttribute xmi:type="uml:Property" xmi:id="EAID_dst939D82_5D78_95DD_AFCA_683ADBD44427" visibility="public" association="EAID_98939D82_5D78_95DD_AFCA_683ADBD44427" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+						<type xmi:idref="EAID_8A6F1E76_C02D_E21C_ABF6_A2B1A84316B6"/>
+					</ownedAttribute>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Association" xmi:id="EAID_98939D82_5D78_95DD_AFCA_683ADBD44427" visibility="public">
+					<memberEnd xmi:idref="EAID_dst939D82_5D78_95DD_AFCA_683ADBD44427"/>
+					<memberEnd xmi:idref="EAID_src939D82_5D78_95DD_AFCA_683ADBD44427"/>
+					<ownedEnd xmi:type="uml:Property" xmi:id="EAID_src939D82_5D78_95DD_AFCA_683ADBD44427" visibility="public" association="EAID_98939D82_5D78_95DD_AFCA_683ADBD44427" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="composite">
+						<type xmi:idref="EAID_B651C3DA_B1FB_97AB_95F5_0A8CFA4A5BF7"/>
+					</ownedEnd>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Class" xmi:id="EAID_62EF5F8B_A74F_43a7_AD8F_937C632E08EA" name="Obec s rozšířenou působností" visibility="public"/>
+				<packagedElement xmi:type="uml:Association" xmi:id="EAID_13EBB52E_25D3_45cf_8F4C_A106E11D121B" name="slouží obci s rozšířenou působností" visibility="public">
+					<memberEnd xmi:idref="EAID_dstEBB52E_25D3_45cf_8F4C_A106E11D121B"/>
+					<memberEnd xmi:idref="EAID_srcEBB52E_25D3_45cf_8F4C_A106E11D121B"/>
+					<ownedEnd xmi:type="uml:Property" xmi:id="EAID_srcEBB52E_25D3_45cf_8F4C_A106E11D121B" visibility="public" association="EAID_13EBB52E_25D3_45cf_8F4C_A106E11D121B" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+						<type xmi:idref="EAID_8A6F1E76_C02D_E21C_ABF6_A2B1A84316B6"/>
+					</ownedEnd>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Class" xmi:id="EAID_8A6F1E76_C02D_E21C_ABF6_A2B1A84316B6" name="Obecní úřad obce s rozšířenou působností " visibility="public">
+					<ownedAttribute xmi:type="uml:Property" xmi:id="EAID_dstEBB52E_25D3_45cf_8F4C_A106E11D121B" visibility="public" association="EAID_13EBB52E_25D3_45cf_8F4C_A106E11D121B" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+						<type xmi:idref="EAID_62EF5F8B_A74F_43a7_AD8F_937C632E08EA"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="EAID_dstBA31F5_5B36_877F_8324_F217FEC3704B" visibility="public" association="EAID_97BA31F5_5B36_877F_8324_F217FEC3704B" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+						<type xmi:idref="EAID_89DEDEE3_EE64_509D_BBDF_9A7E04C4F437"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="EAID_dst7F3FD6_884F_5E14_A0FD_E13E818DA6EA" visibility="public" association="EAID_BE7F3FD6_884F_5E14_A0FD_E13E818DA6EA" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+						<type xmi:idref="EAID_97BD9428_9838_568E_B9E1_CCF26D28EC5A"/>
+					</ownedAttribute>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Association" xmi:id="EAID_97BA31F5_5B36_877F_8324_F217FEC3704B" name="vydává řidičský průkaz" visibility="public">
+					<memberEnd xmi:idref="EAID_dstBA31F5_5B36_877F_8324_F217FEC3704B"/>
+					<memberEnd xmi:idref="EAID_srcBA31F5_5B36_877F_8324_F217FEC3704B"/>
+					<ownedEnd xmi:type="uml:Property" xmi:id="EAID_srcBA31F5_5B36_877F_8324_F217FEC3704B" visibility="public" association="EAID_97BA31F5_5B36_877F_8324_F217FEC3704B" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+						<type xmi:idref="EAID_8A6F1E76_C02D_E21C_ABF6_A2B1A84316B6"/>
+					</ownedEnd>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Class" xmi:id="EAID_BC95F954_5C07_4462_A477_2422CB448810" name="Příjmení držitele řidičského průkazu" visibility="public">
+					<ownedAttribute xmi:type="uml:Property" xmi:id="EAID_dst1E998B_AA80_450C_B64F_03CBAB48C328" visibility="public" association="EAID_9C1E998B_AA80_450C_B64F_03CBAB48C328" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+						<type xmi:idref="EAID_89DEDEE3_EE64_509D_BBDF_9A7E04C4F437"/>
+					</ownedAttribute>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Association" xmi:id="EAID_9C1E998B_AA80_450C_B64F_03CBAB48C328" visibility="public">
+					<memberEnd xmi:idref="EAID_dst1E998B_AA80_450C_B64F_03CBAB48C328"/>
+					<memberEnd xmi:idref="EAID_src1E998B_AA80_450C_B64F_03CBAB48C328"/>
+					<ownedEnd xmi:type="uml:Property" xmi:id="EAID_src1E998B_AA80_450C_B64F_03CBAB48C328" visibility="public" association="EAID_9C1E998B_AA80_450C_B64F_03CBAB48C328" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="composite">
+						<type xmi:idref="EAID_BC95F954_5C07_4462_A477_2422CB448810"/>
+					</ownedEnd>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Class" xmi:id="EAID_998C944B_9169_8F1E_B68E_9037BCE1151B" name="Řidič" visibility="public">
+					<generalization xmi:type="uml:Generalization" xmi:id="EAID_86F570E6_F419_A20B_9AD1_39C87F39B45C" general="EAID_B8186AD9_6254_3321_B181_413E085599D7" isSubstitutable="true"/>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="EAID_dst4C9973_EE49_074F_9A4A_9783E82DFF80" visibility="public" association="EAID_874C9973_EE49_074F_9A4A_9783E82DFF80" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+						<type xmi:idref="EAID_813B44DE_C3EE_8734_80EE_C9B886A5CC1D"/>
+					</ownedAttribute>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Association" xmi:id="EAID_874C9973_EE49_074F_9A4A_9783E82DFF80" name="řídí vozidlo" visibility="public">
+					<memberEnd xmi:idref="EAID_dst4C9973_EE49_074F_9A4A_9783E82DFF80"/>
+					<memberEnd xmi:idref="EAID_src4C9973_EE49_074F_9A4A_9783E82DFF80"/>
+					<ownedEnd xmi:type="uml:Property" xmi:id="EAID_src4C9973_EE49_074F_9A4A_9783E82DFF80" visibility="public" association="EAID_874C9973_EE49_074F_9A4A_9783E82DFF80" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+						<type xmi:idref="EAID_998C944B_9169_8F1E_B68E_9037BCE1151B"/>
+					</ownedEnd>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Class" xmi:id="EAID_B2FA6F99_E1FD_6FA0_A57E_F816BAC536BF" name="Řidič evidovaný v registru řidičů" visibility="public">
+					<generalization xmi:type="uml:Generalization" xmi:id="EAID_9FFFC03B_1D7C_B861_9089_CBCA47A73A1E" general="EAID_998C944B_9169_8F1E_B68E_9037BCE1151B" isSubstitutable="true"/>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="EAID_dstF55840_9EAD_D9FE_941F_6633A46712C8" visibility="public" association="EAID_AEF55840_9EAD_D9FE_941F_6633A46712C8" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+						<type xmi:idref="EAID_89DEDEE3_EE64_509D_BBDF_9A7E04C4F437"/>
+					</ownedAttribute>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Association" xmi:id="EAID_AEF55840_9EAD_D9FE_941F_6633A46712C8" name="drží řidičský průkaz" visibility="public">
+					<memberEnd xmi:idref="EAID_dstF55840_9EAD_D9FE_941F_6633A46712C8"/>
+					<memberEnd xmi:idref="EAID_srcF55840_9EAD_D9FE_941F_6633A46712C8"/>
+					<ownedEnd xmi:type="uml:Property" xmi:id="EAID_srcF55840_9EAD_D9FE_941F_6633A46712C8" visibility="public" association="EAID_AEF55840_9EAD_D9FE_941F_6633A46712C8" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+						<type xmi:idref="EAID_B2FA6F99_E1FD_6FA0_A57E_F816BAC536BF"/>
+					</ownedEnd>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Class" xmi:id="EAID_89DEDEE3_EE64_509D_BBDF_9A7E04C4F437" name="Řidičský průkaz" visibility="public"/>
+				<packagedElement xmi:type="uml:Class" xmi:id="EAID_B8186AD9_6254_3321_B181_413E085599D7" name="Účastník provozu na pozemních komunikacích" visibility="public"/>
+				<packagedElement xmi:type="uml:Class" xmi:id="EAID_813B44DE_C3EE_8734_80EE_C9B886A5CC1D" name="Vozidlo" visibility="public"/>
+
 			</packagedElement>
-			<packagedElement xmi:type="uml:Class" xmi:id="EAID_8DA38A87_2365_CD71_A089_0C8E95A84DA5" name="Jméno držitele řidičského průkazu" visibility="public">
-				<ownedAttribute xmi:type="uml:Property" xmi:id="EAID_dst28B60A_CAE5_6BFC_A026_C164A98B4DD6" visibility="public" association="EAID_8328B60A_CAE5_6BFC_A026_C164A98B4DD6" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
-					<type xmi:idref="EAID_89DEDEE3_EE64_509D_BBDF_9A7E04C4F437"/>
-				</ownedAttribute>
+			<packagedElement xmi:type="uml:Package" xmi:id="EAPK_32D81158_3E45_4EF8_BF13_FFB61725FCB2" name="Rozhraní" visibility="public">
+				<packagedElement xmi:type="uml:Class" xmi:id="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC" name="Příkladová datová sada o řidičských průkazech" visibility="public">
+				</packagedElement>
+				<packagedElement xmi:type="uml:Association" xmi:id="EAID_806E70F9_CF73_40E3_B57D_4EE14112F017" name="má distribuci" visibility="public">
+					<ownedEnd xmi:type="uml:Property" xmi:id="EAID_dst6E70F9_CF73_40E3_B57D_4EE14112F017" visibility="public" association="EAID_806E70F9_CF73_40E3_B57D_4EE14112F017" isStatic="false" isReadOnly="true" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+						<type xmi:idref="EAID_9D480A35_857A_8C1E_8332_08C740760AF6"/>
+					</ownedEnd>
+					<memberEnd xmi:idref="EAID_dst6E70F9_CF73_40E3_B57D_4EE14112F017"/>
+					<memberEnd xmi:idref="EAID_src6E70F9_CF73_40E3_B57D_4EE14112F017"/>
+					<ownedEnd xmi:type="uml:Property" xmi:id="EAID_src6E70F9_CF73_40E3_B57D_4EE14112F017" visibility="public" association="EAID_806E70F9_CF73_40E3_B57D_4EE14112F017" isStatic="false" isReadOnly="true" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+						<type xmi:idref="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC"/>
+					</ownedEnd>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Association" xmi:id="EAID_9A2C71BB_7807_ADB0_B974_C4525AA74EB4" name="týká se pojmu" visibility="public">
+					<ownedEnd xmi:type="uml:Property" xmi:id="EAID_dst2C71BB_7807_ADB0_B974_C4525AA74EB4" visibility="public" association="EAID_9A2C71BB_7807_ADB0_B974_C4525AA74EB4" isStatic="false" isReadOnly="true" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+						<type xmi:idref="EAID_89DEDEE3_EE64_509D_BBDF_9A7E04C4F437"/>
+					</ownedEnd>
+					<memberEnd xmi:idref="EAID_dst2C71BB_7807_ADB0_B974_C4525AA74EB4"/>
+					<memberEnd xmi:idref="EAID_src2C71BB_7807_ADB0_B974_C4525AA74EB4"/>
+					<ownedEnd xmi:type="uml:Property" xmi:id="EAID_src2C71BB_7807_ADB0_B974_C4525AA74EB4" visibility="public" association="EAID_9A2C71BB_7807_ADB0_B974_C4525AA74EB4" isStatic="false" isReadOnly="true" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+						<type xmi:idref="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC"/>
+					</ownedEnd>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Association" xmi:id="EAID_B914A23E_3B84_CFE5_9DAD_FAFCCB0DABE0" name="má distribuci" visibility="public">
+					<ownedEnd xmi:type="uml:Property" xmi:id="EAID_dst14A23E_3B84_CFE5_9DAD_FAFCCB0DABE0" visibility="public" association="EAID_B914A23E_3B84_CFE5_9DAD_FAFCCB0DABE0" isStatic="false" isReadOnly="true" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+						<type xmi:idref="EAID_840D1F67_DBEA_9F72_807C_E2590298EBD1"/>
+					</ownedEnd>
+					<memberEnd xmi:idref="EAID_dst14A23E_3B84_CFE5_9DAD_FAFCCB0DABE0"/>
+					<memberEnd xmi:idref="EAID_src14A23E_3B84_CFE5_9DAD_FAFCCB0DABE0"/>
+					<ownedEnd xmi:type="uml:Property" xmi:id="EAID_src14A23E_3B84_CFE5_9DAD_FAFCCB0DABE0" visibility="public" association="EAID_B914A23E_3B84_CFE5_9DAD_FAFCCB0DABE0" isStatic="false" isReadOnly="true" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+						<type xmi:idref="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC"/>
+					</ownedEnd>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Association" xmi:id="EAID_BC3EE6C3_A29C_2E8B_937B_C6DCA4612347" name="týká se pojmu" visibility="public">
+					<ownedEnd xmi:type="uml:Property" xmi:id="EAID_dst3EE6C3_A29C_2E8B_937B_C6DCA4612347" visibility="public" association="EAID_BC3EE6C3_A29C_2E8B_937B_C6DCA4612347" isStatic="false" isReadOnly="true" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+						<type xmi:idref="EAID_998C944B_9169_8F1E_B68E_9037BCE1151B"/>
+					</ownedEnd>
+					<memberEnd xmi:idref="EAID_dst3EE6C3_A29C_2E8B_937B_C6DCA4612347"/>
+					<memberEnd xmi:idref="EAID_src3EE6C3_A29C_2E8B_937B_C6DCA4612347"/>
+					<ownedEnd xmi:type="uml:Property" xmi:id="EAID_src3EE6C3_A29C_2E8B_937B_C6DCA4612347" visibility="public" association="EAID_BC3EE6C3_A29C_2E8B_937B_C6DCA4612347" isStatic="false" isReadOnly="true" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+						<type xmi:idref="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC"/>
+					</ownedEnd>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Class" xmi:id="EAID_840D1F67_DBEA_9F72_807C_E2590298EBD1" name="Příkladová distribuce API" visibility="public"/>
+				<packagedElement xmi:type="uml:Class" xmi:id="EAID_9D480A35_857A_8C1E_8332_08C740760AF6" name="Příkladová distribuce CSV" visibility="public"/>
 			</packagedElement>
-			<packagedElement xmi:type="uml:Association" xmi:id="EAID_8328B60A_CAE5_6BFC_A026_C164A98B4DD6" visibility="public">
-				<memberEnd xmi:idref="EAID_dst28B60A_CAE5_6BFC_A026_C164A98B4DD6"/>
-				<memberEnd xmi:idref="EAID_src28B60A_CAE5_6BFC_A026_C164A98B4DD6"/>
-				<ownedEnd xmi:type="uml:Property" xmi:id="EAID_src28B60A_CAE5_6BFC_A026_C164A98B4DD6" visibility="public" association="EAID_8328B60A_CAE5_6BFC_A026_C164A98B4DD6" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="composite">
-					<type xmi:idref="EAID_8DA38A87_2365_CD71_A089_0C8E95A84DA5"/>
-				</ownedEnd>
-			</packagedElement>
-			<packagedElement xmi:type="uml:Class" xmi:id="EAID_B651C3DA_B1FB_97AB_95F5_0A8CFA4A5BF7" name="Název obecního úřadu obce s rozšířenou působností" visibility="public">
-				<ownedAttribute xmi:type="uml:Property" xmi:id="EAID_dst939D82_5D78_95DD_AFCA_683ADBD44427" visibility="public" association="EAID_98939D82_5D78_95DD_AFCA_683ADBD44427" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
-					<type xmi:idref="EAID_8A6F1E76_C02D_E21C_ABF6_A2B1A84316B6"/>
-				</ownedAttribute>
-			</packagedElement>
-			<packagedElement xmi:type="uml:Association" xmi:id="EAID_98939D82_5D78_95DD_AFCA_683ADBD44427" visibility="public">
-				<memberEnd xmi:idref="EAID_dst939D82_5D78_95DD_AFCA_683ADBD44427"/>
-				<memberEnd xmi:idref="EAID_src939D82_5D78_95DD_AFCA_683ADBD44427"/>
-				<ownedEnd xmi:type="uml:Property" xmi:id="EAID_src939D82_5D78_95DD_AFCA_683ADBD44427" visibility="public" association="EAID_98939D82_5D78_95DD_AFCA_683ADBD44427" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="composite">
-					<type xmi:idref="EAID_B651C3DA_B1FB_97AB_95F5_0A8CFA4A5BF7"/>
-				</ownedEnd>
-			</packagedElement>
-			<packagedElement xmi:type="uml:Class" xmi:id="EAID_62EF5F8B_A74F_43a7_AD8F_937C632E08EA" name="Obec s rozšířenou působností" visibility="public"/>
-			<packagedElement xmi:type="uml:Association" xmi:id="EAID_13EBB52E_25D3_45cf_8F4C_A106E11D121B" name="slouží obci s rozšířenou působností" visibility="public">
-				<memberEnd xmi:idref="EAID_dstEBB52E_25D3_45cf_8F4C_A106E11D121B"/>
-				<memberEnd xmi:idref="EAID_srcEBB52E_25D3_45cf_8F4C_A106E11D121B"/>
-				<ownedEnd xmi:type="uml:Property" xmi:id="EAID_srcEBB52E_25D3_45cf_8F4C_A106E11D121B" visibility="public" association="EAID_13EBB52E_25D3_45cf_8F4C_A106E11D121B" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
-					<type xmi:idref="EAID_8A6F1E76_C02D_E21C_ABF6_A2B1A84316B6"/>
-				</ownedEnd>
-			</packagedElement>
-			<packagedElement xmi:type="uml:Class" xmi:id="EAID_8A6F1E76_C02D_E21C_ABF6_A2B1A84316B6" name="Obecní úřad obce s rozšířenou působností " visibility="public">
-				<ownedAttribute xmi:type="uml:Property" xmi:id="EAID_dstEBB52E_25D3_45cf_8F4C_A106E11D121B" visibility="public" association="EAID_13EBB52E_25D3_45cf_8F4C_A106E11D121B" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
-					<type xmi:idref="EAID_62EF5F8B_A74F_43a7_AD8F_937C632E08EA"/>
-				</ownedAttribute>
-				<ownedAttribute xmi:type="uml:Property" xmi:id="EAID_dstBA31F5_5B36_877F_8324_F217FEC3704B" visibility="public" association="EAID_97BA31F5_5B36_877F_8324_F217FEC3704B" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
-					<type xmi:idref="EAID_89DEDEE3_EE64_509D_BBDF_9A7E04C4F437"/>
-				</ownedAttribute>
-				<ownedAttribute xmi:type="uml:Property" xmi:id="EAID_dst7F3FD6_884F_5E14_A0FD_E13E818DA6EA" visibility="public" association="EAID_BE7F3FD6_884F_5E14_A0FD_E13E818DA6EA" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
-					<type xmi:idref="EAID_97BD9428_9838_568E_B9E1_CCF26D28EC5A"/>
-				</ownedAttribute>
-			</packagedElement>
-			<packagedElement xmi:type="uml:Association" xmi:id="EAID_97BA31F5_5B36_877F_8324_F217FEC3704B" name="vydává řidičský průkaz" visibility="public">
-				<memberEnd xmi:idref="EAID_dstBA31F5_5B36_877F_8324_F217FEC3704B"/>
-				<memberEnd xmi:idref="EAID_srcBA31F5_5B36_877F_8324_F217FEC3704B"/>
-				<ownedEnd xmi:type="uml:Property" xmi:id="EAID_srcBA31F5_5B36_877F_8324_F217FEC3704B" visibility="public" association="EAID_97BA31F5_5B36_877F_8324_F217FEC3704B" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
-					<type xmi:idref="EAID_8A6F1E76_C02D_E21C_ABF6_A2B1A84316B6"/>
-				</ownedEnd>
-			</packagedElement>
-			<packagedElement xmi:type="uml:Class" xmi:id="EAID_BC95F954_5C07_4462_A477_2422CB448810" name="Příjmení držitele řidičského průkazu" visibility="public">
-				<ownedAttribute xmi:type="uml:Property" xmi:id="EAID_dst1E998B_AA80_450C_B64F_03CBAB48C328" visibility="public" association="EAID_9C1E998B_AA80_450C_B64F_03CBAB48C328" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
-					<type xmi:idref="EAID_89DEDEE3_EE64_509D_BBDF_9A7E04C4F437"/>
-				</ownedAttribute>
-			</packagedElement>
-			<packagedElement xmi:type="uml:Association" xmi:id="EAID_9C1E998B_AA80_450C_B64F_03CBAB48C328" visibility="public">
-				<memberEnd xmi:idref="EAID_dst1E998B_AA80_450C_B64F_03CBAB48C328"/>
-				<memberEnd xmi:idref="EAID_src1E998B_AA80_450C_B64F_03CBAB48C328"/>
-				<ownedEnd xmi:type="uml:Property" xmi:id="EAID_src1E998B_AA80_450C_B64F_03CBAB48C328" visibility="public" association="EAID_9C1E998B_AA80_450C_B64F_03CBAB48C328" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="composite">
-					<type xmi:idref="EAID_BC95F954_5C07_4462_A477_2422CB448810"/>
-				</ownedEnd>
-			</packagedElement>
-			<packagedElement xmi:type="uml:Class" xmi:id="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC" name="Příkladová datová sada o řidičských průkazech" visibility="public">
-				<ownedAttribute xmi:type="uml:Property" xmi:id="EAID_dst6E70F9_CF73_40E3_B57D_4EE14112F017" visibility="public" association="EAID_806E70F9_CF73_40E3_B57D_4EE14112F017" isStatic="false" isReadOnly="true" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
-					<type xmi:idref="EAID_9D480A35_857A_8C1E_8332_08C740760AF6"/>
-				</ownedAttribute>
-				<ownedAttribute xmi:type="uml:Property" xmi:id="EAID_dst2C71BB_7807_ADB0_B974_C4525AA74EB4" visibility="public" association="EAID_9A2C71BB_7807_ADB0_B974_C4525AA74EB4" isStatic="false" isReadOnly="true" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
-					<type xmi:idref="EAID_89DEDEE3_EE64_509D_BBDF_9A7E04C4F437"/>
-				</ownedAttribute>
-				<ownedAttribute xmi:type="uml:Property" xmi:id="EAID_dst14A23E_3B84_CFE5_9DAD_FAFCCB0DABE0" visibility="public" association="EAID_B914A23E_3B84_CFE5_9DAD_FAFCCB0DABE0" isStatic="false" isReadOnly="true" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
-					<type xmi:idref="EAID_840D1F67_DBEA_9F72_807C_E2590298EBD1"/>
-				</ownedAttribute>
-				<ownedAttribute xmi:type="uml:Property" xmi:id="EAID_dst3EE6C3_A29C_2E8B_937B_C6DCA4612347" visibility="public" association="EAID_BC3EE6C3_A29C_2E8B_937B_C6DCA4612347" isStatic="false" isReadOnly="true" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
-					<type xmi:idref="EAID_998C944B_9169_8F1E_B68E_9037BCE1151B"/>
-				</ownedAttribute>
-			</packagedElement>
-			<packagedElement xmi:type="uml:Association" xmi:id="EAID_806E70F9_CF73_40E3_B57D_4EE14112F017" name="má distribuci" visibility="public">
-				<memberEnd xmi:idref="EAID_dst6E70F9_CF73_40E3_B57D_4EE14112F017"/>
-				<memberEnd xmi:idref="EAID_src6E70F9_CF73_40E3_B57D_4EE14112F017"/>
-				<ownedEnd xmi:type="uml:Property" xmi:id="EAID_src6E70F9_CF73_40E3_B57D_4EE14112F017" visibility="public" association="EAID_806E70F9_CF73_40E3_B57D_4EE14112F017" isStatic="false" isReadOnly="true" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
-					<type xmi:idref="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC"/>
-				</ownedEnd>
-			</packagedElement>
-			<packagedElement xmi:type="uml:Association" xmi:id="EAID_9A2C71BB_7807_ADB0_B974_C4525AA74EB4" name="týká se pojmu" visibility="public">
-				<memberEnd xmi:idref="EAID_dst2C71BB_7807_ADB0_B974_C4525AA74EB4"/>
-				<memberEnd xmi:idref="EAID_src2C71BB_7807_ADB0_B974_C4525AA74EB4"/>
-				<ownedEnd xmi:type="uml:Property" xmi:id="EAID_src2C71BB_7807_ADB0_B974_C4525AA74EB4" visibility="public" association="EAID_9A2C71BB_7807_ADB0_B974_C4525AA74EB4" isStatic="false" isReadOnly="true" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
-					<type xmi:idref="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC"/>
-				</ownedEnd>
-			</packagedElement>
-			<packagedElement xmi:type="uml:Association" xmi:id="EAID_B914A23E_3B84_CFE5_9DAD_FAFCCB0DABE0" name="má distribuci" visibility="public">
-				<memberEnd xmi:idref="EAID_dst14A23E_3B84_CFE5_9DAD_FAFCCB0DABE0"/>
-				<memberEnd xmi:idref="EAID_src14A23E_3B84_CFE5_9DAD_FAFCCB0DABE0"/>
-				<ownedEnd xmi:type="uml:Property" xmi:id="EAID_src14A23E_3B84_CFE5_9DAD_FAFCCB0DABE0" visibility="public" association="EAID_B914A23E_3B84_CFE5_9DAD_FAFCCB0DABE0" isStatic="false" isReadOnly="true" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
-					<type xmi:idref="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC"/>
-				</ownedEnd>
-			</packagedElement>
-			<packagedElement xmi:type="uml:Association" xmi:id="EAID_BC3EE6C3_A29C_2E8B_937B_C6DCA4612347" name="týká se pojmu" visibility="public">
-				<memberEnd xmi:idref="EAID_dst3EE6C3_A29C_2E8B_937B_C6DCA4612347"/>
-				<memberEnd xmi:idref="EAID_src3EE6C3_A29C_2E8B_937B_C6DCA4612347"/>
-				<ownedEnd xmi:type="uml:Property" xmi:id="EAID_src3EE6C3_A29C_2E8B_937B_C6DCA4612347" visibility="public" association="EAID_BC3EE6C3_A29C_2E8B_937B_C6DCA4612347" isStatic="false" isReadOnly="true" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
-					<type xmi:idref="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC"/>
-				</ownedEnd>
-			</packagedElement>
-			<packagedElement xmi:type="uml:Class" xmi:id="EAID_840D1F67_DBEA_9F72_807C_E2590298EBD1" name="Příkladová distribuce API" visibility="public"/>
-			<packagedElement xmi:type="uml:Class" xmi:id="EAID_9D480A35_857A_8C1E_8332_08C740760AF6" name="Příkladová distribuce CSV" visibility="public"/>
-			<packagedElement xmi:type="uml:Class" xmi:id="EAID_998C944B_9169_8F1E_B68E_9037BCE1151B" name="Řidič" visibility="public">
-				<generalization xmi:type="uml:Generalization" xmi:id="EAID_86F570E6_F419_A20B_9AD1_39C87F39B45C" general="EAID_B8186AD9_6254_3321_B181_413E085599D7" isSubstitutable="true"/>
-				<ownedAttribute xmi:type="uml:Property" xmi:id="EAID_dst4C9973_EE49_074F_9A4A_9783E82DFF80" visibility="public" association="EAID_874C9973_EE49_074F_9A4A_9783E82DFF80" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
-					<type xmi:idref="EAID_813B44DE_C3EE_8734_80EE_C9B886A5CC1D"/>
-				</ownedAttribute>
-			</packagedElement>
-			<packagedElement xmi:type="uml:Association" xmi:id="EAID_874C9973_EE49_074F_9A4A_9783E82DFF80" name="řídí vozidlo" visibility="public">
-				<memberEnd xmi:idref="EAID_dst4C9973_EE49_074F_9A4A_9783E82DFF80"/>
-				<memberEnd xmi:idref="EAID_src4C9973_EE49_074F_9A4A_9783E82DFF80"/>
-				<ownedEnd xmi:type="uml:Property" xmi:id="EAID_src4C9973_EE49_074F_9A4A_9783E82DFF80" visibility="public" association="EAID_874C9973_EE49_074F_9A4A_9783E82DFF80" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
-					<type xmi:idref="EAID_998C944B_9169_8F1E_B68E_9037BCE1151B"/>
-				</ownedEnd>
-			</packagedElement>
-			<packagedElement xmi:type="uml:Class" xmi:id="EAID_B2FA6F99_E1FD_6FA0_A57E_F816BAC536BF" name="Řidič evidovaný v registru řidičů" visibility="public">
-				<generalization xmi:type="uml:Generalization" xmi:id="EAID_9FFFC03B_1D7C_B861_9089_CBCA47A73A1E" general="EAID_998C944B_9169_8F1E_B68E_9037BCE1151B" isSubstitutable="true"/>
-				<ownedAttribute xmi:type="uml:Property" xmi:id="EAID_dstF55840_9EAD_D9FE_941F_6633A46712C8" visibility="public" association="EAID_AEF55840_9EAD_D9FE_941F_6633A46712C8" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
-					<type xmi:idref="EAID_89DEDEE3_EE64_509D_BBDF_9A7E04C4F437"/>
-				</ownedAttribute>
-			</packagedElement>
-			<packagedElement xmi:type="uml:Association" xmi:id="EAID_AEF55840_9EAD_D9FE_941F_6633A46712C8" name="drží řidičský průkaz" visibility="public">
-				<memberEnd xmi:idref="EAID_dstF55840_9EAD_D9FE_941F_6633A46712C8"/>
-				<memberEnd xmi:idref="EAID_srcF55840_9EAD_D9FE_941F_6633A46712C8"/>
-				<ownedEnd xmi:type="uml:Property" xmi:id="EAID_srcF55840_9EAD_D9FE_941F_6633A46712C8" visibility="public" association="EAID_AEF55840_9EAD_D9FE_941F_6633A46712C8" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
-					<type xmi:idref="EAID_B2FA6F99_E1FD_6FA0_A57E_F816BAC536BF"/>
-				</ownedEnd>
-			</packagedElement>
-			<packagedElement xmi:type="uml:Class" xmi:id="EAID_89DEDEE3_EE64_509D_BBDF_9A7E04C4F437" name="Řidičský průkaz" visibility="public"/>
-			<packagedElement xmi:type="uml:Class" xmi:id="EAID_B8186AD9_6254_3321_B181_413E085599D7" name="Účastník provozu na pozemních komunikacích" visibility="public"/>
-			<packagedElement xmi:type="uml:Class" xmi:id="EAID_813B44DE_C3EE_8734_80EE_C9B886A5CC1D" name="Vozidlo" visibility="public"/>
 		</packagedElement>
 		<Slovníky:typObjektu base_Class="EAID_97BD9428_9838_568E_B9E1_CCF26D28EC5A" identifikátor="https://slovník.gov.cz/legislativní/sbírka/111/2009/pojem/adresa"/>
 		<Slovníky:typVztahu base_Association="EAID_BE7F3FD6_884F_5E14_A0FD_E13E818DA6EA"/>
@@ -157,10 +162,10 @@
 		<Slovníky:typVztahu base_Association="EAID_97BA31F5_5B36_877F_8324_F217FEC3704B"/>
 		<Slovníky:typVlastnosti base_Class="EAID_BC95F954_5C07_4462_A477_2422CB448810" _3._rpp_-_je_pojem_veřejný_="Ne" _2._doplnění_-_datový_typ="Řetězec" _3._rpp_-_je_pojem_sdílen_v_PPDF_="Ano" identifikátor="https://data.dia.gov.cz/příkladový-slovník-z-metodiky-popisu-dat/pojem/příjmení-držitele-řidičského-průkazu" _1._základ_-_zdroj="https://e-sbirka.gov.cz/eli/cz/sb/2000/361/2024-07-01/dokument/norma/cast_1/hlava_3/dil_2/par_105/odst_1/pism_a"/>
 		<Slovníky:datovaSada base_Class="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC" klíčové_slovo="řidičský průkaz;řidič" popis="Ukázková datová sada o řidičských průkazech." metoda_sbírání_pojmů="standard" je_zahrnuta_v_isvs="1234" poskytovatel="00007064" téma="GOVE" periodicita_aktualizace="CONT" časové_pokrytí_-_začátek="2024-01-01" kontaktní_bod_-_jméno="Ministerstvo dopravy" kontaktní_bod_-_email="podatelna@md.gov.cz" dokumentace="https://example.org/dokumentace/ridicske-prukazy" specifikace="https://example.org/specifikace/ridicske-prukazy" právní_předpis="https://e-sbirka.gov.cz/eli/cz/sb/2000/361" vstupní_stránka="https://example.org/ridicske-prukazy"/>
-		<Slovníky:vazbaDatoveSadyDistribuce base_Association="EAID_806E70F9_CF73_40E3_B57D_4EE14112F017"/>
-		<Slovníky:sdileniUdaju base_Association="EAID_9A2C71BB_7807_ADB0_B974_C4525AA74EB4"/>
-		<Slovníky:vazbaDatoveSadyDistribuce base_Association="EAID_B914A23E_3B84_CFE5_9DAD_FAFCCB0DABE0"/>
-		<Slovníky:sdileniUdaju base_Association="EAID_BC3EE6C3_A29C_2E8B_937B_C6DCA4612347"/>
+		<Slovníky:zpristupneniDatoveSady base_Association="EAID_806E70F9_CF73_40E3_B57D_4EE14112F017"/>
+		<Slovníky:tykaSePojmu base_Association="EAID_9A2C71BB_7807_ADB0_B974_C4525AA74EB4" _4._360_2023_-_typ_obsahu_údaje="Evidenční" _4._360_2023_-_způsob_sdílení_údaje="Veřejně přístupné" _4._360_2023_-_způsob_získání_údaje="Vlastní"/>
+		<Slovníky:zpristupneniDatoveSady base_Association="EAID_B914A23E_3B84_CFE5_9DAD_FAFCCB0DABE0"/>
+		<Slovníky:tykaSePojmu base_Association="EAID_BC3EE6C3_A29C_2E8B_937B_C6DCA4612347" _4._360_2023_-_typ_obsahu_údaje="Evidenční" _4._360_2023_-_způsob_sdílení_údaje="Veřejně přístupné" _4._360_2023_-_způsob_získání_údaje="Vlastní"/>
 		<Slovníky:distribuceDatovaSluzba base_Class="EAID_840D1F67_DBEA_9F72_807C_E2590298EBD1" přístupová_služba_-_přístupový_bod="https://example.org/api/ridicske-prukazy" přístupové_url="https://example.org/api/ridicske-prukazy" podmínky_užití_-_autorské_dílo="https://creativecommons.org/licenses/by/4.0/" přístupová_služba_-_dokumentace="https://example.org/api/dokumentace" podmínky_užití_-_autor="Ministerstvo dopravy" podmínky_užití_-_autor_databáze="Ministerstvo dopravy" podmínky_užití_-_databáze_jako_autorské_dílo="https://creativecommons.org/licenses/by/4.0/" podmínky_užití_-_databáze_chráněná_zvláštními_právy="https://creativecommons.org/publicdomain/zero/1.0/" právní_předpis="https://e-sbirka.gov.cz/eli/cz/sb/2000/361" přístupová_služba_-_popis_přístupového_bodu="https://example.org/api/popis" přístupová_služba_-_specifikace="https://example.org/api/openapi.json" typ_obsahu_sdílených_údajů="Evidenční" způsob_sdílení_údajů="Veřejně přístupné" způsob_získání_sdílených_údajů="Vlastní"/>
 		<Slovníky:distribuceSouborKeStazeni base_Class="EAID_9D480A35_857A_8C1E_8332_08C740760AF6" soubor_ke_stažení="https://example.org/ridicske-prukazy.csv" přístupové_url="https://example.org/ridicske-prukazy.csv" podmínky_užití_-_autorské_dílo="https://creativecommons.org/licenses/by/4.0/" formát="CSV" typ_média="text/csv" podmínky_užití_-_autor="Ministerstvo dopravy" podmínky_užití_-_autor_databáze="Ministerstvo dopravy" podmínky_užití_-_databáze_jako_autorské_dílo="https://creativecommons.org/licenses/by/4.0/" podmínky_užití_-_databáze_chráněná_zvláštními_právy="https://creativecommons.org/publicdomain/zero/1.0/" právní_předpis="https://e-sbirka.gov.cz/eli/cz/sb/2000/361" schéma="https://example.org/schema/ridicske-prukazy.csvw.json" typ_obsahu_sdílených_údajů="Evidenční" způsob_sdílení_údajů="Veřejně přístupné" způsob_získání_sdílených_údajů="Vlastní"/>
 		<Slovníky:typSubjektu base_Class="EAID_998C944B_9169_8F1E_B68E_9037BCE1151B" _1._základ_-_definice="účastník provozu na pozemních komunikacích,který řídí motorové nebo nemotorové vozidlo anebo tramvaj; řidičem je i jezdec na zvířeti" _1._základ_-_popis="Řidič je tedy i cyklista,nejen řidič motorových vozidel – neváže se na něj nutně řidičské oprávnění." identifikátor="https://data.dia.gov.cz/příkladový-slovník-z-metodiky-popisu-dat/pojem/řidič" _1._základ_-_zdroj="https://e-sbirka.gov.cz/eli/cz/sb/2000/361/2024-04-01/dokument/norma/cast_1/hlava_1/par_2/pism_d"/>
@@ -170,27 +175,41 @@
 		<Slovníky:typObjektu base_Class="EAID_89DEDEE3_EE64_509D_BBDF_9A7E04C4F437" _1._základ_-_definice="Řidičský průkaz je veřejná listina,která osvědčuje řidičské oprávnění držitele a jeho rozsah a kterou držitel prokazuje své jméno,příjmení a podobu,jakož i další údaje v ní zapsané podle tohoto zákona." identifikátor="https://data.dia.gov.cz/příkladový-slovník-z-metodiky-popisu-dat/pojem/řidičský-průkaz" _1._základ_-_zdroj="https://e-sbirka.gov.cz/eli/cz/sb/2000/361/2024-07-01/dokument/norma/cast_1/hlava_3/dil_2/par_103/odst_1"/>
 		<Slovníky:typSubjektu base_Class="EAID_B8186AD9_6254_3321_B181_413E085599D7" _1._základ_-_definice="každý,kdo se přímým způsobem účastní provozu na pozemních komunikacích" identifikátor="https://data.dia.gov.cz/příkladový-slovník-z-metodiky-popisu-dat/pojem/účastník-provozu-na-pozemních-komunikacích" _1._základ_-_zdroj="https://e-sbirka.gov.cz/eli/cz/sb/2000/361/2024-07-01/dokument/norma/cast_1/hlava_1/par_2/pism_a"/>
 		<Slovníky:typObjektu base_Class="EAID_813B44DE_C3EE_8734_80EE_C9B886A5CC1D" _1._základ_-_definice="motorové vozidlo,nemotorové vozidlo nebo tramvaj" _1._základ_-_zdroj="https://e-sbirka.gov.cz/eli/cz/sb/2000/361/2024-07-01/dokument/norma/cast_1/hlava_1/par_2/pism_f"/>
-		<Slovníky:slovnikyPackage base_Package="EAPK_842AFC0C_7020_E3B8_952D_7A5247F840C6" popis_slovníku="Ukázkový slovník zákona o silničním provozu z metodiky. Jedná se o příklad popisu; není garantován soulad tohoto slovníku s aktuálními zákony a jinými zdroji z této oblasti." adresa_LKD="https://data.dia.gov.cz/příkladový-slovník-z-metodiky-popisu-dat/"/>
+		<Slovníky:slovnikyPackage base_Package="EAPK_842AFC0C_7020_E3B8_952D_7A5247F840C6" popis_slovníku="Ukázkový slovník zákona o silničním provozu z metodiky. Jedná se o příklad popisu; není garantován soulad tohoto slovníku s aktuálními zákony a jinými zdroji z této oblasti."/>
+		<Slovníky:rozhraniPackage base_Package="EAPK_32D81158_3E45_4EF8_BF13_FFB61725FCB2" adresa_LKD="https://data.dia.gov.cz/příkladový-slovník-z-metodiky-popisu-dat/"/>
 	</uml:Model>
 	<xmi:Extension extender="Enterprise Architect" extenderID="6.5">
 		<elements>
-			<element xmi:idref="EAPK_842AFC0C_7020_E3B8_952D_7A5247F840C6" xmi:type="uml:Package" name="Příkladový slovník z metodiky popisu dat" scope="public">
-				<model package2="EAID_842AFC0C_7020_E3B8_952D_7A5247F840C6" package="EAPK_8E2B81E9_14D0_43c0_A5FD_B512430DA3ED" tpos="0" ea_localid="4" ea_eleType="package"/>
-				<properties isSpecification="false" sType="Package" nType="0" scope="public" stereotype="slovnikyPackage"/>
+			<element xmi:idref="EAPK_9E282B45_D2F2_4C8B_9B97_656060C2E401" xmi:type="uml:Package" name="Příkladový model slovníku a rozhraní" scope="public">
+				<model package2="EAID_9E282B45_D2F2_4C8B_9B97_656060C2E401" package="EAPK_8E2B81E9_14D0_43c0_A5FD_B512430DA3ED" tpos="0" ea_localid="37" ea_eleType="package"/>
+				<properties isSpecification="false" sType="Package" nType="0" scope="public"/>
 				<project author="BinderováAlice" version="1.0" phase="1.0" created="2025-06-27 14:23:30" modified="2025-07-01 14:18:18" complexity="1" status="Proposed"/>
 				<code gentype="Java"/>
 				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
-				<tags>
-					<tag xmi:id="EAID_2515396a_e3a4_5431_BC96_3E8BEBCB66F4" name="adresa LKD" value="" modelElement="EAID_842AFC0C_7020_E3B8_952D_7A5247F840C6"/>
-					<tag xmi:id="EAID_4AB373B7_918D_d091_9DB8_8B56E5D0539D" name="adresa lokálního katalogu dat, ve kterém bude slovník registrován" value="https://data.dia.gov.cz/" modelElement="EAID_842AFC0C_7020_E3B8_952D_7A5247F840C6"/>
-					<tag xmi:id="EAID_082980EB_E9C1_d1e9_8AF7_073F5BB6F2D5" name="popis slovníku" value="Ukázkový slovník zákona o silničním provozu z metodiky. Jedná se o příklad popisu; není garantován soulad tohoto slovníku s aktuálními zákony a jinými zdroji z této oblasti." modelElement="EAID_842AFC0C_7020_E3B8_952D_7A5247F840C6"/>
-				</tags>
-				<xrefs value="$XREFPROP=$XID={F40C6960-1A33-46cb-A64B-85CF368AD4BD}$XID;$NAM=Stereotypes$NAM;$TYP=element property$TYP;$VIS=Public$VIS;$PAR=0$PAR;$DES=@STEREO;Name=slovnikyPackage;FQName=Slovníky::slovnikyPackage;@ENDSTEREO;$DES;$CLT={842AFC0C-7020-E3B8-952D-7A5247F840C6}$CLT;$ENDXREF;"/>
+				<tags/>
+				<xrefs/>
 				<extendedProperties tagged="0" package_name="Model"/>
 				<packageproperties version="1.0" tpos="0"/>
 				<paths/>
 				<times created="2025-06-27 14:23:30" modified="2026-11-10 14:14:27" lastloaddate="2025-06-27 14:28:40" lastsavedate="2025-06-27 14:28:40"/>
 				<flags iscontrolled="0" isprotected="0" batchsave="0" batchload="0" usedtd="0" logxml="0" packageFlags="isModel=1;VICON=3;"/>
+			</element>
+			<element xmi:idref="EAPK_842AFC0C_7020_E3B8_952D_7A5247F840C6" xmi:type="uml:Package" name="Příkladový slovník z metodiky popisu dat" scope="public">
+				<model package2="EAID_842AFC0C_7020_E3B8_952D_7A5247F840C6" package="EAPK_9E282B45_D2F2_4C8B_9B97_656060C2E401" tpos="0" ea_localid="4" ea_eleType="package"/>
+				<properties isSpecification="false" sType="Package" nType="0" scope="public" stereotype="slovnikyPackage"/>
+				<project author="BinderováAlice" version="1.0" phase="1.0" created="2025-06-27 14:23:30" modified="2025-07-01 14:18:18" complexity="1" status="Proposed"/>
+				<code gentype="Java"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags>
+					<tag xmi:id="EAID_4AB373B7_918D_d091_9DB8_8B56E5D0539D" name="adresa lokálního katalogu dat, ve kterém bude slovník registrován" value="https://data.dia.gov.cz/" modelElement="EAID_842AFC0C_7020_E3B8_952D_7A5247F840C6"/>
+					<tag xmi:id="EAID_082980EB_E9C1_d1e9_8AF7_073F5BB6F2D5" name="popis slovníku" value="Ukázkový slovník zákona o silničním provozu z metodiky. Jedná se o příklad popisu; není garantován soulad tohoto slovníku s aktuálními zákony a jinými zdroji z této oblasti." modelElement="EAID_842AFC0C_7020_E3B8_952D_7A5247F840C6"/>
+				</tags>
+				<xrefs value="$XREFPROP=$XID={F40C6960-1A33-46cb-A64B-85CF368AD4BD}$XID;$NAM=Stereotypes$NAM;$TYP=element property$TYP;$VIS=Public$VIS;$PAR=0$PAR;$DES=@STEREO;Name=slovnikyPackage;FQName=Slovníky::slovnikyPackage;@ENDSTEREO;$DES;$CLT={842AFC0C-7020-E3B8-952D-7A5247F840C6}$CLT;$ENDXREF;"/>
+				<extendedProperties tagged="0" package_name="Příkladový model slovníku a rozhraní"/>
+				<packageproperties version="1.0" tpos="0"/>
+				<paths/>
+				<times created="2025-06-27 14:23:30" modified="2026-11-10 14:14:27" lastloaddate="2025-06-27 14:28:40" lastsavedate="2025-06-27 14:28:40"/>
+				<flags iscontrolled="0" isprotected="0" batchsave="0" batchload="0" usedtd="0" logxml="0" packageFlags=""/>
 			</element>
 			<element xmi:idref="EAID_97BD9428_9838_568E_B9E1_CCF26D28EC5A" xmi:type="uml:Class" name="Adresa" scope="public">
 				<model package="EAPK_842AFC0C_7020_E3B8_952D_7A5247F840C6" tpos="0" ea_localid="21" ea_eleType="element"/>
@@ -226,15 +245,15 @@
 					<tag xmi:id="EAID_D9C919CE_91ED_e191_AFD8_415337F76D6E" name="1. základ - popis" modelElement="EAID_8DA38A87_2365_CD71_A089_0C8E95A84DA5"/>
 					<tag xmi:id="EAID_DA780FEC_880B_9088_A8B7_0CF010C5A261" name="1. základ - zdroj" modelElement="EAID_8DA38A87_2365_CD71_A089_0C8E95A84DA5"/>
 					<tag xmi:id="EAID_7FE252F9_6138_2b61_8A94_FC6D0F8E332F" name="2. doplnění - alternativní název" modelElement="EAID_8DA38A87_2365_CD71_A089_0C8E95A84DA5"/>
-					<tag xmi:id="EAID_D04FB838_F777_29f7_B57E_FCE19605E9D8" name="2. doplnění - datový typ" value="#NOTES#Values: Ano či ne,Datum,Čas,Datum a čas,Celé číslo,Desetinné číslo,URI&amp;_c_^ IRI&amp;_c_^ URL,Řetězec,Text&#xA;" modelElement="EAID_8DA38A87_2365_CD71_A089_0C8E95A84DA5"/>
+					<tag xmi:id="EAID_D04FB838_F777_29f7_B57E_FCE19605E9D8" name="2. doplnění - datový typ" value="#NOTES#Values: Ano či ne,Datum,Čas,Datum a čas,Celé číslo,Desetinné číslo,URI&amp;_c_^ IRI&amp;_c_^ URL,Řetězec,Text&#10;" modelElement="EAID_8DA38A87_2365_CD71_A089_0C8E95A84DA5"/>
 					<tag xmi:id="EAID_A53E28EF_372E_8737_B5E1_324FF29AFE57" name="2. doplnění - ekvivalentní pojem" modelElement="EAID_8DA38A87_2365_CD71_A089_0C8E95A84DA5"/>
 					<tag xmi:id="EAID_C74F26FE_E95D_7fe9_BA37_0B37DCD1B4FE" name="2. doplnění - související zdroj" modelElement="EAID_8DA38A87_2365_CD71_A089_0C8E95A84DA5"/>
-					<tag xmi:id="EAID_C99A5ACC_408B_8e40_99D5_C1EAFF421F8B" name="3. rpp - je pojem sdílen v PPDF?" value="#NOTES#Values: Ano,Ne&#xA;" modelElement="EAID_8DA38A87_2365_CD71_A089_0C8E95A84DA5"/>
-					<tag xmi:id="EAID_4E7BB4B7_BFB6_e2bf_AC75_7AEEDE8E6D28" name="3. rpp - je pojem veřejný?" value="#NOTES#Values: Ano,Ne&#xA;" modelElement="EAID_8DA38A87_2365_CD71_A089_0C8E95A84DA5"/>
+					<tag xmi:id="EAID_C99A5ACC_408B_8e40_99D5_C1EAFF421F8B" name="3. rpp - je pojem sdílen v PPDF?" value="#NOTES#Values: Ano,Ne&#10;" modelElement="EAID_8DA38A87_2365_CD71_A089_0C8E95A84DA5"/>
+					<tag xmi:id="EAID_4E7BB4B7_BFB6_e2bf_AC75_7AEEDE8E6D28" name="3. rpp - je pojem veřejný?" value="#NOTES#Values: Ano,Ne&#10;" modelElement="EAID_8DA38A87_2365_CD71_A089_0C8E95A84DA5"/>
 					<tag xmi:id="EAID_68F296EC_CB0B_abcb_9B67_100C9C3AF51B" name="3. rpp - ustanovení dokládající neveřejnost pojmu" modelElement="EAID_8DA38A87_2365_CD71_A089_0C8E95A84DA5"/>
-					<tag xmi:id="EAID_CC74F10B_638A_5763_85B4_08F9AE7CCAE2" name="4. 360/2023 - typ obsahu údaje" value="#NOTES#Values: Identifikační,Evidenční,Statistické&#xA;" modelElement="EAID_8DA38A87_2365_CD71_A089_0C8E95A84DA5"/>
-					<tag xmi:id="EAID_7D019E39_3838_c738_AB4E_EB049E41AFD0" name="4. 360/2023 - způsob sdílení údaje" value="#NOTES#Values: Veřejně přístupné,Poskytované na žádost,Zpřístupňované pro výkon agendy,Nesdílené&#xA;" modelElement="EAID_8DA38A87_2365_CD71_A089_0C8E95A84DA5"/>
-					<tag xmi:id="EAID_B4E5A40A_3E09_ab3e_B0D2_D522A4D955F9" name="4. 360/2023 - způsob získání údaje" value="#NOTES#Values: Základních registrů,Jiných agend,Vlastní,Provozní&#xA;" modelElement="EAID_8DA38A87_2365_CD71_A089_0C8E95A84DA5"/>
+					<tag xmi:id="EAID_CC74F10B_638A_5763_85B4_08F9AE7CCAE2" name="4. 360/2023 - typ obsahu údaje" value="#NOTES#Values: Identifikační,Evidenční,Statistické&#10;" modelElement="EAID_8DA38A87_2365_CD71_A089_0C8E95A84DA5"/>
+					<tag xmi:id="EAID_7D019E39_3838_c738_AB4E_EB049E41AFD0" name="4. 360/2023 - způsob sdílení údaje" value="#NOTES#Values: Veřejně přístupné,Poskytované na žádost,Zpřístupňované pro výkon agendy,Nesdílené&#10;" modelElement="EAID_8DA38A87_2365_CD71_A089_0C8E95A84DA5"/>
+					<tag xmi:id="EAID_B4E5A40A_3E09_ab3e_B0D2_D522A4D955F9" name="4. 360/2023 - způsob získání údaje" value="#NOTES#Values: Základních registrů,Jiných agend,Vlastní,Provozní&#10;" modelElement="EAID_8DA38A87_2365_CD71_A089_0C8E95A84DA5"/>
 					<tag xmi:id="EAID_5F3C3DAD_7E4C_777e_B154_A286DCCF6171" name="identifikátor" modelElement="EAID_8DA38A87_2365_CD71_A089_0C8E95A84DA5"/>
 				</tags>
 				<xrefs value="$XREFPROP=$XID={7112A3B4-F924-4784-9FA6-885BEAB11EB9}$XID;$NAM=Stereotypes$NAM;$TYP=element property$TYP;$VIS=Public$VIS;$PAR=0$PAR;$DES=@STEREO;Name=typVlastnosti;FQName=Slovníky::typVlastnosti;@ENDSTEREO;$DES;$CLT={8DA38A87-2365-CD71-A089-0C8E95A84DA5}$CLT;$ENDXREF;"/>
@@ -254,15 +273,15 @@
 					<tag xmi:id="EAID_D9C919CE_91ED_e191_B0C8_1B170F4B9F59" name="1. základ - popis" value="Řidičský průkaz obsahuje název úřadu,který řidičský průkaz vydal (což je vždy obecní úřad obce s rozšířenou působností)." modelElement="EAID_B651C3DA_B1FB_97AB_95F5_0A8CFA4A5BF7"/>
 					<tag xmi:id="EAID_DA780FEC_880B_9088_B190_757C89CA8EBD" name="1. základ - zdroj" value="https://e-sbirka.gov.cz/eli/cz/sb/2000/361/2024-10-01/dokument/norma/cast_1/hlava_3/dil_2/par_105/odst_1/pism_i" modelElement="EAID_B651C3DA_B1FB_97AB_95F5_0A8CFA4A5BF7"/>
 					<tag xmi:id="EAID_7FE252F9_6138_2b61_8E23_8A4FF2060CAB" name="2. doplnění - alternativní název" modelElement="EAID_B651C3DA_B1FB_97AB_95F5_0A8CFA4A5BF7"/>
-					<tag xmi:id="EAID_D04FB838_F777_29f7_B189_D8D1CCF35C28" name="2. doplnění - datový typ" value="Řetězec#NOTES#Values: Ano či ne,Datum,Čas,Datum a čas,Celé číslo,Desetinné číslo,URI&amp;_c_^ IRI&amp;_c_^ URL,Řetězec,Text&#xA;" modelElement="EAID_B651C3DA_B1FB_97AB_95F5_0A8CFA4A5BF7"/>
+					<tag xmi:id="EAID_D04FB838_F777_29f7_B189_D8D1CCF35C28" name="2. doplnění - datový typ" value="Řetězec#NOTES#Values: Ano či ne,Datum,Čas,Datum a čas,Celé číslo,Desetinné číslo,URI&amp;_c_^ IRI&amp;_c_^ URL,Řetězec,Text&#10;" modelElement="EAID_B651C3DA_B1FB_97AB_95F5_0A8CFA4A5BF7"/>
 					<tag xmi:id="EAID_A53E28EF_372E_8737_A079_DBC681DDDCB7" name="2. doplnění - ekvivalentní pojem" modelElement="EAID_B651C3DA_B1FB_97AB_95F5_0A8CFA4A5BF7"/>
 					<tag xmi:id="EAID_C74F26FE_E95D_7fe9_B764_128A170AA32A" name="2. doplnění - související zdroj" modelElement="EAID_B651C3DA_B1FB_97AB_95F5_0A8CFA4A5BF7"/>
-					<tag xmi:id="EAID_C99A5ACC_408B_8e40_9714_25F59DD2DD9F" name="3. rpp - je pojem sdílen v PPDF?" value="Ano#NOTES#Values: Ano,Ne&#xA;" modelElement="EAID_B651C3DA_B1FB_97AB_95F5_0A8CFA4A5BF7"/>
-					<tag xmi:id="EAID_4E7BB4B7_BFB6_e2bf_9E8F_C4CCE82BE60B" name="3. rpp - je pojem veřejný?" value="Ano#NOTES#Values: Ano,Ne&#xA;" modelElement="EAID_B651C3DA_B1FB_97AB_95F5_0A8CFA4A5BF7"/>
+					<tag xmi:id="EAID_C99A5ACC_408B_8e40_9714_25F59DD2DD9F" name="3. rpp - je pojem sdílen v PPDF?" value="Ano#NOTES#Values: Ano,Ne&#10;" modelElement="EAID_B651C3DA_B1FB_97AB_95F5_0A8CFA4A5BF7"/>
+					<tag xmi:id="EAID_4E7BB4B7_BFB6_e2bf_9E8F_C4CCE82BE60B" name="3. rpp - je pojem veřejný?" value="Ano#NOTES#Values: Ano,Ne&#10;" modelElement="EAID_B651C3DA_B1FB_97AB_95F5_0A8CFA4A5BF7"/>
 					<tag xmi:id="EAID_68F296EC_CB0B_abcb_AB65_75FE995F28C7" name="3. rpp - ustanovení dokládající neveřejnost pojmu" modelElement="EAID_B651C3DA_B1FB_97AB_95F5_0A8CFA4A5BF7"/>
-					<tag xmi:id="EAID_CC74F10B_638A_5763_90C5_98789A222D0D" name="4. 360/2023 - typ obsahu údaje" value="#NOTES#Values: Identifikační,Evidenční,Statistické&#xA;" modelElement="EAID_B651C3DA_B1FB_97AB_95F5_0A8CFA4A5BF7"/>
-					<tag xmi:id="EAID_7D019E39_3838_c738_9264_40B3E02C6233" name="4. 360/2023 - způsob sdílení údaje" value="#NOTES#Values: Veřejně přístupné,Poskytované na žádost,Zpřístupňované pro výkon agendy,Nesdílené&#xA;" modelElement="EAID_B651C3DA_B1FB_97AB_95F5_0A8CFA4A5BF7"/>
-					<tag xmi:id="EAID_B4E5A40A_3E09_ab3e_844A_96BA256261E7" name="4. 360/2023 - způsob získání údaje" value="#NOTES#Values: Základních registrů,Jiných agend,Vlastní,Provozní&#xA;" modelElement="EAID_B651C3DA_B1FB_97AB_95F5_0A8CFA4A5BF7"/>
+					<tag xmi:id="EAID_CC74F10B_638A_5763_90C5_98789A222D0D" name="4. 360/2023 - typ obsahu údaje" value="#NOTES#Values: Identifikační,Evidenční,Statistické&#10;" modelElement="EAID_B651C3DA_B1FB_97AB_95F5_0A8CFA4A5BF7"/>
+					<tag xmi:id="EAID_7D019E39_3838_c738_9264_40B3E02C6233" name="4. 360/2023 - způsob sdílení údaje" value="#NOTES#Values: Veřejně přístupné,Poskytované na žádost,Zpřístupňované pro výkon agendy,Nesdílené&#10;" modelElement="EAID_B651C3DA_B1FB_97AB_95F5_0A8CFA4A5BF7"/>
+					<tag xmi:id="EAID_B4E5A40A_3E09_ab3e_844A_96BA256261E7" name="4. 360/2023 - způsob získání údaje" value="#NOTES#Values: Základních registrů,Jiných agend,Vlastní,Provozní&#10;" modelElement="EAID_B651C3DA_B1FB_97AB_95F5_0A8CFA4A5BF7"/>
 					<tag xmi:id="EAID_5F3C3DAD_7E4C_777e_B4C0_58C96673090D" name="identifikátor" value="https://data.dia.gov.cz/příkladový-slovník-z-metodiky-popisu-dat/pojem/název-obecního-úřadu-obce-s-rozšířenou-působností" modelElement="EAID_B651C3DA_B1FB_97AB_95F5_0A8CFA4A5BF7"/>
 				</tags>
 				<xrefs value="$XREFPROP=$XID={DDB4410F-17CC-45cb-A5F5-417AA286A503}$XID;$NAM=Stereotypes$NAM;$TYP=element property$TYP;$VIS=Public$VIS;$PAR=0$PAR;$DES=@STEREO;Name=typVlastnosti;FQName=Slovníky::typVlastnosti;@ENDSTEREO;$DES;$CLT={B651C3DA-B1FB-97AB-95F5-0A8CFA4A5BF7}$CLT;$ENDXREF;"/>
@@ -333,15 +352,15 @@
 					<tag xmi:id="EAID_D9C919CE_91ED_e191_8EFB_8D445C234543" name="1. základ - popis" modelElement="EAID_BC95F954_5C07_4462_A477_2422CB448810"/>
 					<tag xmi:id="EAID_DA780FEC_880B_9088_8860_244B74DE4ACD" name="1. základ - zdroj" value="https://e-sbirka.gov.cz/eli/cz/sb/2000/361/2024-07-01/dokument/norma/cast_1/hlava_3/dil_2/par_105/odst_1/pism_a" modelElement="EAID_BC95F954_5C07_4462_A477_2422CB448810"/>
 					<tag xmi:id="EAID_7FE252F9_6138_2b61_88CE_D9722552BAA3" name="2. doplnění - alternativní název" modelElement="EAID_BC95F954_5C07_4462_A477_2422CB448810"/>
-					<tag xmi:id="EAID_D04FB838_F777_29f7_8484_FAD224483701" name="2. doplnění - datový typ" value="Řetězec#NOTES#Values: Ano či ne,Datum,Čas,Datum a čas,Celé číslo,Desetinné číslo,URI&amp;_c_^ IRI&amp;_c_^ URL,Řetězec,Text&#xA;" modelElement="EAID_BC95F954_5C07_4462_A477_2422CB448810"/>
+					<tag xmi:id="EAID_D04FB838_F777_29f7_8484_FAD224483701" name="2. doplnění - datový typ" value="Řetězec#NOTES#Values: Ano či ne,Datum,Čas,Datum a čas,Celé číslo,Desetinné číslo,URI&amp;_c_^ IRI&amp;_c_^ URL,Řetězec,Text&#10;" modelElement="EAID_BC95F954_5C07_4462_A477_2422CB448810"/>
 					<tag xmi:id="EAID_A53E28EF_372E_8737_A516_C6A0794BCC0B" name="2. doplnění - ekvivalentní pojem" modelElement="EAID_BC95F954_5C07_4462_A477_2422CB448810"/>
 					<tag xmi:id="EAID_C74F26FE_E95D_7fe9_B9C8_2B8FD2F686BF" name="2. doplnění - související zdroj" modelElement="EAID_BC95F954_5C07_4462_A477_2422CB448810"/>
-					<tag xmi:id="EAID_C99A5ACC_408B_8e40_8E22_CABC76C26DB4" name="3. rpp - je pojem sdílen v PPDF?" value="Ano#NOTES#Values: Ano,Ne&#xA;" modelElement="EAID_BC95F954_5C07_4462_A477_2422CB448810"/>
-					<tag xmi:id="EAID_4E7BB4B7_BFB6_e2bf_9DF1_424AC7B16295" name="3. rpp - je pojem veřejný?" value="Ne#NOTES#Values: Ano,Ne&#xA;" modelElement="EAID_BC95F954_5C07_4462_A477_2422CB448810"/>
+					<tag xmi:id="EAID_C99A5ACC_408B_8e40_8E22_CABC76C26DB4" name="3. rpp - je pojem sdílen v PPDF?" value="Ano#NOTES#Values: Ano,Ne&#10;" modelElement="EAID_BC95F954_5C07_4462_A477_2422CB448810"/>
+					<tag xmi:id="EAID_4E7BB4B7_BFB6_e2bf_9DF1_424AC7B16295" name="3. rpp - je pojem veřejný?" value="Ne#NOTES#Values: Ano,Ne&#10;" modelElement="EAID_BC95F954_5C07_4462_A477_2422CB448810"/>
 					<tag xmi:id="EAID_68F296EC_CB0B_abcb_AB0B_52ED11E7E0B8" name="3. rpp - ustanovení dokládající neveřejnost pojmu" modelElement="EAID_BC95F954_5C07_4462_A477_2422CB448810"/>
-					<tag xmi:id="EAID_CC74F10B_638A_5763_95D4_E77FBEC492D0" name="4. 360/2023 - typ obsahu údaje" value="#NOTES#Values: Identifikační,Evidenční,Statistické&#xA;" modelElement="EAID_BC95F954_5C07_4462_A477_2422CB448810"/>
-					<tag xmi:id="EAID_7D019E39_3838_c738_B47E_43C7883AD45C" name="4. 360/2023 - způsob sdílení údaje" value="#NOTES#Values: Veřejně přístupné,Poskytované na žádost,Zpřístupňované pro výkon agendy,Nesdílené&#xA;" modelElement="EAID_BC95F954_5C07_4462_A477_2422CB448810"/>
-					<tag xmi:id="EAID_B4E5A40A_3E09_ab3e_86B3_4583AC978787" name="4. 360/2023 - způsob získání údaje" value="#NOTES#Values: Základních registrů,Jiných agend,Vlastní,Provozní&#xA;" modelElement="EAID_BC95F954_5C07_4462_A477_2422CB448810"/>
+					<tag xmi:id="EAID_CC74F10B_638A_5763_95D4_E77FBEC492D0" name="4. 360/2023 - typ obsahu údaje" value="#NOTES#Values: Identifikační,Evidenční,Statistické&#10;" modelElement="EAID_BC95F954_5C07_4462_A477_2422CB448810"/>
+					<tag xmi:id="EAID_7D019E39_3838_c738_B47E_43C7883AD45C" name="4. 360/2023 - způsob sdílení údaje" value="#NOTES#Values: Veřejně přístupné,Poskytované na žádost,Zpřístupňované pro výkon agendy,Nesdílené&#10;" modelElement="EAID_BC95F954_5C07_4462_A477_2422CB448810"/>
+					<tag xmi:id="EAID_B4E5A40A_3E09_ab3e_86B3_4583AC978787" name="4. 360/2023 - způsob získání údaje" value="#NOTES#Values: Základních registrů,Jiných agend,Vlastní,Provozní&#10;" modelElement="EAID_BC95F954_5C07_4462_A477_2422CB448810"/>
 					<tag xmi:id="EAID_5F3C3DAD_7E4C_777e_9B74_95C80933F0E6" name="identifikátor" value="https://data.dia.gov.cz/příkladový-slovník-z-metodiky-popisu-dat/pojem/příjmení-držitele-řidičského-průkazu" modelElement="EAID_BC95F954_5C07_4462_A477_2422CB448810"/>
 				</tags>
 				<xrefs value="$XREFPROP=$XID={0432A483-634F-40ba-AB58-84B03D57BE06}$XID;$NAM=Stereotypes$NAM;$TYP=element property$TYP;$VIS=Public$VIS;$PAR=0$PAR;$DES=@STEREO;Name=typVlastnosti;FQName=Slovníky::typVlastnosti;@ENDSTEREO;$DES;$CLT={BC95F954-5C07-4462-A477-2422CB448810}$CLT;$ENDXREF;"/>
@@ -351,31 +370,31 @@
 				</links>
 			</element>
 			<element xmi:idref="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC" xmi:type="uml:Class" name="Příkladová datová sada o řidičských průkazech" scope="public">
-				<model package="EAPK_842AFC0C_7020_E3B8_952D_7A5247F840C6" tpos="0" ea_localid="32" ea_eleType="element"/>
+				<model package="EAPK_32D81158_3E45_4EF8_BF13_FFB61725FCB2" tpos="0" ea_localid="32" ea_eleType="element"/>
 				<properties isSpecification="false" sType="Class" nType="0" scope="public" stereotype="datovaSada" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
 				<project author="BinderováAlice" version="1.0" phase="1.0" created="2026-11-10 14:14:27" modified="2026-11-10 14:14:27" complexity="1" status="Proposed"/>
 				<code gentype="Java"/>
 				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
 				<tags>
-					<tag xmi:id="EAID_6B05C2AD_744A_5258_A550_E7FCE13C6DCA" name="dokumentace" value="https://example.org/dokumentace/ridicske-prukazy" modelElement="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC"/>
-					<tag xmi:id="EAID_18DC64FC_81A4_512B_BB16_266872FC2E4E" name="je zahrnuta v isvs" value="1234" modelElement="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC"/>
-					<tag xmi:id="EAID_D3F09266_8BCD_5A06_83CD_F6D0F6958187" name="klíčové slovo" value="řidičský průkaz;řidič" modelElement="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC"/>
-					<tag xmi:id="EAID_93F6BEB2_19E4_5606_A62B_3588A55BBF03" name="koncept euroVoc" modelElement="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC"/>
-					<tag xmi:id="EAID_D4E234B5_2D3E_5BF8_9799_7F5A894E56B4" name="kontaktní bod - email" value="podatelna@md.gov.cz" modelElement="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC"/>
-					<tag xmi:id="EAID_DF683E27_4D9B_5D03_9627_55C9AA7A2936" name="kontaktní bod - jméno" value="Ministerstvo dopravy" modelElement="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC"/>
-					<tag xmi:id="EAID_88BBA7EC_8538_5BDE_B24D_6E8049CC369D" name="metoda sbírání pojmů" value="standard" modelElement="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC"/>
-					<tag xmi:id="EAID_7CC6C8D0_095B_5C96_ACD2_D79A53D98088" name="periodicita aktualizace" value="CONT" modelElement="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC"/>
-					<tag xmi:id="EAID_7058EE35_181A_5919_AA28_1B999C2ADCE3" name="popis" value="Ukázková datová sada o řidičských průkazech." modelElement="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC"/>
-					<tag xmi:id="EAID_C8E33058_CAD9_5381_B757_E37F8C2A14C0" name="poskytovatel" value="00007064" modelElement="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC"/>
-					<tag xmi:id="EAID_E4884C5D_FB43_5B4B_A02C_0342C1E22242" name="právní předpis" value="https://e-sbirka.gov.cz/eli/cz/sb/2000/361" modelElement="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC"/>
-					<tag xmi:id="EAID_2CE2FED0_1773_5AC1_840C_D5D86A9A1539" name="specifikace" value="https://example.org/specifikace/ridicske-prukazy" modelElement="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC"/>
-					<tag xmi:id="EAID_3372BBC8_73E8_5824_A58C_BE3E0107D94B" name="téma" value="GOVE" modelElement="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC"/>
-					<tag xmi:id="EAID_CEE1AE31_ED09_5675_8CFC_1E4F2A33E89A" name="vstupní stránka" value="https://example.org/ridicske-prukazy" modelElement="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC"/>
-					<tag xmi:id="EAID_C25D147B_5482_5A4E_A2A2_82A74D0CAE2E" name="časové pokrytí - konec" modelElement="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC"/>
-					<tag xmi:id="EAID_08EC8AF5_E229_5A91_AE46_27F17161A066" name="časové pokrytí - začátek" value="2024-01-01" modelElement="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC"/>
+					<tag xmi:id="EAID_3D11F3D0_80B3_d580_A550_E7FCE13C6DCA" name="dokumentace" value="https://example.org/dokumentace/ridicske-prukazy" modelElement="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC"/>
+					<tag xmi:id="EAID_8326A097_701A_5470_BB16_266872FC2E4E" name="je zahrnuta v isvs" value="1234" modelElement="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC"/>
+					<tag xmi:id="EAID_54644C52_9DF5_3e9d_83CD_F6D0F6958187" name="klíčové slovo" value="řidičský průkaz;řidič" modelElement="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC"/>
+					<tag xmi:id="EAID_236B35F7_F43A_1ff4_A62B_3588A55BBF03" name="koncept euroVoc" modelElement="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC"/>
+					<tag xmi:id="EAID_C0589301_D7A4_2fd7_9799_7F5A894E56B4" name="kontaktní bod - email" value="podatelna@md.gov.cz" modelElement="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC"/>
+					<tag xmi:id="EAID_C0B550B6_9559_8c95_9627_55C9AA7A2936" name="kontaktní bod - jméno" value="Ministerstvo dopravy" modelElement="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC"/>
+					<tag xmi:id="EAID_70B91AAF_D6F2_98d6_B24D_6E8049CC369D" name="metoda sbírání pojmů" value="standard" modelElement="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC"/>
+					<tag xmi:id="EAID_78D37F7B_78DE_8e78_ACD2_D79A53D98088" name="periodicita aktualizace" value="CONT" modelElement="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC"/>
+					<tag xmi:id="EAID_082980EB_DF8E_49df_AA28_1B999C2ADCE3" name="popis" value="Ukázková datová sada o řidičských průkazech." modelElement="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC"/>
+					<tag xmi:id="EAID_566A1995_42D8_9f42_B757_E37F8C2A14C0" name="poskytovatel" value="00007064" modelElement="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC"/>
+					<tag xmi:id="EAID_B8A066F2_ECF5_c4ec_A02C_0342C1E22242" name="právní předpis" value="https://e-sbirka.gov.cz/eli/cz/sb/2000/361" modelElement="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC"/>
+					<tag xmi:id="EAID_880C5197_DE7A_cfde_840C_D5D86A9A1539" name="specifikace" value="https://example.org/specifikace/ridicske-prukazy" modelElement="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC"/>
+					<tag xmi:id="EAID_0043898B_1FCE_b11f_A58C_BE3E0107D94B" name="téma" value="GOVE" modelElement="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC"/>
+					<tag xmi:id="EAID_57253931_7F94_da7f_8CFC_1E4F2A33E89A" name="vstupní stránka" value="https://example.org/ridicske-prukazy" modelElement="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC"/>
+					<tag xmi:id="EAID_B715A382_7C85_d57c_A2A2_82A74D0CAE2E" name="časové pokrytí - konec" modelElement="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC"/>
+					<tag xmi:id="EAID_408F6F5F_9522_a995_AE46_27F17161A066" name="časové pokrytí - začátek" value="2024-01-01" modelElement="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC"/>
 				</tags>
 				<xrefs value="$XREFPROP=$XID={DAF5E601-3D98-49d8-8AC9-E00DED42A6C9}$XID;$NAM=Stereotypes$NAM;$TYP=element property$TYP;$VIS=Public$VIS;$PAR=0$PAR;$DES=@STEREO;Name=datovaSada;FQName=Slovníky::datovaSada;@ENDSTEREO;$DES;$CLT={AE5907DD-A41F-0FBD-8A86-BFD51D55A3CC}$CLT;$ENDXREF;"/>
-				<extendedProperties tagged="0" package_name="Příkladový slovník z metodiky popisu dat"/>
+				<extendedProperties tagged="0" package_name="Rozhraní"/>
 				<links>
 					<Association xmi:id="EAID_806E70F9_CF73_40E3_B57D_4EE14112F017" start="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC" end="EAID_9D480A35_857A_8C1E_8332_08C740760AF6"/>
 					<Association xmi:id="EAID_9A2C71BB_7807_ADB0_B974_C4525AA74EB4" start="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC" end="EAID_89DEDEE3_EE64_509D_BBDF_9A7E04C4F437"/>
@@ -384,62 +403,62 @@
 				</links>
 			</element>
 			<element xmi:idref="EAID_840D1F67_DBEA_9F72_807C_E2590298EBD1" xmi:type="uml:Class" name="Příkladová distribuce API" scope="public">
-				<model package="EAPK_842AFC0C_7020_E3B8_952D_7A5247F840C6" tpos="0" ea_localid="34" ea_eleType="element"/>
+				<model package="EAPK_32D81158_3E45_4EF8_BF13_FFB61725FCB2" tpos="0" ea_localid="34" ea_eleType="element"/>
 				<properties isSpecification="false" sType="Class" nType="0" scope="public" stereotype="distribuceDatovaSluzba" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
 				<project author="BinderováAlice" version="1.0" phase="1.0" created="2026-11-10 14:14:27" modified="2026-11-10 14:14:27" complexity="1" status="Proposed"/>
 				<code gentype="Java"/>
 				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
 				<tags>
-					<tag xmi:id="EAID_6F03E975_C7DC_5C89_BEAD_77B143B47ADE" name="podmínky užití - autor" value="Ministerstvo dopravy" modelElement="EAID_840D1F67_DBEA_9F72_807C_E2590298EBD1"/>
-					<tag xmi:id="EAID_0ED14F51_847A_5925_8F27_D73D22FF0B31" name="podmínky užití - autor databáze" value="Ministerstvo dopravy" modelElement="EAID_840D1F67_DBEA_9F72_807C_E2590298EBD1"/>
-					<tag xmi:id="EAID_475AEB2E_893A_5398_890A_7E9DD0BC3F41" name="podmínky užití - autorské dílo" value="https://creativecommons.org/licenses/by/4.0/" modelElement="EAID_840D1F67_DBEA_9F72_807C_E2590298EBD1"/>
-					<tag xmi:id="EAID_73B4046E_1243_5700_9FE8_3D07039C3C39" name="podmínky užití - databáze chráněná zvláštními právy" value="https://creativecommons.org/publicdomain/zero/1.0/" modelElement="EAID_840D1F67_DBEA_9F72_807C_E2590298EBD1"/>
-					<tag xmi:id="EAID_1EE28BFC_A572_5C7E_8BDB_FE5D0B29D87C" name="podmínky užití - databáze jako autorské dílo" value="https://creativecommons.org/licenses/by/4.0/" modelElement="EAID_840D1F67_DBEA_9F72_807C_E2590298EBD1"/>
-					<tag xmi:id="EAID_98E4595C_440A_5FBC_83CF_57DC00205E30" name="podmínky užití - osobní údaje" modelElement="EAID_840D1F67_DBEA_9F72_807C_E2590298EBD1"/>
-					<tag xmi:id="EAID_4FCBCECE_B0CE_537F_B0ED_60F5E229F23F" name="právní předpis" value="https://e-sbirka.gov.cz/eli/cz/sb/2000/361" modelElement="EAID_840D1F67_DBEA_9F72_807C_E2590298EBD1"/>
-					<tag xmi:id="EAID_E6EC0023_BCDE_581D_A484_8A59BDEAA64B" name="přístupová služba - dokumentace" value="https://example.org/api/dokumentace" modelElement="EAID_840D1F67_DBEA_9F72_807C_E2590298EBD1"/>
-					<tag xmi:id="EAID_99C9DC5D_D7C2_5829_9B95_E690609F2322" name="přístupová služba - popis přístupového bodu" value="https://example.org/api/popis" modelElement="EAID_840D1F67_DBEA_9F72_807C_E2590298EBD1"/>
-					<tag xmi:id="EAID_8A17A379_C796_5D6F_BE8C_2997E6DA8E9D" name="přístupová služba - právní předpis" modelElement="EAID_840D1F67_DBEA_9F72_807C_E2590298EBD1"/>
-					<tag xmi:id="EAID_0093B245_60F5_5B34_9C05_1E9F75687582" name="přístupová služba - přístupový bod" value="https://example.org/api/ridicske-prukazy" modelElement="EAID_840D1F67_DBEA_9F72_807C_E2590298EBD1"/>
-					<tag xmi:id="EAID_35D66897_68F8_538B_9115_92F5590D505D" name="přístupová služba - specifikace" value="https://example.org/api/openapi.json" modelElement="EAID_840D1F67_DBEA_9F72_807C_E2590298EBD1"/>
-					<tag xmi:id="EAID_8CE92CBC_8785_5297_ABDC_1E9BF6D1A4B1" name="přístupové url" value="https://example.org/api/ridicske-prukazy" modelElement="EAID_840D1F67_DBEA_9F72_807C_E2590298EBD1"/>
-					<tag xmi:id="EAID_961CC695_5E67_585A_B177_21C135209D52" name="typ obsahu sdílených údajů" value="Evidenční" modelElement="EAID_840D1F67_DBEA_9F72_807C_E2590298EBD1"/>
-					<tag xmi:id="EAID_7D587A0F_9AA0_5432_8949_5BE26FB487DA" name="způsob sdílení údajů" value="Veřejně přístupné" modelElement="EAID_840D1F67_DBEA_9F72_807C_E2590298EBD1"/>
-					<tag xmi:id="EAID_41ACA278_23A5_5FB8_AF01_2DB85026806E" name="způsob získání sdílených údajů" value="Vlastní" modelElement="EAID_840D1F67_DBEA_9F72_807C_E2590298EBD1"/>
+					<tag xmi:id="EAID_A1FDBD24_5C4D_885c_BEAD_77B143B47ADE" name="podmínky užití - autor" value="Ministerstvo dopravy" modelElement="EAID_840D1F67_DBEA_9F72_807C_E2590298EBD1"/>
+					<tag xmi:id="EAID_A7004F00_0C49_9f0c_8F27_D73D22FF0B31" name="podmínky užití - autor databáze" value="Ministerstvo dopravy" modelElement="EAID_840D1F67_DBEA_9F72_807C_E2590298EBD1"/>
+					<tag xmi:id="EAID_001485F7_3E20_bc3e_890A_7E9DD0BC3F41" name="podmínky užití - autorské dílo" value="https://creativecommons.org/licenses/by/4.0/" modelElement="EAID_840D1F67_DBEA_9F72_807C_E2590298EBD1"/>
+					<tag xmi:id="EAID_A4DB0500_B0C9_1db0_9FE8_3D07039C3C39" name="podmínky užití - databáze chráněná zvláštními právy" value="https://creativecommons.org/publicdomain/zero/1.0/" modelElement="EAID_840D1F67_DBEA_9F72_807C_E2590298EBD1"/>
+					<tag xmi:id="EAID_43C8A978_F561_02f5_8BDB_FE5D0B29D87C" name="podmínky užití - databáze jako autorské dílo" value="https://creativecommons.org/licenses/by/4.0/" modelElement="EAID_840D1F67_DBEA_9F72_807C_E2590298EBD1"/>
+					<tag xmi:id="EAID_4A049895_6F9E_116f_83CF_57DC00205E30" name="podmínky užití - osobní údaje" modelElement="EAID_840D1F67_DBEA_9F72_807C_E2590298EBD1"/>
+					<tag xmi:id="EAID_B8A066F2_ED1B_16ed_B0ED_60F5E229F23F" name="právní předpis" value="https://e-sbirka.gov.cz/eli/cz/sb/2000/361" modelElement="EAID_840D1F67_DBEA_9F72_807C_E2590298EBD1"/>
+					<tag xmi:id="EAID_91ADDD1A_9A63_4c9a_A484_8A59BDEAA64B" name="přístupová služba - dokumentace" value="https://example.org/api/dokumentace" modelElement="EAID_840D1F67_DBEA_9F72_807C_E2590298EBD1"/>
+					<tag xmi:id="EAID_2AB64186_344F_7234_9B95_E690609F2322" name="přístupová služba - popis přístupového bodu" value="https://example.org/api/popis" modelElement="EAID_840D1F67_DBEA_9F72_807C_E2590298EBD1"/>
+					<tag xmi:id="EAID_0B4843FC_E8A5_f1e8_BE8C_2997E6DA8E9D" name="přístupová služba - právní předpis" modelElement="EAID_840D1F67_DBEA_9F72_807C_E2590298EBD1"/>
+					<tag xmi:id="EAID_63F4D143_75EC_9e75_9C05_1E9F75687582" name="přístupová služba - přístupový bod" value="https://example.org/api/ridicske-prukazy" modelElement="EAID_840D1F67_DBEA_9F72_807C_E2590298EBD1"/>
+					<tag xmi:id="EAID_DCA83AE1_F82A_46f8_9115_92F5590D505D" name="přístupová služba - specifikace" value="https://example.org/api/openapi.json" modelElement="EAID_840D1F67_DBEA_9F72_807C_E2590298EBD1"/>
+					<tag xmi:id="EAID_0FE35B63_E18C_59e1_ABDC_1E9BF6D1A4B1" name="přístupové url" value="https://example.org/api/ridicske-prukazy" modelElement="EAID_840D1F67_DBEA_9F72_807C_E2590298EBD1"/>
+					<tag xmi:id="EAID_CC74F10B_A934_1ca9_B177_21C135209D52" name="4. 360/2023 - typ obsahu údaje" value="Evidenční" modelElement="EAID_840D1F67_DBEA_9F72_807C_E2590298EBD1"/>
+					<tag xmi:id="EAID_7D019E39_42E2_ab42_8949_5BE26FB487DA" name="4. 360/2023 - způsob sdílení údaje" value="Veřejně přístupné" modelElement="EAID_840D1F67_DBEA_9F72_807C_E2590298EBD1"/>
+					<tag xmi:id="EAID_B4E5A40A_48B3_8f48_AF01_2DB85026806E" name="4. 360/2023 - způsob získání údaje" value="Vlastní" modelElement="EAID_840D1F67_DBEA_9F72_807C_E2590298EBD1"/>
 				</tags>
 				<xrefs value="$XREFPROP=$XID={8D1CC747-516B-4d34-B710-728DADF09B5D}$XID;$NAM=Stereotypes$NAM;$TYP=element property$TYP;$VIS=Public$VIS;$PAR=0$PAR;$DES=@STEREO;Name=distribuceDatovaSluzba;FQName=Slovníky::distribuceDatovaSluzba;@ENDSTEREO;$DES;$CLT={840D1F67-DBEA-9F72-807C-E2590298EBD1}$CLT;$ENDXREF;"/>
-				<extendedProperties tagged="0" package_name="Příkladový slovník z metodiky popisu dat"/>
+				<extendedProperties tagged="0" package_name="Rozhraní"/>
 				<links>
 					<Association xmi:id="EAID_B914A23E_3B84_CFE5_9DAD_FAFCCB0DABE0" start="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC" end="EAID_840D1F67_DBEA_9F72_807C_E2590298EBD1"/>
 				</links>
 			</element>
 			<element xmi:idref="EAID_9D480A35_857A_8C1E_8332_08C740760AF6" xmi:type="uml:Class" name="Příkladová distribuce CSV" scope="public">
-				<model package="EAPK_842AFC0C_7020_E3B8_952D_7A5247F840C6" tpos="0" ea_localid="33" ea_eleType="element"/>
+				<model package="EAPK_32D81158_3E45_4EF8_BF13_FFB61725FCB2" tpos="0" ea_localid="33" ea_eleType="element"/>
 				<properties isSpecification="false" sType="Class" nType="0" scope="public" stereotype="distribuceSouborKeStazeni" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
 				<project author="BinderováAlice" version="1.0" phase="1.0" created="2026-11-10 14:14:27" modified="2026-11-10 14:14:27" complexity="1" status="Proposed"/>
 				<code gentype="Java"/>
 				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
 				<tags>
-					<tag xmi:id="EAID_047A758B_8ADC_5022_8107_9C5D9685FF66" name="formát" value="CSV" modelElement="EAID_9D480A35_857A_8C1E_8332_08C740760AF6"/>
-					<tag xmi:id="EAID_F56A4B61_93FE_5A6B_8EFC_384DD52CD0D2" name="podmínky užití - autor" value="Ministerstvo dopravy" modelElement="EAID_9D480A35_857A_8C1E_8332_08C740760AF6"/>
-					<tag xmi:id="EAID_BEB285F0_CEC2_5D80_B4A6_091CD0A9BAD9" name="podmínky užití - autor databáze" value="Ministerstvo dopravy" modelElement="EAID_9D480A35_857A_8C1E_8332_08C740760AF6"/>
-					<tag xmi:id="EAID_A62F3A6D_9B8E_50B3_A582_B426560513C0" name="podmínky užití - autorské dílo" value="https://creativecommons.org/licenses/by/4.0/" modelElement="EAID_9D480A35_857A_8C1E_8332_08C740760AF6"/>
-					<tag xmi:id="EAID_D65C028D_91ED_527D_9EF0_A774F77684B6" name="podmínky užití - databáze chráněná zvláštními právy" value="https://creativecommons.org/publicdomain/zero/1.0/" modelElement="EAID_9D480A35_857A_8C1E_8332_08C740760AF6"/>
-					<tag xmi:id="EAID_108E6DF8_E69A_5435_AE8A_22A1B9FC6152" name="podmínky užití - databáze jako autorské dílo" value="https://creativecommons.org/licenses/by/4.0/" modelElement="EAID_9D480A35_857A_8C1E_8332_08C740760AF6"/>
-					<tag xmi:id="EAID_94F730DB_2FD9_5113_A90A_0EEEFA6021D2" name="podmínky užití - osobní údaje" modelElement="EAID_9D480A35_857A_8C1E_8332_08C740760AF6"/>
-					<tag xmi:id="EAID_E7F66BFF_731A_581B_BDC0_07D5BBDF6257" name="právní předpis" value="https://e-sbirka.gov.cz/eli/cz/sb/2000/361" modelElement="EAID_9D480A35_857A_8C1E_8332_08C740760AF6"/>
-					<tag xmi:id="EAID_15619291_EADC_5E2D_80AA_4C10A0910FED" name="přístupové url" value="https://example.org/ridicske-prukazy.csv" modelElement="EAID_9D480A35_857A_8C1E_8332_08C740760AF6"/>
-					<tag xmi:id="EAID_5C250DFC_4C1C_5FBE_BC03_C367F0F88EE3" name="schéma" value="https://example.org/schema/ridicske-prukazy.csvw.json" modelElement="EAID_9D480A35_857A_8C1E_8332_08C740760AF6"/>
-					<tag xmi:id="EAID_6E32CF00_E578_5D49_8D70_B4B37F418DFF" name="soubor ke stažení" value="https://example.org/ridicske-prukazy.csv" modelElement="EAID_9D480A35_857A_8C1E_8332_08C740760AF6"/>
-					<tag xmi:id="EAID_6CD732CA_1BEF_5FE0_AF5B_29DA1BA506DA" name="typ média" value="text/csv" modelElement="EAID_9D480A35_857A_8C1E_8332_08C740760AF6"/>
-					<tag xmi:id="EAID_24DA1994_E1D1_5F93_B57F_32CC6D0F62C1" name="typ média balíčku" modelElement="EAID_9D480A35_857A_8C1E_8332_08C740760AF6"/>
-					<tag xmi:id="EAID_F97A89BB_298C_5C9E_8F41_8A13135EA783" name="typ média komprese" modelElement="EAID_9D480A35_857A_8C1E_8332_08C740760AF6"/>
-					<tag xmi:id="EAID_EF8C490B_1D3A_5D95_9654_C69AC80FEE9B" name="typ obsahu sdílených údajů" value="Evidenční" modelElement="EAID_9D480A35_857A_8C1E_8332_08C740760AF6"/>
-					<tag xmi:id="EAID_25E89AC6_76EC_53C0_A13D_ECA6481FB89A" name="způsob sdílení údajů" value="Veřejně přístupné" modelElement="EAID_9D480A35_857A_8C1E_8332_08C740760AF6"/>
-					<tag xmi:id="EAID_A6076B7C_87F5_5987_ABB6_AB08C52FAECF" name="způsob získání sdílených údajů" value="Vlastní" modelElement="EAID_9D480A35_857A_8C1E_8332_08C740760AF6"/>
+					<tag xmi:id="EAID_F6074069_D62A_0fd6_8107_9C5D9685FF66" name="formát" value="CSV" modelElement="EAID_9D480A35_857A_8C1E_8332_08C740760AF6"/>
+					<tag xmi:id="EAID_A1FDBD24_B4E5_d3b4_8EFC_384DD52CD0D2" name="podmínky užití - autor" value="Ministerstvo dopravy" modelElement="EAID_9D480A35_857A_8C1E_8332_08C740760AF6"/>
+					<tag xmi:id="EAID_A7004F00_8FE1_738f_B4A6_091CD0A9BAD9" name="podmínky užití - autor databáze" value="Ministerstvo dopravy" modelElement="EAID_9D480A35_857A_8C1E_8332_08C740760AF6"/>
+					<tag xmi:id="EAID_001485F7_AEB8_c2ae_A582_B426560513C0" name="podmínky užití - autorské dílo" value="https://creativecommons.org/licenses/by/4.0/" modelElement="EAID_9D480A35_857A_8C1E_8332_08C740760AF6"/>
+					<tag xmi:id="EAID_A4DB0500_7061_d670_9EF0_A774F77684B6" name="podmínky užití - databáze chráněná zvláštními právy" value="https://creativecommons.org/publicdomain/zero/1.0/" modelElement="EAID_9D480A35_857A_8C1E_8332_08C740760AF6"/>
+					<tag xmi:id="EAID_43C8A978_8FF9_f68f_AE8A_22A1B9FC6152" name="podmínky užití - databáze jako autorské dílo" value="https://creativecommons.org/licenses/by/4.0/" modelElement="EAID_9D480A35_857A_8C1E_8332_08C740760AF6"/>
+					<tag xmi:id="EAID_4A049895_2D36_402d_A90A_0EEEFA6021D2" name="podmínky užití - osobní údaje" modelElement="EAID_9D480A35_857A_8C1E_8332_08C740760AF6"/>
+					<tag xmi:id="EAID_B8A066F2_2DB3_3f2d_BDC0_07D5BBDF6257" name="právní předpis" value="https://e-sbirka.gov.cz/eli/cz/sb/2000/361" modelElement="EAID_9D480A35_857A_8C1E_8332_08C740760AF6"/>
+					<tag xmi:id="EAID_0FE35B63_2224_8222_80AA_4C10A0910FED" name="přístupové url" value="https://example.org/ridicske-prukazy.csv" modelElement="EAID_9D480A35_857A_8C1E_8332_08C740760AF6"/>
+					<tag xmi:id="EAID_137DAF35_44F6_8644_BC03_C367F0F88EE3" name="schéma" value="https://example.org/schema/ridicske-prukazy.csvw.json" modelElement="EAID_9D480A35_857A_8C1E_8332_08C740760AF6"/>
+					<tag xmi:id="EAID_4BBE9470_6F91_996f_8D70_B4B37F418DFF" name="soubor ke stažení" value="https://example.org/ridicske-prukazy.csv" modelElement="EAID_9D480A35_857A_8C1E_8332_08C740760AF6"/>
+					<tag xmi:id="EAID_73D665E1_B002_fcb0_AF5B_29DA1BA506DA" name="typ média" value="text/csv" modelElement="EAID_9D480A35_857A_8C1E_8332_08C740760AF6"/>
+					<tag xmi:id="EAID_4E3DCCAA_A7CB_18a7_B57F_32CC6D0F62C1" name="typ média balíčku" modelElement="EAID_9D480A35_857A_8C1E_8332_08C740760AF6"/>
+					<tag xmi:id="EAID_932149E7_8928_5789_8F41_8A13135EA783" name="typ média komprese" modelElement="EAID_9D480A35_857A_8C1E_8332_08C740760AF6"/>
+					<tag xmi:id="EAID_CC74F10B_19CC_2319_9654_C69AC80FEE9B" name="4. 360/2023 - typ obsahu údaje" value="Evidenční" modelElement="EAID_9D480A35_857A_8C1E_8332_08C740760AF6"/>
+					<tag xmi:id="EAID_7D019E39_3F7A_283f_A13D_ECA6481FB89A" name="4. 360/2023 - způsob sdílení údaje" value="Veřejně přístupné" modelElement="EAID_9D480A35_857A_8C1E_8332_08C740760AF6"/>
+					<tag xmi:id="EAID_B4E5A40A_454B_0c45_ABB6_AB08C52FAECF" name="4. 360/2023 - způsob získání údaje" value="Vlastní" modelElement="EAID_9D480A35_857A_8C1E_8332_08C740760AF6"/>
 				</tags>
 				<xrefs value="$XREFPROP=$XID={9CAC28B3-4390-43d3-AC47-2EB5D896369B}$XID;$NAM=Stereotypes$NAM;$TYP=element property$TYP;$VIS=Public$VIS;$PAR=0$PAR;$DES=@STEREO;Name=distribuceSouborKeStazeni;FQName=Slovníky::distribuceSouborKeStazeni;@ENDSTEREO;$DES;$CLT={9D480A35-857A-8C1E-8332-08C740760AF6}$CLT;$ENDXREF;"/>
-				<extendedProperties tagged="0" package_name="Příkladový slovník z metodiky popisu dat"/>
+				<extendedProperties tagged="0" package_name="Rozhraní"/>
 				<links>
 					<Association xmi:id="EAID_806E70F9_CF73_40E3_B57D_4EE14112F017" start="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC" end="EAID_9D480A35_857A_8C1E_8332_08C740760AF6"/>
 				</links>
@@ -567,6 +586,22 @@
 					<Association xmi:id="EAID_874C9973_EE49_074F_9A4A_9783E82DFF80" start="EAID_998C944B_9169_8F1E_B68E_9037BCE1151B" end="EAID_813B44DE_C3EE_8734_80EE_C9B886A5CC1D"/>
 				</links>
 			</element>
+			<element xmi:idref="EAPK_32D81158_3E45_4EF8_BF13_FFB61725FCB2" xmi:type="uml:Package" name="Rozhraní" scope="public">
+				<model package2="EAID_32D81158_3E45_4EF8_BF13_FFB61725FCB2" package="EAPK_9E282B45_D2F2_4C8B_9B97_656060C2E401" tpos="0" ea_localid="36" ea_eleType="package"/>
+				<properties isSpecification="false" sType="Package" nType="0" scope="public" stereotype="rozhraniPackage"/>
+				<project author="BinderováAlice" version="1.0" phase="1.0" created="2025-06-27 14:23:30" modified="2025-07-01 14:18:18" complexity="1" status="Proposed"/>
+				<code gentype="Java"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags>
+					<tag xmi:id="EAID_2515396a_e3a4_5431_BC96_3E8BEBCB66F4" name="adresa LKD" value="https://data.dia.gov.cz/příkladový-slovník-z-metodiky-popisu-dat/" modelElement="EAID_32D81158_3E45_4EF8_BF13_FFB61725FCB2"/>
+				</tags>
+				<xrefs value="$XREFPROP=$XID={42B58B27-78B8-46FC-9039-543B324E237B}$XID;$NAM=Stereotypes$NAM;$TYP=element property$TYP;$VIS=Public$VIS;$PAR=0$PAR;$DES=@STEREO;Name=rozhraniPackage;FQName=Slovníky::rozhraniPackage;@ENDSTEREO;$DES;$CLT={32D81158-3E45-4EF8-BF13-FFB61725FCB2}$CLT;$ENDXREF;"/>
+				<extendedProperties tagged="1" package_name="Příkladový model slovníku a rozhraní"/>
+				<packageproperties version="1.0" tpos="0"/>
+				<paths/>
+				<times created="2025-06-27 14:23:30" modified="2026-11-10 14:14:27" lastloaddate="2025-06-27 14:28:40" lastsavedate="2025-06-27 14:28:40"/>
+				<flags iscontrolled="0" isprotected="0" batchsave="0" batchload="0" usedtd="0" logxml="0" packageFlags=""/>
+			</element>
 		</elements>
 		<connectors>
 			<connector xmi:idref="EAID_BE7F3FD6_884F_5E14_A0FD_E13E818DA6EA" name="sídlí na adrese">
@@ -609,8 +644,8 @@
 					<tag xmi:id="EAID_7FE252F9_C383_e6c3_9FB1_B1ABD29C9C30" name="2. doplnění - alternativní název"/>
 					<tag xmi:id="EAID_A53E28EF_9979_4299_9597_97CE6D23D8AD" name="2. doplnění - ekvivalentní pojem"/>
 					<tag xmi:id="EAID_C74F26FE_AE48_e2ae_B388_258762367035" name="2. doplnění - související zdroj"/>
-					<tag xmi:id="EAID_C99A5ACC_A2D6_49a2_8D19_48F1E41775C1" name="3. rpp - je pojem sdílen v PPDF?" notes="Values: Ano,Ne&#xA;"/>
-					<tag xmi:id="EAID_4E7BB4B7_05C1_c105_ADAA_2BE967F0DB23" name="3. rpp - je pojem veřejný?" notes="Values: Ano,Ne&#xA;"/>
+					<tag xmi:id="EAID_C99A5ACC_A2D6_49a2_8D19_48F1E41775C1" name="3. rpp - je pojem sdílen v PPDF?" notes="Values: Ano,Ne&#10;"/>
+					<tag xmi:id="EAID_4E7BB4B7_05C1_c105_ADAA_2BE967F0DB23" name="3. rpp - je pojem veřejný?" notes="Values: Ano,Ne&#10;"/>
 					<tag xmi:id="EAID_68F296EC_6CB6_536c_B765_3263C47577B3" name="3. rpp - ustanovení dokládající neveřejnost pojmu"/>
 					<tag xmi:id="EAID_5F3C3DAD_1677_3516_AD5C_FA0D98D503FF" name="identifikátor"/>
 				</tags>
@@ -723,12 +758,12 @@
 					<tag xmi:id="EAID_7FE252F9_C383_e6c3_8BBB_C1274F2BBD51" name="2. doplnění - alternativní název"/>
 					<tag xmi:id="EAID_A53E28EF_9979_4299_B4C9_E003204A31FF" name="2. doplnění - ekvivalentní pojem"/>
 					<tag xmi:id="EAID_C74F26FE_AE48_e2ae_BA5C_766B7119A87C" name="2. doplnění - související zdroj"/>
-					<tag xmi:id="EAID_C99A5ACC_A2D6_49a2_AE03_DAE3950F0904" name="3. rpp - je pojem sdílen v PPDF?" notes="Values: Ano,Ne&#xA;"/>
-					<tag xmi:id="EAID_4E7BB4B7_05C1_c105_9B91_C1571EF64688" name="3. rpp - je pojem veřejný?" notes="Values: Ano,Ne&#xA;"/>
+					<tag xmi:id="EAID_C99A5ACC_A2D6_49a2_AE03_DAE3950F0904" name="3. rpp - je pojem sdílen v PPDF?" notes="Values: Ano,Ne&#10;"/>
+					<tag xmi:id="EAID_4E7BB4B7_05C1_c105_9B91_C1571EF64688" name="3. rpp - je pojem veřejný?" notes="Values: Ano,Ne&#10;"/>
 					<tag xmi:id="EAID_68F296EC_6CB6_536c_8180_4BE2C463BAF8" name="3. rpp - ustanovení dokládající neveřejnost pojmu"/>
-					<tag xmi:id="EAID_CC74F10B_B715_afb7_8600_79990786E0C6" name="4. 360/2023 - typ obsahu údaje" notes="Values: Identifikační,Evidenční,Statistické&#xA;"/>
-					<tag xmi:id="EAID_7D019E39_5943_e459_984D_81C6BAF55A41" name="4. 360/2023 - způsob sdílení údaje" notes="Values: Veřejně přístupné,Poskytované na žádost,Zpřístupňované pro výkon agendy,Nesdílené&#xA;"/>
-					<tag xmi:id="EAID_B4E5A40A_5F14_c85f_BCC7_A8A231A2EF26" name="4. 360/2023 - způsob získání údaje" notes="Values: Základních registrů,Jiných agend,Vlastní,Provozní&#xA;"/>
+					<tag xmi:id="EAID_CC74F10B_B715_afb7_8600_79990786E0C6" name="4. 360/2023 - typ obsahu údaje" notes="Values: Identifikační,Evidenční,Statistické&#10;"/>
+					<tag xmi:id="EAID_7D019E39_5943_e459_984D_81C6BAF55A41" name="4. 360/2023 - způsob sdílení údaje" notes="Values: Veřejně přístupné,Poskytované na žádost,Zpřístupňované pro výkon agendy,Nesdílené&#10;"/>
+					<tag xmi:id="EAID_B4E5A40A_5F14_c85f_BCC7_A8A231A2EF26" name="4. 360/2023 - způsob získání údaje" notes="Values: Základních registrů,Jiných agend,Vlastní,Provozní&#10;"/>
 					<tag xmi:id="EAID_5F3C3DAD_1677_3516_8E89_0D152B4ACD70" name="identifikátor" value="https://data.dia.gov.cz/příkladový-slovník-z-metodiky-popisu-dat/pojem/slouží-obci-s-rozšířenou-působností"/>
 				</tags>
 			</connector>
@@ -772,8 +807,8 @@
 					<tag xmi:id="EAID_7FE252F9_C383_e6c3_8616_EDCA19A80B01" name="2. doplnění - alternativní název"/>
 					<tag xmi:id="EAID_A53E28EF_9979_4299_BD1B_AB061568411D" name="2. doplnění - ekvivalentní pojem"/>
 					<tag xmi:id="EAID_C74F26FE_AE48_e2ae_BC95_D50F78358BFE" name="2. doplnění - související zdroj"/>
-					<tag xmi:id="EAID_C99A5ACC_A2D6_49a2_AB6C_6B2B9E6ECFCA" name="3. rpp - je pojem sdílen v PPDF?" notes="Values: Ano,Ne&#xA;"/>
-					<tag xmi:id="EAID_4E7BB4B7_05C1_c105_AD86_5A6B79387B8B" name="3. rpp - je pojem veřejný?" notes="Values: Ano,Ne&#xA;"/>
+					<tag xmi:id="EAID_C99A5ACC_A2D6_49a2_AB6C_6B2B9E6ECFCA" name="3. rpp - je pojem sdílen v PPDF?" notes="Values: Ano,Ne&#10;"/>
+					<tag xmi:id="EAID_4E7BB4B7_05C1_c105_AD86_5A6B79387B8B" name="3. rpp - je pojem veřejný?" notes="Values: Ano,Ne&#10;"/>
 					<tag xmi:id="EAID_68F296EC_6CB6_536c_AB4E_072BB4B6ECF6" name="3. rpp - ustanovení dokládající neveřejnost pojmu"/>
 					<tag xmi:id="EAID_5F3C3DAD_1677_3516_823C_A5A35DD00F87" name="identifikátor"/>
 				</tags>
@@ -818,8 +853,8 @@
 					<role visibility="Public" targetScope="instance"/>
 					<type aggregation="none"/>
 					<constraints/>
-					<modifiers isOrdered="false" isNavigable="true"/>
-					<style value="Owned=0;Navigable=Non-Navigable;"/>
+					<modifiers isOrdered="false" isNavigable="false"/>
+					<style value="Owned=0;Navigable=Unspecified;"/>
 					<documentation/>
 					<xrefs/>
 					<tags/>
@@ -830,21 +865,21 @@
 					<type aggregation="none"/>
 					<constraints/>
 					<modifiers isOrdered="false" isNavigable="false"/>
-					<style value="Owned=0;Navigable=Navigable;"/>
+					<style value="Owned=0;Navigable=Unspecified;"/>
 					<documentation/>
 					<xrefs/>
 					<tags/>
 				</target>
 				<model ea_localid="19"/>
-				<properties ea_type="Association" stereotype="vazbaDatoveSadyDistribuce" direction="Source -&gt; Destination"/>
+				<properties ea_type="Association" stereotype="zpristupneniDatoveSady" direction="Unspecified"/>
 				<modifiers isRoot="false" isLeaf="false"/>
 				<parameterSubstitutions/>
 				<documentation/>
 				<appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
-				<labels mb="«vazbaDatoveSadyDistribuce»" mt="má distribuci"/>
+				<labels mb="«zpristupneniDatoveSady»" mt="má distribuci"/>
 				<extendedProperties/>
 				<style/>
-				<xrefs value="$XREFPROP=$XID={09D41898-201D-4055-BC38-D69852CB074B}$XID;$NAM=Stereotypes$NAM;$TYP=connector property$TYP;$VIS=Public$VIS;$PAR=0$PAR;$DES=@STEREO;Name=vazbaDatoveSadyDistribuce;FQName=Slovníky::vazbaDatoveSadyDistribuce;@ENDSTEREO;$DES;$CLT={806E70F9-CF73-40E3-B57D-4EE14112F017}$CLT;$ENDXREF;"/>
+				<xrefs value="$XREFPROP=$XID={09D41898-201D-4055-BC38-D69852CB074B}$XID;$NAM=Stereotypes$NAM;$TYP=connector property$TYP;$VIS=Public$VIS;$PAR=0$PAR;$DES=@STEREO;Name=zpristupneniDatoveSady;FQName=Slovníky::zpristupneniDatoveSady;@ENDSTEREO;$DES;$CLT={806E70F9-CF73-40E3-B57D-4EE14112F017}$CLT;$ENDXREF;"/>
 				<tags/>
 			</connector>
 			<connector xmi:idref="EAID_9A2C71BB_7807_ADB0_B974_C4525AA74EB4" name="týká se pojmu">
@@ -853,8 +888,8 @@
 					<role visibility="Public" targetScope="instance"/>
 					<type aggregation="none"/>
 					<constraints/>
-					<modifiers isOrdered="false" isNavigable="true"/>
-					<style value="Owned=0;Navigable=Non-Navigable;"/>
+					<modifiers isOrdered="false" isNavigable="false"/>
+					<style value="Owned=0;Navigable=Unspecified;"/>
 					<documentation/>
 					<xrefs/>
 					<tags/>
@@ -865,22 +900,26 @@
 					<type aggregation="none"/>
 					<constraints/>
 					<modifiers isOrdered="false" isNavigable="false"/>
-					<style value="Owned=0;Navigable=Navigable;"/>
+					<style value="Owned=0;Navigable=Unspecified;"/>
 					<documentation/>
 					<xrefs/>
 					<tags/>
 				</target>
 				<model ea_localid="16"/>
-				<properties ea_type="Association" stereotype="sdileniUdaju" direction="Source -&gt; Destination"/>
+				<properties ea_type="Association" stereotype="tykaSePojmu" direction="Unspecified"/>
 				<modifiers isRoot="false" isLeaf="false"/>
 				<parameterSubstitutions/>
 				<documentation/>
 				<appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
-				<labels mb="«sdileniUdaju»" mt="týká se pojmu"/>
+				<labels mb="«tykaSePojmu»" mt="týká se pojmu"/>
 				<extendedProperties/>
 				<style/>
-				<xrefs value="$XREFPROP=$XID={E58642D6-2B9E-445d-8ADF-B9024DCC639F}$XID;$NAM=Stereotypes$NAM;$TYP=connector property$TYP;$VIS=Public$VIS;$PAR=0$PAR;$DES=@STEREO;Name=sdileniUdaju;FQName=Slovníky::sdileniUdaju;@ENDSTEREO;$DES;$CLT={9A2C71BB-7807-ADB0-B974-C4525AA74EB4}$CLT;$ENDXREF;"/>
-				<tags/>
+				<xrefs value="$XREFPROP=$XID={E58642D6-2B9E-445d-8ADF-B9024DCC639F}$XID;$NAM=Stereotypes$NAM;$TYP=connector property$TYP;$VIS=Public$VIS;$PAR=0$PAR;$DES=@STEREO;Name=tykaSePojmu;FQName=Slovníky::tykaSePojmu;@ENDSTEREO;$DES;$CLT={9A2C71BB-7807-ADB0-B974-C4525AA74EB4}$CLT;$ENDXREF;"/>
+				<tags>
+					<tag xmi:id="EAID_B4E5A40A_6AB1_106a_A058_099C8A0D5441" name="4. 360/2023 - způsob získání údaje" value="Vlastní#NOTES#Values: Základních registrů,Jiných agend,Vlastní,Provozní&#10;" modelElement="EAID_9A2C71BB_7807_ADB0_B974_C4525AA74EB4"/>
+					<tag xmi:id="EAID_7D019E39_64E0_2c64_BAE1_C2AE95133841" name="4. 360/2023 - způsob sdílení údaje" value="Veřejně přístupné#NOTES#Values: Veřejně přístupné,Poskytované na žádost,Zpřístupňované pro výkon agendy,Nesdílené&#10;" modelElement="EAID_9A2C71BB_7807_ADB0_B974_C4525AA74EB4"/>
+					<tag xmi:id="EAID_CC74F10B_7C32_107c_AFD0_3BDC9455CAA3" name="4. 360/2023 - typ obsahu údaje" value="Evidenční#NOTES#Values: Identifikační,Evidenční,Statistické&#10;" modelElement="EAID_9A2C71BB_7807_ADB0_B974_C4525AA74EB4"/>
+				</tags>
 			</connector>
 			<connector xmi:idref="EAID_B914A23E_3B84_CFE5_9DAD_FAFCCB0DABE0" name="má distribuci">
 				<source xmi:idref="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC">
@@ -888,8 +927,8 @@
 					<role visibility="Public" targetScope="instance"/>
 					<type aggregation="none"/>
 					<constraints/>
-					<modifiers isOrdered="false" isNavigable="true"/>
-					<style value="Owned=0;Navigable=Non-Navigable;"/>
+					<modifiers isOrdered="false" isNavigable="false"/>
+					<style value="Owned=0;Navigable=Unspecified;"/>
 					<documentation/>
 					<xrefs/>
 					<tags/>
@@ -900,21 +939,21 @@
 					<type aggregation="none"/>
 					<constraints/>
 					<modifiers isOrdered="false" isNavigable="false"/>
-					<style value="Owned=0;Navigable=Navigable;"/>
+					<style value="Owned=0;Navigable=Unspecified;"/>
 					<documentation/>
 					<xrefs/>
 					<tags/>
 				</target>
 				<model ea_localid="18"/>
-				<properties ea_type="Association" stereotype="vazbaDatoveSadyDistribuce" direction="Source -&gt; Destination"/>
+				<properties ea_type="Association" stereotype="zpristupneniDatoveSady" direction="Unspecified"/>
 				<modifiers isRoot="false" isLeaf="false"/>
 				<parameterSubstitutions/>
 				<documentation/>
 				<appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
-				<labels mb="«vazbaDatoveSadyDistribuce»" mt="má distribuci"/>
+				<labels mb="«zpristupneniDatoveSady»" mt="má distribuci"/>
 				<extendedProperties/>
 				<style/>
-				<xrefs value="$XREFPROP=$XID={B7728E8F-8BEC-4dec-85F7-BD311243B451}$XID;$NAM=Stereotypes$NAM;$TYP=connector property$TYP;$VIS=Public$VIS;$PAR=0$PAR;$DES=@STEREO;Name=vazbaDatoveSadyDistribuce;FQName=Slovníky::vazbaDatoveSadyDistribuce;@ENDSTEREO;$DES;$CLT={B914A23E-3B84-CFE5-9DAD-FAFCCB0DABE0}$CLT;$ENDXREF;"/>
+				<xrefs value="$XREFPROP=$XID={B7728E8F-8BEC-4dec-85F7-BD311243B451}$XID;$NAM=Stereotypes$NAM;$TYP=connector property$TYP;$VIS=Public$VIS;$PAR=0$PAR;$DES=@STEREO;Name=zpristupneniDatoveSady;FQName=Slovníky::zpristupneniDatoveSady;@ENDSTEREO;$DES;$CLT={B914A23E-3B84-CFE5-9DAD-FAFCCB0DABE0}$CLT;$ENDXREF;"/>
 				<tags/>
 			</connector>
 			<connector xmi:idref="EAID_BC3EE6C3_A29C_2E8B_937B_C6DCA4612347" name="týká se pojmu">
@@ -923,8 +962,8 @@
 					<role visibility="Public" targetScope="instance"/>
 					<type aggregation="none"/>
 					<constraints/>
-					<modifiers isOrdered="false" isNavigable="true"/>
-					<style value="Owned=0;Navigable=Non-Navigable;"/>
+					<modifiers isOrdered="false" isNavigable="false"/>
+					<style value="Owned=0;Navigable=Unspecified;"/>
 					<documentation/>
 					<xrefs/>
 					<tags/>
@@ -935,22 +974,26 @@
 					<type aggregation="none"/>
 					<constraints/>
 					<modifiers isOrdered="false" isNavigable="false"/>
-					<style value="Owned=0;Navigable=Navigable;"/>
+					<style value="Owned=0;Navigable=Unspecified;"/>
 					<documentation/>
 					<xrefs/>
 					<tags/>
 				</target>
 				<model ea_localid="17"/>
-				<properties ea_type="Association" stereotype="sdileniUdaju" direction="Source -&gt; Destination"/>
+				<properties ea_type="Association" stereotype="tykaSePojmu" direction="Unspecified"/>
 				<modifiers isRoot="false" isLeaf="false"/>
 				<parameterSubstitutions/>
 				<documentation/>
 				<appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
-				<labels mb="«sdileniUdaju»" mt="týká se pojmu"/>
+				<labels mb="«tykaSePojmu»" mt="týká se pojmu"/>
 				<extendedProperties/>
 				<style/>
-				<xrefs value="$XREFPROP=$XID={FF8E04F7-BE9F-4ad5-8A1B-8D522DB1D1B4}$XID;$NAM=Stereotypes$NAM;$TYP=connector property$TYP;$VIS=Public$VIS;$PAR=0$PAR;$DES=@STEREO;Name=sdileniUdaju;FQName=Slovníky::sdileniUdaju;@ENDSTEREO;$DES;$CLT={BC3EE6C3-A29C-2E8B-937B-C6DCA4612347}$CLT;$ENDXREF;"/>
-				<tags/>
+				<xrefs value="$XREFPROP=$XID={FF8E04F7-BE9F-4ad5-8A1B-8D522DB1D1B4}$XID;$NAM=Stereotypes$NAM;$TYP=connector property$TYP;$VIS=Public$VIS;$PAR=0$PAR;$DES=@STEREO;Name=tykaSePojmu;FQName=Slovníky::tykaSePojmu;@ENDSTEREO;$DES;$CLT={BC3EE6C3-A29C-2E8B-937B-C6DCA4612347}$CLT;$ENDXREF;"/>
+				<tags>
+					<tag xmi:id="EAID_B4E5A40A_6AB1_106a_B8B1_F52E78D6454C" name="4. 360/2023 - způsob získání údaje" value="Vlastní#NOTES#Values: Základních registrů,Jiných agend,Vlastní,Provozní&#10;" modelElement="EAID_BC3EE6C3_A29C_2E8B_937B_C6DCA4612347"/>
+					<tag xmi:id="EAID_7D019E39_64E0_2c64_A42A_9097605D2482" name="4. 360/2023 - způsob sdílení údaje" value="Veřejně přístupné#NOTES#Values: Veřejně přístupné,Poskytované na žádost,Zpřístupňované pro výkon agendy,Nesdílené&#10;" modelElement="EAID_BC3EE6C3_A29C_2E8B_937B_C6DCA4612347"/>
+					<tag xmi:id="EAID_CC74F10B_7C32_107c_A367_E5C2809DAA64" name="4. 360/2023 - typ obsahu údaje" value="Evidenční#NOTES#Values: Identifikační,Evidenční,Statistické&#10;" modelElement="EAID_BC3EE6C3_A29C_2E8B_937B_C6DCA4612347"/>
+				</tags>
 			</connector>
 			<connector xmi:idref="EAID_86F570E6_F419_A20B_9AD1_39C87F39B45C">
 				<source xmi:idref="EAID_998C944B_9169_8F1E_B68E_9037BCE1151B">
@@ -1026,8 +1069,8 @@
 					<tag xmi:id="EAID_7FE252F9_C383_e6c3_A1A6_C9FE67C29C24" name="2. doplnění - alternativní název"/>
 					<tag xmi:id="EAID_A53E28EF_9979_4299_B923_9CD3A1BA570D" name="2. doplnění - ekvivalentní pojem"/>
 					<tag xmi:id="EAID_C74F26FE_AE48_e2ae_8309_4E863F645560" name="2. doplnění - související zdroj"/>
-					<tag xmi:id="EAID_C99A5ACC_A2D6_49a2_BF56_4249209437D0" name="3. rpp - je pojem sdílen v PPDF?" notes="Values: Ano,Ne&#xA;"/>
-					<tag xmi:id="EAID_4E7BB4B7_05C1_c105_92C8_33C6583E9460" name="3. rpp - je pojem veřejný?" notes="Values: Ano,Ne&#xA;"/>
+					<tag xmi:id="EAID_C99A5ACC_A2D6_49a2_BF56_4249209437D0" name="3. rpp - je pojem sdílen v PPDF?" notes="Values: Ano,Ne&#10;"/>
+					<tag xmi:id="EAID_4E7BB4B7_05C1_c105_92C8_33C6583E9460" name="3. rpp - je pojem veřejný?" notes="Values: Ano,Ne&#10;"/>
 					<tag xmi:id="EAID_68F296EC_6CB6_536c_B6AC_673B38D7F0ED" name="3. rpp - ustanovení dokládající neveřejnost pojmu"/>
 					<tag xmi:id="EAID_5F3C3DAD_1677_3516_AC95_70AA60286305" name="identifikátor"/>
 				</tags>
@@ -1106,8 +1149,8 @@
 					<tag xmi:id="EAID_7FE252F9_C383_e6c3_8CEE_D79B162FD78D" name="2. doplnění - alternativní název"/>
 					<tag xmi:id="EAID_A53E28EF_9979_4299_9A60_E686C722BB37" name="2. doplnění - ekvivalentní pojem"/>
 					<tag xmi:id="EAID_C74F26FE_AE48_e2ae_A19D_B41FD46EDE60" name="2. doplnění - související zdroj"/>
-					<tag xmi:id="EAID_C99A5ACC_A2D6_49a2_8FA0_814791C64F0F" name="3. rpp - je pojem sdílen v PPDF?" notes="Values: Ano,Ne&#xA;"/>
-					<tag xmi:id="EAID_4E7BB4B7_05C1_c105_BB31_C5A950275470" name="3. rpp - je pojem veřejný?" notes="Values: Ano,Ne&#xA;"/>
+					<tag xmi:id="EAID_C99A5ACC_A2D6_49a2_8FA0_814791C64F0F" name="3. rpp - je pojem sdílen v PPDF?" notes="Values: Ano,Ne&#10;"/>
+					<tag xmi:id="EAID_4E7BB4B7_05C1_c105_BB31_C5A950275470" name="3. rpp - je pojem veřejný?" notes="Values: Ano,Ne&#10;"/>
 					<tag xmi:id="EAID_68F296EC_6CB6_536c_B51B_F16F18F3A9A0" name="3. rpp - ustanovení dokládající neveřejnost pojmu"/>
 					<tag xmi:id="EAID_5F3C3DAD_1677_3516_8811_2FFCADA7B486" name="identifikátor"/>
 				</tags>
@@ -1117,7 +1160,7 @@
 			<packagedElement xmi:type="uml:Package" xmi:id="EAPrimitiveTypesPackage" name="EA_PrimitiveTypes_Package" visibility="public"/>
 		</primitivetypes>
 		<profiles>
-			<uml:Profile xmlns:uml="http://schema.omg.org/spec/UML/2.1/" xmlns:xmi="http://schema.omg.org/spec/XMI/2.1" xmi:version="2.1" xmi:id="4A999269-9" nsPrefix="Slovníky" name="Slovníky" metamodelReference="mmref01">
+			<ns3:Profile xmi:version="2.1" xmi:id="4A999269-9" nsPrefix="Slovníky" name="Slovníky" metamodelReference="mmref01">
 				<ownedComment xmi:type="uml:Comment" xmi:id="comment01" annotatedElement="4A999269-9">
 					<body>Slovníky Version:1.1.0</body>
 				</ownedComment>
@@ -1127,9 +1170,6 @@
 				<packagedElement xmi:type="uml:Stereotype" xmi:id="slovnikyPackage" name="slovnikyPackage">
 					<ownedAttribute xmi:type="uml:Property" xmi:id="slovnikyPackage-base_Package" name="base_Package" association="Package_slovnikyPackage">
 						<type href="http://schema.omg.org/spec/UML/2.1/Package"/>
-					</ownedAttribute>
-					<ownedAttribute xmi:type="uml:Property" xmi:id="slovnikyPackage-adresa LKD" name="adresa LKD">
-						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
 					</ownedAttribute>
 					<ownedAttribute xmi:type="uml:Property" xmi:id="slovnikyPackage-adresa lokálního katalogu dat, ve kterém bude slovník registrován" name="adresa lokálního katalogu dat, ve kterém bude slovník registrován">
 						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
@@ -1141,30 +1181,30 @@
 				<packagedElement xmi:type="uml:Extension" xmi:id="Package_slovnikyPackage" name="A_Package_slovnikyPackage" memberEnd="extension_slovnikyPackage slovnikyPackage-base_Package">
 					<ownedEnd xmi:type="uml:ExtensionEnd" xmi:id="extension_slovnikyPackage" name="extension_slovnikyPackage" type="slovnikyPackage" isComposite="true" lower="0" upper="1" memberEnd="extension_slovnikyPackage slovnikyPackage-base_Package"/>
 				</packagedElement>
-				<packagedElement xmi:type="uml:Stereotype" xmi:id="vazbaDatoveSadyDistribuce" name="vazbaDatoveSadyDistribuce">
-					<ownedAttribute xmi:type="uml:Property" xmi:id="vazbaDatoveSadyDistribuce-base_Association" name="base_Association" association="Association_vazbaDatoveSadyDistribuce">
+				<packagedElement xmi:type="uml:Stereotype" xmi:id="zpristupneniDatoveSady" name="zpristupneniDatoveSady">
+					<ownedAttribute xmi:type="uml:Property" xmi:id="zpristupneniDatoveSady-base_Association" name="base_Association" association="Association_zpristupneniDatoveSady">
 						<type href="http://schema.omg.org/spec/UML/2.1/Association"/>
 					</ownedAttribute>
 				</packagedElement>
-				<packagedElement xmi:type="uml:Extension" xmi:id="Association_vazbaDatoveSadyDistribuce" name="A_Association_vazbaDatoveSadyDistribuce" memberEnd="extension_vazbaDatoveSadyDistribuce vazbaDatoveSadyDistribuce-base_Association">
-					<ownedEnd xmi:type="uml:ExtensionEnd" xmi:id="extension_vazbaDatoveSadyDistribuce" name="extension_vazbaDatoveSadyDistribuce" type="vazbaDatoveSadyDistribuce" isComposite="true" lower="0" upper="1" memberEnd="extension_vazbaDatoveSadyDistribuce vazbaDatoveSadyDistribuce-base_Association"/>
+				<packagedElement xmi:type="uml:Extension" xmi:id="Association_zpristupneniDatoveSady" name="A_Association_zpristupneniDatoveSady" memberEnd="extension_zpristupneniDatoveSady zpristupneniDatoveSady-base_Association">
+					<ownedEnd xmi:type="uml:ExtensionEnd" xmi:id="extension_zpristupneniDatoveSady" name="extension_zpristupneniDatoveSady" type="zpristupneniDatoveSady" isComposite="true" lower="0" upper="1" memberEnd="extension_zpristupneniDatoveSady zpristupneniDatoveSady-base_Association"/>
 				</packagedElement>
-				<packagedElement xmi:type="uml:Stereotype" xmi:id="sdileniUdaju" name="sdileniUdaju">
-					<ownedAttribute xmi:type="uml:Property" xmi:id="sdileniUdaju-base_Association" name="base_Association" association="Association_sdileniUdaju">
+				<packagedElement xmi:type="uml:Stereotype" xmi:id="tykaSePojmu" name="tykaSePojmu">
+					<ownedAttribute xmi:type="uml:Property" xmi:id="tykaSePojmu-base_Association" name="base_Association" association="Association_tykaSePojmu">
 						<type href="http://schema.omg.org/spec/UML/2.1/Association"/>
 					</ownedAttribute>
-					<ownedAttribute xmi:type="uml:Property" xmi:id="sdileniUdaju-typ obsahu sdílených údajů" name="typ obsahu sdílených údajů">
+					<ownedAttribute xmi:type="uml:Property" xmi:id="tykaSePojmu-4. 360/2023 - typ obsahu údaje" name="4. 360/2023 - typ obsahu údaje">
 						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
 					</ownedAttribute>
-					<ownedAttribute xmi:type="uml:Property" xmi:id="sdileniUdaju-způsob sdílení údajů" name="způsob sdílení údajů">
+					<ownedAttribute xmi:type="uml:Property" xmi:id="tykaSePojmu-4. 360/2023 - způsob sdílení údaje" name="4. 360/2023 - způsob sdílení údaje">
 						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
 					</ownedAttribute>
-					<ownedAttribute xmi:type="uml:Property" xmi:id="sdileniUdaju-způsob získání sdílených údajů" name="způsob získání sdílených údajů">
+					<ownedAttribute xmi:type="uml:Property" xmi:id="tykaSePojmu-4. 360/2023 - způsob získání údaje" name="4. 360/2023 - způsob získání údaje">
 						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
 					</ownedAttribute>
 				</packagedElement>
-				<packagedElement xmi:type="uml:Extension" xmi:id="Association_sdileniUdaju" name="A_Association_sdileniUdaju" memberEnd="extension_sdileniUdaju sdileniUdaju-base_Association">
-					<ownedEnd xmi:type="uml:ExtensionEnd" xmi:id="extension_sdileniUdaju" name="extension_sdileniUdaju" type="sdileniUdaju" isComposite="true" lower="0" upper="1" memberEnd="extension_sdileniUdaju sdileniUdaju-base_Association"/>
+				<packagedElement xmi:type="uml:Extension" xmi:id="Association_tykaSePojmu" name="A_Association_tykaSePojmu" memberEnd="extension_tykaSePojmu tykaSePojmu-base_Association">
+					<ownedEnd xmi:type="uml:ExtensionEnd" xmi:id="extension_tykaSePojmu" name="extension_tykaSePojmu" type="tykaSePojmu" isComposite="true" lower="0" upper="1" memberEnd="extension_tykaSePojmu tykaSePojmu-base_Association"/>
 				</packagedElement>
 				<packagedElement xmi:type="uml:Stereotype" xmi:id="distribuceDatovaSluzba" name="distribuceDatovaSluzba">
 					<ownedAttribute xmi:type="uml:Property" xmi:id="distribuceDatovaSluzba-base_Class" name="base_Class" association="Class_distribuceDatovaSluzba">
@@ -1179,13 +1219,13 @@
 					<ownedAttribute xmi:type="uml:Property" xmi:id="distribuceDatovaSluzba-podmínky užití - databáze chráněná zvláštními právy" name="podmínky užití - databáze chráněná zvláštními právy">
 						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
 					</ownedAttribute>
-					<ownedAttribute xmi:type="uml:Property" xmi:id="distribuceDatovaSluzba-typ obsahu sdílených údajů" name="typ obsahu sdílených údajů">
+					<ownedAttribute xmi:type="uml:Property" xmi:id="distribuceDatovaSluzba-4. 360/2023 - typ obsahu údaje" name="4. 360/2023 - typ obsahu údaje">
 						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
 					</ownedAttribute>
 					<ownedAttribute xmi:type="uml:Property" xmi:id="distribuceDatovaSluzba-právní předpis" name="právní předpis">
 						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
 					</ownedAttribute>
-					<ownedAttribute xmi:type="uml:Property" xmi:id="distribuceDatovaSluzba-způsob sdílení údajů" name="způsob sdílení údajů">
+					<ownedAttribute xmi:type="uml:Property" xmi:id="distribuceDatovaSluzba-4. 360/2023 - způsob sdílení údaje" name="4. 360/2023 - způsob sdílení údaje">
 						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
 					</ownedAttribute>
 					<ownedAttribute xmi:type="uml:Property" xmi:id="distribuceDatovaSluzba-podmínky užití - autor databáze" name="podmínky užití - autor databáze">
@@ -1203,7 +1243,7 @@
 					<ownedAttribute xmi:type="uml:Property" xmi:id="distribuceDatovaSluzba-podmínky užití - databáze jako autorské dílo" name="podmínky užití - databáze jako autorské dílo">
 						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
 					</ownedAttribute>
-					<ownedAttribute xmi:type="uml:Property" xmi:id="distribuceDatovaSluzba-způsob získání sdílených údajů" name="způsob získání sdílených údajů">
+					<ownedAttribute xmi:type="uml:Property" xmi:id="distribuceDatovaSluzba-4. 360/2023 - způsob získání údaje" name="4. 360/2023 - způsob získání údaje">
 						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
 					</ownedAttribute>
 					<ownedAttribute xmi:type="uml:Property" xmi:id="distribuceDatovaSluzba-podmínky užití - autorské dílo" name="podmínky užití - autorské dílo">
@@ -1467,7 +1507,7 @@
 					<ownedAttribute xmi:type="uml:Property" xmi:id="distribuceSouborKeStazeni-podmínky užití - databáze chráněná zvláštními právy" name="podmínky užití - databáze chráněná zvláštními právy">
 						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
 					</ownedAttribute>
-					<ownedAttribute xmi:type="uml:Property" xmi:id="distribuceSouborKeStazeni-typ obsahu sdílených údajů" name="typ obsahu sdílených údajů">
+					<ownedAttribute xmi:type="uml:Property" xmi:id="distribuceSouborKeStazeni-4. 360/2023 - typ obsahu údaje" name="4. 360/2023 - typ obsahu údaje">
 						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
 					</ownedAttribute>
 					<ownedAttribute xmi:type="uml:Property" xmi:id="distribuceSouborKeStazeni-schéma" name="schéma">
@@ -1476,7 +1516,7 @@
 					<ownedAttribute xmi:type="uml:Property" xmi:id="distribuceSouborKeStazeni-právní předpis" name="právní předpis">
 						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
 					</ownedAttribute>
-					<ownedAttribute xmi:type="uml:Property" xmi:id="distribuceSouborKeStazeni-způsob sdílení údajů" name="způsob sdílení údajů">
+					<ownedAttribute xmi:type="uml:Property" xmi:id="distribuceSouborKeStazeni-4. 360/2023 - způsob sdílení údaje" name="4. 360/2023 - způsob sdílení údaje">
 						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
 					</ownedAttribute>
 					<ownedAttribute xmi:type="uml:Property" xmi:id="distribuceSouborKeStazeni-typ média balíčku" name="typ média balíčku">
@@ -1497,7 +1537,7 @@
 					<ownedAttribute xmi:type="uml:Property" xmi:id="distribuceSouborKeStazeni-podmínky užití - databáze jako autorské dílo" name="podmínky užití - databáze jako autorské dílo">
 						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
 					</ownedAttribute>
-					<ownedAttribute xmi:type="uml:Property" xmi:id="distribuceSouborKeStazeni-způsob získání sdílených údajů" name="způsob získání sdílených údajů">
+					<ownedAttribute xmi:type="uml:Property" xmi:id="distribuceSouborKeStazeni-4. 360/2023 - způsob získání údaje" name="4. 360/2023 - způsob získání údaje">
 						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
 					</ownedAttribute>
 					<ownedAttribute xmi:type="uml:Property" xmi:id="distribuceSouborKeStazeni-podmínky užití - autorské dílo" name="podmínky užití - autorské dílo">
@@ -1516,7 +1556,18 @@
 				<packagedElement xmi:type="uml:Extension" xmi:id="Class_distribuceSouborKeStazeni" name="A_Class_distribuceSouborKeStazeni" memberEnd="extension_distribuceSouborKeStazeni distribuceSouborKeStazeni-base_Class">
 					<ownedEnd xmi:type="uml:ExtensionEnd" xmi:id="extension_distribuceSouborKeStazeni" name="extension_distribuceSouborKeStazeni" type="distribuceSouborKeStazeni" isComposite="true" lower="0" upper="1" memberEnd="extension_distribuceSouborKeStazeni distribuceSouborKeStazeni-base_Class"/>
 				</packagedElement>
-			</uml:Profile>
+				<packagedElement xmi:type="uml:Stereotype" xmi:id="rozhraniPackage" name="rozhraniPackage">
+					<ownedAttribute xmi:type="uml:Property" xmi:id="rozhraniPackage-base_Package" name="base_Package" association="Package_rozhraniPackage">
+						<type href="http://schema.omg.org/spec/UML/2.1/Package"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="rozhraniPackage-adresa LKD" name="adresa LKD">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Extension" xmi:id="Package_rozhraniPackage" name="A_Package_rozhraniPackage" memberEnd="extension_rozhraniPackage rozhraniPackage-base_Package">
+					<ownedEnd xmi:type="uml:ExtensionEnd" xmi:id="extension_rozhraniPackage" name="extension_rozhraniPackage" type="rozhraniPackage" isComposite="true" lower="0" upper="1" memberEnd="extension_rozhraniPackage rozhraniPackage-base_Package"/>
+				</packagedElement>
+			</ns3:Profile>
 		</profiles>
 		<diagrams>
 			<diagram xmi:id="EAID_94511DDB_C49B_0234_B7D8_4C8470B4E275">
@@ -1555,7 +1606,7 @@
 				</elements>
 			</diagram>
 			<diagram xmi:id="EAID_93C82FF3_D97D_827C_8CB0_EE7A778C8B0E">
-				<model package="EAPK_842AFC0C_7020_E3B8_952D_7A5247F840C6" localID="5" owner="EAPK_842AFC0C_7020_E3B8_952D_7A5247F840C6"/>
+				<model package="EAPK_32D81158_3E45_4EF8_BF13_FFB61725FCB2" localID="5" owner="EAPK_32D81158_3E45_4EF8_BF13_FFB61725FCB2"/>
 				<properties name="Datové sady – příklad" type="Logical"/>
 				<project author="BinderováAlice" version="1.0" created="2025-07-01 14:18:29" modified="2025-07-01 15:46:34"/>
 				<style1 value="ShowPrivate=1;ShowProtected=1;ShowPublic=1;HideRelationships=0;Locked=0;Border=1;HighlightForeign=1;PackageContents=1;SequenceNotes=0;ScalePrintImage=0;PPgs.cx=0;PPgs.cy=0;DocSize.cx=791;DocSize.cy=1134;ShowDetails=0;Orientation=P;Zoom=100;ShowTags=0;OpParams=1;VisibleAttributeDetail=0;ShowOpRetType=1;ShowIcons=1;CollabNums=0;HideProps=0;ShowReqs=0;ShowCons=0;PaperSize=9;HideParents=0;UseAlias=0;HideAtts=0;HideOps=0;HideStereo=0;HideElemStereo=0;ShowTests=0;ShowMaint=0;ConnectorNotation=UML 2.1;ExplicitNavigability=0;ShowShape=1;AllDockable=0;AdvancedElementProps=1;AdvancedFeatureProps=1;AdvancedConnectorProps=1;m_bElementClassifier=1;SPT=1;ShowNotes=0;SuppressBrackets=0;SuppConnectorLabels=0;PrintPageHeadFoot=0;ShowAsList=0;"/>

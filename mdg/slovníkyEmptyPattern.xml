@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmi:XMI xmlns:uml="http://schema.omg.org/spec/UML/2.1" xmlns:xmi="http://schema.omg.org/spec/XMI/2.1" xmi:version="2.1">
+	<xmi:Documentation exporter="Enterprise Architect" exporterVersion="6.5" exporterID="1712"/>
+	<uml:Model xmi:type="uml:Model" name="EA_Model" visibility="public">
+		<packagedElement xmi:type="uml:Package" xmi:id="EAPK_839C1BDC_D23E_4F9A_9CB1_70FE902394ED" name="Slovníky" visibility="public"/>
+	</uml:Model>
+	<xmi:Extension extender="Enterprise Architect" extenderID="6.5">
+		<elements>
+			<element xmi:idref="EAPK_839C1BDC_D23E_4F9A_9CB1_70FE902394ED" xmi:type="uml:Package" name="Slovníky" scope="public">
+				<model package2="EAID_839C1BDC_D23E_4F9A_9CB1_70FE902394ED" tpos="0" ea_localid="1" ea_eleType="package"/>
+				<properties isSpecification="false" sType="Package" nType="0" scope="public"/>
+				<packageproperties version="1.0" tpos="0"/>
+			</element>
+		</elements>
+		<diagrams>
+			<diagram xmi:id="EAID_27C5D543_7F4F_4413_8F18_798F3C19F19F">
+				<model package="EAPK_839C1BDC_D23E_4F9A_9CB1_70FE902394ED" localID="1" owner="EAPK_839C1BDC_D23E_4F9A_9CB1_70FE902394ED"/>
+				<properties name="Slovníky" type="Logical"/>
+				<style2 value="MDGDgm=Slovníky::Slovníky;"/>
+				<elements/>
+			</diagram>
+		</diagrams>
+	</xmi:Extension>
+</xmi:XMI>

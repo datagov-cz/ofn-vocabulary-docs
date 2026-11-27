@@ -1,0 +1,262 @@
+[
+  {
+    "stereotype": "datovaSada",
+    "name": "metoda sbírání pojmů",
+    "guid": "{70B91AAF-D6F2-98d6-9354-1AF418F941A1}"
+  },
+  {
+    "stereotype": "datovaSada",
+    "name": "popis",
+    "guid": "{082980EB-DF8E-49df-837D-890C079D094A}"
+  },
+  {
+    "stereotype": "datovaSada",
+    "name": "poskytovatel",
+    "guid": "{566A1995-42D8-9f42-B964-0DB57E7B1CAA}"
+  },
+  {
+    "stereotype": "datovaSada",
+    "name": "téma",
+    "guid": "{0043898B-1FCE-b11f-9DA3-AC741C5151BA}"
+  },
+  {
+    "stereotype": "datovaSada",
+    "name": "periodicita aktualizace",
+    "guid": "{78D37F7B-78DE-8e78-9AC5-CAC119FA0948}"
+  },
+  {
+    "stereotype": "datovaSada",
+    "name": "klíčové slovo",
+    "guid": "{54644C52-9DF5-3e9d-9729-8096F71DA3FB}"
+  },
+  {
+    "stereotype": "datovaSada",
+    "name": "časové pokrytí - začátek",
+    "guid": "{408F6F5F-9522-a995-A26B-EDC9B5FF5F12}"
+  },
+  {
+    "stereotype": "datovaSada",
+    "name": "časové pokrytí - konec",
+    "guid": "{B715A382-7C85-d57c-ACCB-62308154A516}"
+  },
+  {
+    "stereotype": "datovaSada",
+    "name": "kontaktní bod - jméno",
+    "guid": "{C0B550B6-9559-8c95-B5A5-FA1710ADF99A}"
+  },
+  {
+    "stereotype": "datovaSada",
+    "name": "kontaktní bod - email",
+    "guid": "{C0589301-D7A4-2fd7-8CE7-9207FB74F35F}"
+  },
+  {
+    "stereotype": "datovaSada",
+    "name": "dokumentace",
+    "guid": "{3D11F3D0-80B3-d580-94F6-C73F8D69FC06}"
+  },
+  {
+    "stereotype": "datovaSada",
+    "name": "specifikace",
+    "guid": "{880C5197-DE7A-cfde-A376-0401089CE201}"
+  },
+  {
+    "stereotype": "datovaSada",
+    "name": "koncept euroVoc",
+    "guid": "{236B35F7-F43A-1ff4-B1FE-F27D2E799AB4}"
+  },
+  {
+    "stereotype": "datovaSada",
+    "name": "je zahrnuta v isvs",
+    "guid": "{8326A097-701A-5470-A995-988AE1919E73}"
+  },
+  {
+    "stereotype": "datovaSada",
+    "name": "právní předpis",
+    "guid": "{B8A066F2-ECF5-c4ec-88A7-76A2877B919F}"
+  },
+  {
+    "stereotype": "datovaSada",
+    "name": "vstupní stránka",
+    "guid": "{57253931-7F94-da7f-90F6-48DFBD2F15D1}"
+  },
+  {
+    "stereotype": "distribuceSouborKeStazeni",
+    "name": "přístupové url",
+    "guid": "{0FE35B63-2224-8222-8933-F27681F3273D}"
+  },
+  {
+    "stereotype": "distribuceSouborKeStazeni",
+    "name": "právní předpis",
+    "guid": "{B8A066F2-2DB3-3f2d-B934-E9ACC0A1E51F}"
+  },
+  {
+    "stereotype": "distribuceSouborKeStazeni",
+    "name": "4. 360/2023 - typ obsahu údaje",
+    "guid": "{CC74F10B-19CC-2319-8599-3074D1E667E4}"
+  },
+  {
+    "stereotype": "distribuceSouborKeStazeni",
+    "name": "4. 360/2023 - způsob sdílení údaje",
+    "guid": "{7D019E39-3F7A-283f-8494-DB006630E3EE}"
+  },
+  {
+    "stereotype": "distribuceSouborKeStazeni",
+    "name": "4. 360/2023 - způsob získání údaje",
+    "guid": "{B4E5A40A-454B-0c45-9E80-3B1D2C82B6FD}"
+  },
+  {
+    "stereotype": "distribuceSouborKeStazeni",
+    "name": "podmínky užití - autorské dílo",
+    "guid": "{001485F7-AEB8-c2ae-9667-F5E971D15952}"
+  },
+  {
+    "stereotype": "distribuceSouborKeStazeni",
+    "name": "podmínky užití - autor",
+    "guid": "{A1FDBD24-B4E5-d3b4-9A30-2FD408242017}"
+  },
+  {
+    "stereotype": "distribuceSouborKeStazeni",
+    "name": "podmínky užití - databáze jako autorské dílo",
+    "guid": "{43C8A978-8FF9-f68f-A339-8800B40274BF}"
+  },
+  {
+    "stereotype": "distribuceSouborKeStazeni",
+    "name": "podmínky užití - autor databáze",
+    "guid": "{A7004F00-8FE1-738f-B3DB-4BCA511EFB52}"
+  },
+  {
+    "stereotype": "distribuceSouborKeStazeni",
+    "name": "podmínky užití - databáze chráněná zvláštními právy",
+    "guid": "{A4DB0500-7061-d670-BCF5-A62BFB21D2E1}"
+  },
+  {
+    "stereotype": "distribuceSouborKeStazeni",
+    "name": "podmínky užití - osobní údaje",
+    "guid": "{4A049895-2D36-402d-8C27-01DAEF8448BE}"
+  },
+  {
+    "stereotype": "distribuceSouborKeStazeni",
+    "name": "soubor ke stažení",
+    "guid": "{4BBE9470-6F91-996f-90BC-489425AFD481}"
+  },
+  {
+    "stereotype": "distribuceSouborKeStazeni",
+    "name": "formát",
+    "guid": "{F6074069-D62A-0fd6-B727-AC234C8D7EAF}"
+  },
+  {
+    "stereotype": "distribuceSouborKeStazeni",
+    "name": "typ média",
+    "guid": "{73D665E1-B002-fcb0-96AA-1535B26B38E1}"
+  },
+  {
+    "stereotype": "distribuceSouborKeStazeni",
+    "name": "schéma",
+    "guid": "{137DAF35-44F6-8644-B0A6-D41D6E2D0730}"
+  },
+  {
+    "stereotype": "distribuceSouborKeStazeni",
+    "name": "typ média komprese",
+    "guid": "{932149E7-8928-5789-8D30-826FBB95EE32}"
+  },
+  {
+    "stereotype": "distribuceSouborKeStazeni",
+    "name": "typ média balíčku",
+    "guid": "{4E3DCCAA-A7CB-18a7-8408-EE555AC522B5}"
+  },
+  {
+    "stereotype": "distribuceDatovaSluzba",
+    "name": "přístupové url",
+    "guid": "{0FE35B63-E18C-59e1-9108-7E0CF4883BC2}"
+  },
+  {
+    "stereotype": "distribuceDatovaSluzba",
+    "name": "právní předpis",
+    "guid": "{B8A066F2-ED1B-16ed-84B4-AABF16D51B26}"
+  },
+  {
+    "stereotype": "distribuceDatovaSluzba",
+    "name": "4. 360/2023 - způsob získání údaje",
+    "guid": "{B4E5A40A-48B3-8f48-B8E4-12268C824D67}"
+  },
+  {
+    "stereotype": "distribuceDatovaSluzba",
+    "name": "4. 360/2023 - způsob sdílení údaje",
+    "guid": "{7D019E39-42E2-ab42-938B-274B69995B78}"
+  },
+  {
+    "stereotype": "distribuceDatovaSluzba",
+    "name": "4. 360/2023 - typ obsahu údaje",
+    "guid": "{CC74F10B-A934-1ca9-9583-70FE0A277FDE}"
+  },
+  {
+    "stereotype": "distribuceDatovaSluzba",
+    "name": "podmínky užití - autorské dílo",
+    "guid": "{001485F7-3E20-bc3e-BE2D-75466A03CBDC}"
+  },
+  {
+    "stereotype": "distribuceDatovaSluzba",
+    "name": "podmínky užití - autor",
+    "guid": "{A1FDBD24-5C4D-885c-BCD3-0F5E85B737E5}"
+  },
+  {
+    "stereotype": "distribuceDatovaSluzba",
+    "name": "podmínky užití - databáze jako autorské dílo",
+    "guid": "{43C8A978-F561-02f5-B0E2-6058EB68644F}"
+  },
+  {
+    "stereotype": "distribuceDatovaSluzba",
+    "name": "podmínky užití - autor databáze",
+    "guid": "{A7004F00-0C49-9f0c-8306-AFCFE9EAC202}"
+  },
+  {
+    "stereotype": "distribuceDatovaSluzba",
+    "name": "podmínky užití - databáze chráněná zvláštními právy",
+    "guid": "{A4DB0500-B0C9-1db0-AAEC-648ED4FD3CE4}"
+  },
+  {
+    "stereotype": "distribuceDatovaSluzba",
+    "name": "podmínky užití - osobní údaje",
+    "guid": "{4A049895-6F9E-116f-B75E-C9435D90A623}"
+  },
+  {
+    "stereotype": "distribuceDatovaSluzba",
+    "name": "přístupová služba - přístupový bod",
+    "guid": "{63F4D143-75EC-9e75-9B81-99606D24EBB6}"
+  },
+  {
+    "stereotype": "distribuceDatovaSluzba",
+    "name": "přístupová služba - popis přístupového bodu",
+    "guid": "{2AB64186-344F-7234-B5BE-E133996A2AC6}"
+  },
+  {
+    "stereotype": "distribuceDatovaSluzba",
+    "name": "přístupová služba - právní předpis",
+    "guid": "{0B4843FC-E8A5-f1e8-8837-70A133499CE8}"
+  },
+  {
+    "stereotype": "distribuceDatovaSluzba",
+    "name": "přístupová služba - specifikace",
+    "guid": "{DCA83AE1-F82A-46f8-8CEC-B9CED6089909}"
+  },
+  {
+    "stereotype": "distribuceDatovaSluzba",
+    "name": "přístupová služba - dokumentace",
+    "guid": "{91ADDD1A-9A63-4c9a-97BD-D9770F33534B}"
+  },
+  {
+    "stereotype": "tykaSePojmu",
+    "name": "4. 360/2023 - způsob získání údaje",
+    "guid": "{B4E5A40A-6AB1-106a-A3FE-F1D7DDC8024C}"
+  },
+  {
+    "stereotype": "tykaSePojmu",
+    "name": "4. 360/2023 - způsob sdílení údaje",
+    "guid": "{7D019E39-64E0-2c64-AA7C-4DBD6AAFA8B1}"
+  },
+  {
+    "stereotype": "tykaSePojmu",
+    "name": "4. 360/2023 - typ obsahu údaje",
+    "guid": "{CC74F10B-7C32-107c-8C3B-CC14015C3AF4}"
+  }
+]
