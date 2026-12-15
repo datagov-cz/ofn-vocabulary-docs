@@ -33,13 +33,13 @@
 			<diagram xmi:id="EAID_CC519662_6D09_415F_A6ED_416E98400C09">
 				<model package="EAPK_4DB75751_4919_4867_B447_F859253B0050" localID="1" owner="EAPK_4DB75751_4919_4867_B447_F859253B0050"/>
 				<properties name="Slovník" type="Logical"/>
-				<style2 value="MDGDgm=Slovníky::Slovníky;"/>
+				<style2 value="MDGDgm=ofnVoc::Slovníky;"/>
 				<elements/>
 			</diagram>
 			<diagram xmi:id="EAID_57942536_60DB_4F03_AC5D_6B6D93AA046B">
 				<model package="EAPK_5B522C80_0364_471A_8D4B_212675DC9540" localID="2" owner="EAPK_5B522C80_0364_471A_8D4B_212675DC9540"/>
 				<properties name="Rozhraní" type="Logical"/>
-				<style2 value="MDGDgm=Slovníky::Slovníky;"/>
+				<style2 value="MDGDgm=ofnVoc::Rozhraní;"/>
 				<elements/>
 			</diagram>
 		</diagrams>

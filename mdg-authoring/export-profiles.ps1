@@ -6,9 +6,9 @@ $repo = New-Object -ComObject EA.Repository
 try {
     if (-not $repo.OpenFile($project)) { throw "Could not open $project" }
     $profiles = @(
-        @('Slovníky – UML Profile', 'uml-profile.xml'),
-        @('Slovníky – Toolbox Profile', 'toolbox-profile.xml'),
-        @('Slovníky – Diagram Profile', 'diagram-profile.xml')
+        @('Slovníky – UML Profile', 'uml-profile.xml', 'Slovníky'),
+        @('Slovníky – Toolbox Profile', 'toolbox-profile.xml', 'Slovníky'),
+        @('Slovníky – Diagram Profile', 'diagram-profile.xml', 'ofnVoc')
     )
     $root = $repo.Models.GetAt(0)
     foreach ($entry in $profiles) {
@@ -19,8 +19,8 @@ try {
         if (-not $package) { throw "Missing package $($entry[0])" }
         $file = Join-Path $exports $entry[1]
         $diagram = $package.Diagrams.GetAt(0)
-        if ($diagram.Name -ne 'Slovníky') {
-            $diagram.Name = 'Slovníky'
+        if ($diagram.Name -ne $entry[2]) {
+            $diagram.Name = $entry[2]
             if (-not $diagram.Update()) { throw "Could not name profile diagram in $($entry[0])" }
         }
         $saved = $repo.SaveDiagramAsUMLProfile($diagram.DiagramGUID, $file)

@@ -17,7 +17,7 @@
 					<Apply type="Package"/>
 				</AppliesTo>
 				<TaggedValues>
-					<Tag name="adresa LKD" type="String" description="Povinné absolutní https:// IRI jmenného prostoru pro datové sady a pojmy." unit="" values="" default=""/>
+					<Tag name="adresa LKD" type="String" description="Adresa lokálního katalogu dat (LKD). Zadejte absolutní HTTPS IRI jmenného prostoru pro datové sady a pojmy." unit="" values="" default=""/>
 				</TaggedValues>
 			</Stereotype>
 			<Stereotype name="typObjektu" alias="Typ objektu" metatype="Typ objektu" notes="">

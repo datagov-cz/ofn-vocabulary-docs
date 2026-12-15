@@ -71,7 +71,7 @@ def main():
                         description += f" Stav v převodníku: {cells[4]}; povinnost cílového schématu se může lišit."
                     break
             if key == "adresa LKD":
-                description = "Povinné absolutní https:// IRI; určuje jmenný prostor generovaných IRI datových sad a pojmů. Výchozí hodnota neexistuje."
+                description = "Adresa lokálního katalogu dat (LKD). Zadejte absolutní HTTPS IRI jmenného prostoru pro datové sady a pojmy."
             if key in MANUAL_GUIDANCE:
                 description = MANUAL_GUIDANCE[key]
                 if key.startswith("3. rpp -"):

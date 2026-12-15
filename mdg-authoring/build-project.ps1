@@ -28,9 +28,9 @@ function Add-Package($parent, $name, $description) {
     return $package
 }
 
-function Add-Diagram($package, $name, $description) {
+function Add-Diagram($package, $name, $description, $alias = $name) {
     $diagram = $package.Diagrams.AddNew($name, 'Logical')
-    $diagram.Notes = "Alias=Slovníky;Notes=$description;"
+    $diagram.Notes = "Alias=$alias;Notes=$description;"
     Save-EA $diagram "diagram $name"
     $package.Diagrams.Refresh()
     return $diagram
@@ -99,15 +99,18 @@ try {
     if ($root.Packages.Count -ne 0) {
         throw 'The authoring project already contains profile packages. Use a fresh EABase.qea to rebuild it.'
     }
-    $root.Name = 'OFN Slovníky MDG – authoring'
+    $technologyName = $mdg.SelectSingleNode('/MDG.Technology/Documentation').GetAttribute('name')
+    $diagramProfile = $mdg.SelectSingleNode('/MDG.Technology/DiagramProfile/UMLProfile')
+    $diagramMetadata = $diagramProfile.SelectSingleNode('./Documentation')
+    $root.Name = "$technologyName MDG – authoring"
     Save-EA $root 'root model'
 
-    $umlPackage = Add-Package $root 'Slovníky – UML Profile' 'Stereotypes and tagged values for the OFN Slovníky technology.'
+    $umlPackage = Add-Package $root 'Slovníky – UML Profile' "Stereotypes and tagged values for $technologyName."
     $toolboxPackage = Add-Package $root 'Slovníky – Toolbox Profile' 'The Slovníky and Datové sady toolbox pages.'
-    $diagramPackage = Add-Package $root 'Slovníky – Diagram Profile' 'The Slovníky diagram type.'
+    $diagramPackage = Add-Package $root 'Slovníky – Diagram Profile' $diagramMetadata.GetAttribute('notes')
     $umlDiagram = Add-Diagram $umlPackage 'Slovníky' 'Stereotypes, metaclasses, tagged values and QuickLink definitions.'
     $toolboxDiagram = Add-Diagram $toolboxPackage 'Slovníky' 'Two toolbox pages for the Slovníky diagram.'
-    $diagramDiagram = Add-Diagram $diagramPackage 'Slovníky' 'The custom Slovníky diagram type.'
+    $diagramDiagram = Add-Diagram $diagramPackage $diagramMetadata.GetAttribute('name') $diagramMetadata.GetAttribute('notes') $diagramMetadata.GetAttribute('alias')
 
     $metaclasses = @{}
     $metaNames = @('Package', 'Class', 'Association')
@@ -173,12 +176,16 @@ try {
         }
     }
 
-    $diagramMetaclass = Add-Element $diagramPackage $diagramDiagram 'Diagram_Logical' 'metaclass' '' '' 550 120
-    $diagramDefinition = $mdg.SelectSingleNode('/MDG.Technology/DiagramProfile/UMLProfile/Content/Stereotypes/Stereotype')
-    $diagramStereo = Add-Element $diagramPackage $diagramDiagram $diagramDefinition.GetAttribute('name') 'stereotype' '' $diagramDefinition.GetAttribute('notes') 70 120
-    Add-Extension $diagramDiagram $diagramStereo $diagramMetaclass | Out-Null
-    foreach ($property in $diagramDefinition.SelectNodes('./AppliesTo/Apply/Property')) {
-        Add-Attribute $diagramMetaclass $property.GetAttribute('name') 'String' $property.GetAttribute('value') ''
+    $diagramY = 120
+    foreach ($definition in $diagramProfile.SelectNodes('./Content/Stereotypes/Stereotype')) {
+        $apply = $definition.SelectSingleNode('./AppliesTo/Apply')
+        $diagramMetaclass = Add-Element $diagramPackage $diagramDiagram $apply.GetAttribute('type') 'metaclass' '' '' 550 $diagramY
+        $diagramStereo = Add-Element $diagramPackage $diagramDiagram $definition.GetAttribute('name') 'stereotype' $definition.GetAttribute('alias') $definition.GetAttribute('notes') 70 $diagramY
+        Add-Extension $diagramDiagram $diagramStereo $diagramMetaclass | Out-Null
+        foreach ($property in $apply.SelectNodes('./Property')) {
+            Add-Attribute $diagramMetaclass $property.GetAttribute('name') 'String' $property.GetAttribute('value') ''
+        }
+        $diagramY += 230
     }
 
     $quickLink = $mdg.SelectSingleNode('/MDG.Technology/UMLProfiles/UMLProfile/Content/QuickLink').GetAttribute('data')

@@ -1,5 +1,5 @@
 <?xml  version='1.0' encoding='UTF-8' ?>
-<MDG.Technology version="1.0"><Documentation id="0" name="OFN Slovníky" version="1.1.0" notes="MDG technologie obsahující prvky umožňující tvorbu slovníků podle otevřené formální normy a metodiky popisu dat Digitální a informační agentury." infoURI="https://data.gov.cz/popis-dat" supportURI="data@dia.gov.cz"/><UMLProfiles><UMLProfile profiletype="uml2">
+<MDG.Technology version="1.0"><Documentation id="ofnVoc" name="OFN Popis dat a rozhraní" version="1.1.0" notes="Technologie pro modelování slovníků pojmů, datových sad a jejich distribucí podle otevřené formální normy a metodiky popisu dat Digitální a informační agentury." infoURI="https://data.gov.cz/popis-dat" supportURI="data@dia.gov.cz"/><UMLProfiles><UMLProfile profiletype="uml2">
 	<Documentation id="4A999269-9" name="Slovníky" version="1.1.0" notes="Slovníky"/>
 	<Content>
 		<Stereotypes>
@@ -21,7 +21,7 @@
 					</Apply>
 				</AppliesTo>
 				<TaggedValues>
-					<Tag name="adresa LKD" type="String" description="Povinné absolutní https:// IRI jmenného prostoru pro datové sady a pojmy." unit="" values="" default=""/>
+					<Tag name="adresa LKD" type="String" description="Adresa lokálního katalogu dat (LKD). Zadejte absolutní HTTPS IRI jmenného prostoru pro datové sady a pojmy." unit="" values="" default=""/>
 				</TaggedValues>
 			</Stereotype>
 			<Stereotype name="typObjektu" metatype="Typ objektu" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
@@ -203,15 +203,24 @@
 		<QuickLink data="Class,typObjektu,Class,typSubjektu,,,,Association,typVztahu,directed,Typ vztahu,,TRUE,,,TRUE,,0,,,,,&#xA;Class,typObjektu,,,,Class,typSubjektu,Association,typVztahu,directed,,Typ vztahu → Typ subjektu,TRUE,TRUE,,TRUE,,0,,,,,&#xA;Class,typObjektu,Class,typObjektu,,,,Association,typVztahu,directed,Typ vztahu,,TRUE,,,TRUE,,0,,,,,&#xA;Class,typObjektu,,,,Class,typObjektu,Association,typVztahu,directed,,Typ vztahu → Typ objektu,TRUE,TRUE,,TRUE,,0,,,,,&#xA;Class,typSubjektu,Class,typSubjektu,,,,Association,typVztahu,directed,Typ vztahu,,TRUE,,,TRUE,,0,,,,,&#xA;Class,typSubjektu,,,,Class,typSubjektu,Association,typVztahu,directed,,Typ vztahu → Typ subjektu,TRUE,TRUE,,TRUE,,0,,,,,&#xA;Class,typSubjektu,Class,typObjektu,,,,Association,typVztahu,directed,Typ vztahu,,TRUE,,,TRUE,,0,,,,,&#xA;Class,typSubjektu,,,,Class,typObjektu,Association,typVztahu,directed,,Typ vztahu → Typ objektu,TRUE,TRUE,,TRUE,,0,,,,,&#xA;Class,typVlastnosti,Class,typSubjektu,,,,Composition,,to,je vlastností,,TRUE,,,TRUE,,0,,,,,&#xA;Class,typVlastnosti,,,,Class,typSubjektu,Composition,,to,,je vlastností → Typ subjektu,TRUE,TRUE,,TRUE,,0,,,,,&#xA;Class,typVlastnosti,Class,typObjektu,,,,Composition,,to,je vlastností,,TRUE,,,TRUE,,0,,,,,&#xA;Class,typVlastnosti,,,,Class,typObjektu,Composition,,to,,je vlastností → Typ objektu,TRUE,TRUE,,TRUE,,0,,,,,&#xA;Class,typObjektu,Class,typObjektu,,,,Generalization,,to,má nadřazený pojem,,TRUE,,,TRUE,,0,,,,,&#xA;Class,typObjektu,,,,Class,typObjektu,Generalization,,to,,má nadřazený pojem → Typ objektu,TRUE,TRUE,,TRUE,,0,,,,,&#xA;Class,typVlastnosti,Class,typVlastnosti,,,,Generalization,,to,má nadřazený pojem,,TRUE,,,TRUE,,0,,,,,&#xA;Class,typVlastnosti,,,,Class,typVlastnosti,Generalization,,to,,má nadřazený pojem → Typ vlastnosti,TRUE,TRUE,,TRUE,,0,,,,,&#xA;Class,typSubjektu,Class,typSubjektu,,,,Generalization,,to,má nadřazený pojem,,TRUE,,,TRUE,,0,,,,,&#xA;Class,typSubjektu,,,,Class,typSubjektu,Generalization,,to,,má nadřazený pojem → Typ subjektu,TRUE,TRUE,,TRUE,,0,,,,,&#xA;Class,datovaSada,Class,distribuceSouborKeStazeni,,,,Association,zpristupneniDatoveSady,undirected,má distribuci,,TRUE,,,TRUE,,0,,,,,&#xA;Class,datovaSada,,,,Class,distribuceSouborKeStazeni,Association,zpristupneniDatoveSady,undirected,,má distribuci → Distribuce – soubor ke stažení,TRUE,TRUE,,TRUE,,0,,,,,&#xA;Class,datovaSada,Class,distribuceDatovaSluzba,,,,Association,zpristupneniDatoveSady,undirected,má distribuci,,TRUE,,,TRUE,,0,,,,,&#xA;Class,datovaSada,,,,Class,distribuceDatovaSluzba,Association,zpristupneniDatoveSady,undirected,,má distribuci → Distribuce – datová služba,TRUE,TRUE,,TRUE,,0,,,,,&#xA;Class,datovaSada,Class,typSubjektu,,,,Association,tykaSePojmu,undirected,týká se pojmu,,TRUE,,,TRUE,,0,,,,,&#xA;Class,datovaSada,,,,Class,typSubjektu,Association,tykaSePojmu,undirected,,týká se pojmu → Typ subjektu,TRUE,TRUE,,TRUE,,0,,,,,&#xA;Class,datovaSada,Class,typObjektu,,,,Association,tykaSePojmu,undirected,týká se pojmu,,TRUE,,,TRUE,,0,,,,,&#xA;Class,datovaSada,,,,Class,typObjektu,Association,tykaSePojmu,undirected,,týká se pojmu → Typ objektu,TRUE,TRUE,,TRUE,,0,,,,,&#xA;Class,datovaSada,Class,typVlastnosti,,,,Association,tykaSePojmu,undirected,týká se pojmu,,TRUE,,,TRUE,,0,,,,,&#xA;Class,datovaSada,,,,Class,typVlastnosti,Association,tykaSePojmu,undirected,,týká se pojmu → Typ vlastnosti,TRUE,TRUE,,TRUE,,0,,,,,&#xA;"/>
 	</Content>
 </UMLProfile></UMLProfiles><DiagramProfile><UMLProfile profiletype="uml2">
-	<Documentation id="055F09DA-3" name="Slovníky" version="1.1.0" notes="Slovníky"/>
+	<Documentation id="055F09DA-3" name="ofnVoc" version="1.1.0" alias="OFN Popis dat a rozhraní" notes="Diagramové typy Slovníky a Rozhraní."/>
 	<Content>
 		<Stereotypes>
-			<Stereotype name="Slovníky" notes="Diagram určen&amp;#253; pro tvorbu slovn&amp;#237;ků OFN dle metodiky popisu dat DIA." cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+			<Stereotype name="Slovníky" notes="Diagram pro tvorbu slovníků pojmů podle metodiky popisu dat DIA." cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
 				<AppliesTo>
 					<Apply type="Diagram_Logical">
 						<Property name="alias" value="Slovníky"/>
 						<Property name="diagramID" value="ofnVoc"/>
-						<Property name="toolbox" value="Slovníky"/>
+						<Property name="toolbox" value="ofnVoc::Slovníky"/>
+					</Apply>
+				</AppliesTo>
+			</Stereotype>
+			<Stereotype name="Rozhraní" notes="Diagram pro popis datových sad, jejich distribucí a vazeb na pojmy ze slovníku." cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="Diagram_Logical">
+						<Property name="alias" value="Rozhraní"/>
+						<Property name="diagramID" value="rozhrani"/>
+						<Property name="toolbox" value="ofnVoc::Slovníky"/>
 					</Apply>
 				</AppliesTo>
 			</Stereotype>

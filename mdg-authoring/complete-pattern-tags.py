@@ -65,13 +65,13 @@ def main():
         if not stereotype:
             return block
         name = stereotype[1]
-        if name not in {key[0] for key in bindings}:
-            return block
 
         def bind(match):
             raw = match[0]
             tag_name = re.search(r'\bname="([^"]+)"', raw)[1]
-            prefix = bindings[name, tag_name]
+            prefix = bindings.get((name, tag_name))
+            if prefix is None:
+                return raw
             return re.sub(r'(xmi:id="EAID_)[^_]+_[^_]+_[^_]+',
                           lambda m: m[1] + prefix, raw)
 
@@ -83,24 +83,31 @@ def main():
     ns = {'xmi': 'http://schema.omg.org/spec/XMI/2.1'}
     stereotypes = {s.get('name'): s for s in mdg.findall('./UMLProfiles/UMLProfile/Content/Stereotypes/Stereotype')}
     count = 0
+    bound_count = 0
     for item in root.findall('./xmi:Extension/elements/element', ns) + root.findall('./xmi:Extension/connectors/connector', ns):
         properties = item.find('properties')
         name = properties.get('stereotype', '') if properties is not None else ''
-        if name not in ('datovaSada', 'distribuceSouborKeStazeni', 'distribuceDatovaSluzba', 'tykaSePojmu', 'zpristupneniDatoveSady'):
+        if name not in (
+            'datovaSada', 'distribuceSouborKeStazeni', 'distribuceDatovaSluzba',
+            'tykaSePojmu', 'zpristupneniDatoveSady', 'typObjektu', 'typSubjektu', 'rozhraniPackage',
+        ):
             continue
         expected = {t.get('name') for t in stereotypes[name].findall('./TaggedValues/Tag')}
         actual = {t.get('name') for t in item.findall('./tags/tag')}
         assert expected == actual, (name, expected - actual, actual - expected)
         assert 'FQName=Slovníky::' + name + ';' in item.find('xrefs').get('value')
         for tag in item.findall('./tags/tag'):
-            native_prefix = bindings[name, tag.get('name')]
-            assert tag.get('{' + ns['xmi'] + '}id').startswith('EAID_' + native_prefix + '_')
+            native_prefix = bindings.get((name, tag.get('name')))
+            if native_prefix is not None:
+                assert tag.get('{' + ns['xmi'] + '}id').startswith('EAID_' + native_prefix + '_')
+                bound_count += 1
         count += 1
-    assert count == 7, count
+    assert count == 16, count
+    assert bound_count == 72, bound_count
     ids = [node.get('{' + ns['xmi'] + '}id') for node in root.iter('tag')]
     assert len(ids) == len(set(ids)), 'Duplicate XMI identifiers'
     PATH.write_bytes(text.encode('utf-8'))
-    print('Validated all profile tags and stereotype references on 3 elements and 4 connectors.')
+    print(f'Validated profile tags and stereotype references on {count} elements and connectors.')
 
 
 if __name__ == '__main__':

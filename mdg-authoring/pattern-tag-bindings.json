@@ -258,5 +258,30 @@
     "stereotype": "tykaSePojmu",
     "name": "4. 360/2023 - typ obsahu údaje",
     "guid": "{CC74F10B-7C32-107c-8C3B-CC14015C3AF4}"
+  },
+  {
+    "stereotype": "typObjektu",
+    "name": "2. doplnění - datová sada v NKOD",
+    "guid": "{CB26FCFA-9D76-b99d-8549-7E736EA28234}"
+  },
+  {
+    "stereotype": "typObjektu",
+    "name": "2. doplnění - instance definované číselníkem",
+    "guid": "{601DB02E-C32A-23c3-B103-82D43AE1A035}"
+  },
+  {
+    "stereotype": "typSubjektu",
+    "name": "2. doplnění - datová sada v NKOD",
+    "guid": "{CB26FCFA-AFCF-e7af-8250-F563CBEA5282}"
+  },
+  {
+    "stereotype": "typSubjektu",
+    "name": "2. doplnění - instance definované číselníkem",
+    "guid": "{601DB02E-2303-0723-8242-E51815285849}"
+  },
+  {
+    "stereotype": "rozhraniPackage",
+    "name": "adresa LKD",
+    "guid": "{AFD7D52B-E9AF-8ee9-8F05-CBCC1280D662}"
   }
 ]
