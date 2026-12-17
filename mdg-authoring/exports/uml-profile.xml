@@ -8,7 +8,6 @@
 					<Apply type="Package"/>
 				</AppliesTo>
 				<TaggedValues>
-					<Tag name="adresa lokálního katalogu dat, ve kterém bude slovník registrován" type="String" description="" unit="" values="" default=""/>
 					<Tag name="popis slovníku" type="String" description="" unit="" values="" default=""/>
 				</TaggedValues>
 			</Stereotype>
@@ -107,6 +106,7 @@
 					<Apply type="Class"/>
 				</AppliesTo>
 				<TaggedValues>
+					<Tag name="identifikátor" type="String" description="" unit="" values="" default=""/>
 					<Tag name="časové pokrytí - konec" type="DateProperty" description="" unit="" values="" default=""/>
 					<Tag name="časové pokrytí - začátek" type="DateProperty" description="" unit="" values="" default=""/>
 					<Tag name="dokumentace" type="String" description="" unit="" values="" default=""/>
@@ -130,6 +130,7 @@
 					<Apply type="Class"/>
 				</AppliesTo>
 				<TaggedValues>
+					<Tag name="identifikátor" type="String" description="" unit="" values="" default=""/>
 					<Tag name="formát" type="String" description="" unit="" values="" default=""/>
 					<Tag name="podmínky užití - autor" type="String" description="" unit="" values="" default=""/>
 					<Tag name="podmínky užití - autor databáze" type="String" description="" unit="" values="" default=""/>
@@ -154,6 +155,7 @@
 					<Apply type="Class"/>
 				</AppliesTo>
 				<TaggedValues>
+					<Tag name="identifikátor" type="String" description="" unit="" values="" default=""/>
 					<Tag name="podmínky užití - autor" type="String" description="" unit="" values="" default=""/>
 					<Tag name="podmínky užití - autor databáze" type="String" description="" unit="" values="" default=""/>
 					<Tag name="podmínky užití - autorské dílo" type="String" description="" unit="" values="" default=""/>

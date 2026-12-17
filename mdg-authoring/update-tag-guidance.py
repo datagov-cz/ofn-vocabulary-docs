@@ -22,7 +22,6 @@ MANUAL_GUIDANCE = {
     "2. doplnění - související zdroj": "Doplňující charakteristika: zdroj, který nedefinuje, nýbrž upřesňuje význam pojmu. Přípustná hodnota: odkaz URL (ELI), případně volný text. Vyplňujte podle potřeby.",
     "2. doplnění - datový typ": "Doplňující charakteristika vlastnosti: typ očekávaných hodnot vlastnosti. Přípustná hodnota: XSD identifikátor datového typu. Vyplňujte podle potřeby.",
     "popis slovníku": "Doplňující informace o slovníku. Přípustná hodnota: volný text. Vyplňuje se na balíčku slovníku.",
-    "adresa lokálního katalogu dat, ve kterém bude slovník registrován": "Adresa lokálního katalogu dat, ve kterém bude slovník registrován. Podle této adresy se vytvářejí identifikátory slovníku a jednotlivých pojmů. Přípustná hodnota: odkaz (URL). Pro převod EA XMI → JSON-LD je samostatně vyžadován tag adresa LKD s absolutním https:// IRI na balíčku rozhraniPackage.",
     "3. rpp - agenda (kód)": "Agenda, do které subjekt/objekt nebo jeho údaje patří jako agendové vlastní, tj. nepřebírané. Přípustná hodnota: kód agendy z RPP.",
     "3. rpp - agendový informační systém (kód)": "Agendový informační systém (AIS), pro který jsou údaje subjektu/objektu práva agendové vlastní, tj. nepřebírané. Přípustná hodnota: kód ISVS z RPP.",
     "3. rpp - je pojem sdílen v PPDF?": "Sdílení údaje, plánované nebo již uskutečněné, v propojeném datovém fondu. Přípustné hodnoty: Ano, Ne. Ne znamená, že údaj není a nebude sdílen v PPDF, nebo je sdílen mimo PPDF.",

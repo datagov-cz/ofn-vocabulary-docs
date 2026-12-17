@@ -46,7 +46,7 @@ try {
         }
         $count += (Test-ProfileTags $c | Measure-Object).Count
     }
-    if ($count -ne 72) { throw "Expected 72 bound tags; found $count" }
+    if ($count -ne 75) { throw "Expected 75 bound tags; found $count" }
     Write-Output "EA imported and recognized all $count stereotype tags. Scratch model: $ScratchPath"
 } finally {
     $repo.CloseFile()

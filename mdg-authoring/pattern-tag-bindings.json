@@ -1,6 +1,11 @@
 [
   {
     "stereotype": "datovaSada",
+    "name": "identifikátor",
+    "guid": "{5F3C3DAD-8F50-168f-B2F6-D257107AD852}"
+  },
+  {
+    "stereotype": "datovaSada",
     "name": "metoda sbírání pojmů",
     "guid": "{70B91AAF-D6F2-98d6-9354-1AF418F941A1}"
   },
@@ -78,6 +83,11 @@
     "stereotype": "datovaSada",
     "name": "vstupní stránka",
     "guid": "{57253931-7F94-da7f-90F6-48DFBD2F15D1}"
+  },
+  {
+    "stereotype": "distribuceSouborKeStazeni",
+    "name": "identifikátor",
+    "guid": "{5F3C3DAD-B04E-ccb0-91A8-B99ECAD94303}"
   },
   {
     "stereotype": "distribuceSouborKeStazeni",
@@ -163,6 +173,11 @@
     "stereotype": "distribuceSouborKeStazeni",
     "name": "typ média balíčku",
     "guid": "{4E3DCCAA-A7CB-18a7-8408-EE555AC522B5}"
+  },
+  {
+    "stereotype": "distribuceDatovaSluzba",
+    "name": "identifikátor",
+    "guid": "{5F3C3DAD-22B6-7622-B830-6D664CA744D0}"
   },
   {
     "stereotype": "distribuceDatovaSluzba",

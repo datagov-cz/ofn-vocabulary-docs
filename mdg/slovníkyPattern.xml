@@ -161,13 +161,13 @@
 		<Slovníky:typSubjektu base_Class="EAID_8A6F1E76_C02D_E21C_ABF6_A2B1A84316B6" _1._základ_-_popis="Úřad vydávající řidičský průkaz je vždy obecním úřadem obce s rozšířenou působností." _2._doplnění_-_ekvivalentní_pojem="https://slovník.gov.cz/legislativní/sbírka/128/2000/pojem/obecní-úřad-obce-s-rozšířenou-působností" identifikátor="https://data.dia.gov.cz/příkladový-slovník-z-metodiky-popisu-dat/pojem/obecní-úřad-obce-s-rozšířenou-působností" _1._základ_-_zdroj="https://e-sbirka.gov.cz/eli/cz/sb/2000/361/2024-10-01/dokument/norma/cast_1/hlava_3/dil_2/par_109/odst_3"/>
 		<Slovníky:typVztahu base_Association="EAID_97BA31F5_5B36_877F_8324_F217FEC3704B"/>
 		<Slovníky:typVlastnosti base_Class="EAID_BC95F954_5C07_4462_A477_2422CB448810" _3._rpp_-_je_pojem_veřejný_="Ne" _2._doplnění_-_datový_typ="Řetězec" _3._rpp_-_je_pojem_sdílen_v_PPDF_="Ano" identifikátor="https://data.dia.gov.cz/příkladový-slovník-z-metodiky-popisu-dat/pojem/příjmení-držitele-řidičského-průkazu" _1._základ_-_zdroj="https://e-sbirka.gov.cz/eli/cz/sb/2000/361/2024-07-01/dokument/norma/cast_1/hlava_3/dil_2/par_105/odst_1/pism_a"/>
-		<Slovníky:datovaSada base_Class="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC" klíčové_slovo="řidičský průkaz;řidič" popis="Ukázková datová sada o řidičských průkazech." metoda_sbírání_pojmů="standard" je_zahrnuta_v_isvs="1234" poskytovatel="00007064" téma="GOVE" periodicita_aktualizace="CONT" časové_pokrytí_-_začátek="2024-01-01" kontaktní_bod_-_jméno="Ministerstvo dopravy" kontaktní_bod_-_email="podatelna@md.gov.cz" dokumentace="https://example.org/dokumentace/ridicske-prukazy" specifikace="https://example.org/specifikace/ridicske-prukazy" právní_předpis="https://e-sbirka.gov.cz/eli/cz/sb/2000/361" vstupní_stránka="https://example.org/ridicske-prukazy"/>
+		<Slovníky:datovaSada base_Class="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC" klíčové_slovo="řidičský průkaz;řidič" popis="Ukázková datová sada o řidičských průkazech." metoda_sbírání_pojmů="standard" je_zahrnuta_v_isvs="1234" poskytovatel="00007064" téma="GOVE" periodicita_aktualizace="CONT" časové_pokrytí_-_začátek="2024-01-01" kontaktní_bod_-_jméno="Ministerstvo dopravy" kontaktní_bod_-_email="podatelna@md.gov.cz" dokumentace="https://example.org/dokumentace/ridicske-prukazy" specifikace="https://example.org/specifikace/ridicske-prukazy" právní_předpis="https://e-sbirka.gov.cz/eli/cz/sb/2000/361" vstupní_stránka="https://example.org/ridicske-prukazy" identifikátor=""/>
 		<Slovníky:zpristupneniDatoveSady base_Association="EAID_806E70F9_CF73_40E3_B57D_4EE14112F017"/>
 		<Slovníky:tykaSePojmu base_Association="EAID_9A2C71BB_7807_ADB0_B974_C4525AA74EB4" _4._360_2023_-_typ_obsahu_údaje="Evidenční" _4._360_2023_-_způsob_sdílení_údaje="Veřejně přístupné" _4._360_2023_-_způsob_získání_údaje="Vlastní" />
 		<Slovníky:zpristupneniDatoveSady base_Association="EAID_B914A23E_3B84_CFE5_9DAD_FAFCCB0DABE0"/>
 		<Slovníky:tykaSePojmu base_Association="EAID_BC3EE6C3_A29C_2E8B_937B_C6DCA4612347" _4._360_2023_-_typ_obsahu_údaje="Evidenční" _4._360_2023_-_způsob_sdílení_údaje="Veřejně přístupné" _4._360_2023_-_způsob_získání_údaje="Vlastní" />
-		<Slovníky:distribuceDatovaSluzba base_Class="EAID_840D1F67_DBEA_9F72_807C_E2590298EBD1" přístupová_služba_-_přístupový_bod="https://example.org/api/ridicske-prukazy" přístupové_url="https://example.org/api/ridicske-prukazy" podmínky_užití_-_autorské_dílo="https://creativecommons.org/licenses/by/4.0/" přístupová_služba_-_dokumentace="https://example.org/api/dokumentace" podmínky_užití_-_autor="Ministerstvo dopravy" podmínky_užití_-_autor_databáze="Ministerstvo dopravy" podmínky_užití_-_databáze_jako_autorské_dílo="https://creativecommons.org/licenses/by/4.0/" podmínky_užití_-_databáze_chráněná_zvláštními_právy="https://creativecommons.org/publicdomain/zero/1.0/" právní_předpis="https://e-sbirka.gov.cz/eli/cz/sb/2000/361" přístupová_služba_-_popis_přístupového_bodu="https://example.org/api/popis" přístupová_služba_-_specifikace="https://example.org/api/openapi.json" typ_obsahu_sdílených_údajů="Evidenční" způsob_sdílení_údajů="Veřejně přístupné" způsob_získání_sdílených_údajů="Vlastní"/>
-		<Slovníky:distribuceSouborKeStazeni base_Class="EAID_9D480A35_857A_8C1E_8332_08C740760AF6" soubor_ke_stažení="https://example.org/ridicske-prukazy.csv" přístupové_url="https://example.org/ridicske-prukazy.csv" podmínky_užití_-_autorské_dílo="https://creativecommons.org/licenses/by/4.0/" formát="CSV" typ_média="text/csv" podmínky_užití_-_autor="Ministerstvo dopravy" podmínky_užití_-_autor_databáze="Ministerstvo dopravy" podmínky_užití_-_databáze_jako_autorské_dílo="https://creativecommons.org/licenses/by/4.0/" podmínky_užití_-_databáze_chráněná_zvláštními_právy="https://creativecommons.org/publicdomain/zero/1.0/" právní_předpis="https://e-sbirka.gov.cz/eli/cz/sb/2000/361" schéma="https://example.org/schema/ridicske-prukazy.csvw.json" typ_obsahu_sdílených_údajů="Evidenční" způsob_sdílení_údajů="Veřejně přístupné" způsob_získání_sdílených_údajů="Vlastní"/>
+		<Slovníky:distribuceDatovaSluzba base_Class="EAID_840D1F67_DBEA_9F72_807C_E2590298EBD1" přístupová_služba_-_přístupový_bod="https://example.org/api/ridicske-prukazy" přístupové_url="https://example.org/api/ridicske-prukazy" podmínky_užití_-_autorské_dílo="https://creativecommons.org/licenses/by/4.0/" přístupová_služba_-_dokumentace="https://example.org/api/dokumentace" podmínky_užití_-_autor="Ministerstvo dopravy" podmínky_užití_-_autor_databáze="Ministerstvo dopravy" podmínky_užití_-_databáze_jako_autorské_dílo="https://creativecommons.org/licenses/by/4.0/" podmínky_užití_-_databáze_chráněná_zvláštními_právy="https://creativecommons.org/publicdomain/zero/1.0/" právní_předpis="https://e-sbirka.gov.cz/eli/cz/sb/2000/361" přístupová_služba_-_popis_přístupového_bodu="https://example.org/api/popis" přístupová_služba_-_specifikace="https://example.org/api/openapi.json" typ_obsahu_sdílených_údajů="Evidenční" způsob_sdílení_údajů="Veřejně přístupné" způsob_získání_sdílených_údajů="Vlastní" identifikátor=""/>
+		<Slovníky:distribuceSouborKeStazeni base_Class="EAID_9D480A35_857A_8C1E_8332_08C740760AF6" soubor_ke_stažení="https://example.org/ridicske-prukazy.csv" přístupové_url="https://example.org/ridicske-prukazy.csv" podmínky_užití_-_autorské_dílo="https://creativecommons.org/licenses/by/4.0/" formát="CSV" typ_média="text/csv" podmínky_užití_-_autor="Ministerstvo dopravy" podmínky_užití_-_autor_databáze="Ministerstvo dopravy" podmínky_užití_-_databáze_jako_autorské_dílo="https://creativecommons.org/licenses/by/4.0/" podmínky_užití_-_databáze_chráněná_zvláštními_právy="https://creativecommons.org/publicdomain/zero/1.0/" právní_předpis="https://e-sbirka.gov.cz/eli/cz/sb/2000/361" schéma="https://example.org/schema/ridicske-prukazy.csvw.json" typ_obsahu_sdílených_údajů="Evidenční" způsob_sdílení_údajů="Veřejně přístupné" způsob_získání_sdílených_údajů="Vlastní" identifikátor=""/>
 		<Slovníky:typSubjektu base_Class="EAID_998C944B_9169_8F1E_B68E_9037BCE1151B" _1._základ_-_definice="účastník provozu na pozemních komunikacích,který řídí motorové nebo nemotorové vozidlo anebo tramvaj; řidičem je i jezdec na zvířeti" _1._základ_-_popis="Řidič je tedy i cyklista,nejen řidič motorových vozidel – neváže se na něj nutně řidičské oprávnění." identifikátor="https://data.dia.gov.cz/příkladový-slovník-z-metodiky-popisu-dat/pojem/řidič" _1._základ_-_zdroj="https://e-sbirka.gov.cz/eli/cz/sb/2000/361/2024-04-01/dokument/norma/cast_1/hlava_1/par_2/pism_d"/>
 		<Slovníky:typVztahu base_Association="EAID_874C9973_EE49_074F_9A4A_9783E82DFF80"/>
 		<Slovníky:typSubjektu base_Class="EAID_B2FA6F99_E1FD_6FA0_A57E_F816BAC536BF" _1._základ_-_definice="Registr řidičů obsahuje a) osobní údaje o řidiči motorového vozidla uvedené v řidičském průkazu a v mezinárodním řidičském průkazu,včetně digitalizované fotografie a digitalizovaného podpisu řidiče" identifikátor="https://data.dia.gov.cz/příkladový-slovník-z-metodiky-popisu-dat/pojem/řidič-evidovaný-v-registru-řidičů" _1._základ_-_zdroj="https://e-sbirka.gov.cz/eli/cz/sb/2000/361/2024-07-01/dokument/norma/cast_1/hlava_4/par_119/odst_2/pism_a"/>
@@ -201,7 +201,6 @@
 				<code gentype="Java"/>
 				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
 				<tags>
-					<tag xmi:id="EAID_4AB373B7_918D_d091_9DB8_8B56E5D0539D" name="adresa lokálního katalogu dat, ve kterém bude slovník registrován" value="https://data.dia.gov.cz/" modelElement="EAID_842AFC0C_7020_E3B8_952D_7A5247F840C6"/>
 					<tag xmi:id="EAID_082980EB_E9C1_d1e9_8AF7_073F5BB6F2D5" name="popis slovníku" value="Ukázkový slovník zákona o silničním provozu z metodiky. Jedná se o příklad popisu; není garantován soulad tohoto slovníku s aktuálními zákony a jinými zdroji z této oblasti." modelElement="EAID_842AFC0C_7020_E3B8_952D_7A5247F840C6"/>
 				</tags>
 				<xrefs value="$XREFPROP=$XID={F40C6960-1A33-46cb-A64B-85CF368AD4BD}$XID;$NAM=Stereotypes$NAM;$TYP=element property$TYP;$VIS=Public$VIS;$PAR=0$PAR;$DES=@STEREO;Name=slovnikyPackage;FQName=Slovníky::slovnikyPackage;@ENDSTEREO;$DES;$CLT={842AFC0C-7020-E3B8-952D-7A5247F840C6}$CLT;$ENDXREF;"/>
@@ -380,6 +379,7 @@
 				<code gentype="Java"/>
 				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
 				<tags>
+					<tag xmi:id="EAID_5F3C3DAD_8F50_168f_B8F2_1044629B3B85" name="identifikátor" modelElement="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC"/>
 					<tag xmi:id="EAID_3D11F3D0_80B3_d580_A550_E7FCE13C6DCA" name="dokumentace" value="https://example.org/dokumentace/ridicske-prukazy" modelElement="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC"/>
 					<tag xmi:id="EAID_8326A097_701A_5470_BB16_266872FC2E4E" name="je zahrnuta v isvs" value="1234" modelElement="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC"/>
 					<tag xmi:id="EAID_54644C52_9DF5_3e9d_83CD_F6D0F6958187" name="klíčové slovo" value="řidičský průkaz;řidič" modelElement="EAID_AE5907DD_A41F_0FBD_8A86_BFD51D55A3CC"/>
@@ -413,6 +413,7 @@
 				<code gentype="Java"/>
 				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
 				<tags>
+					<tag xmi:id="EAID_5F3C3DAD_22B6_7622_8867_3B85573CE077" name="identifikátor" modelElement="EAID_840D1F67_DBEA_9F72_807C_E2590298EBD1"/>
 					<tag xmi:id="EAID_A1FDBD24_5C4D_885c_BEAD_77B143B47ADE" name="podmínky užití - autor" value="Ministerstvo dopravy" modelElement="EAID_840D1F67_DBEA_9F72_807C_E2590298EBD1"/>
 					<tag xmi:id="EAID_A7004F00_0C49_9f0c_8F27_D73D22FF0B31" name="podmínky užití - autor databáze" value="Ministerstvo dopravy" modelElement="EAID_840D1F67_DBEA_9F72_807C_E2590298EBD1"/>
 					<tag xmi:id="EAID_001485F7_3E20_bc3e_890A_7E9DD0BC3F41" name="podmínky užití - autorské dílo" value="https://creativecommons.org/licenses/by/4.0/" modelElement="EAID_840D1F67_DBEA_9F72_807C_E2590298EBD1"/>
@@ -443,6 +444,7 @@
 				<code gentype="Java"/>
 				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
 				<tags>
+					<tag xmi:id="EAID_5F3C3DAD_B04E_ccb0_9283_599E3CFA48F0" name="identifikátor" modelElement="EAID_9D480A35_857A_8C1E_8332_08C740760AF6"/>
 					<tag xmi:id="EAID_F6074069_D62A_0fd6_8107_9C5D9685FF66" name="formát" value="CSV" modelElement="EAID_9D480A35_857A_8C1E_8332_08C740760AF6"/>
 					<tag xmi:id="EAID_A1FDBD24_B4E5_d3b4_8EFC_384DD52CD0D2" name="podmínky užití - autor" value="Ministerstvo dopravy" modelElement="EAID_9D480A35_857A_8C1E_8332_08C740760AF6"/>
 					<tag xmi:id="EAID_A7004F00_8FE1_738f_B4A6_091CD0A9BAD9" name="podmínky užití - autor databáze" value="Ministerstvo dopravy" modelElement="EAID_9D480A35_857A_8C1E_8332_08C740760AF6"/>
@@ -1185,9 +1187,6 @@
 					<ownedAttribute xmi:type="uml:Property" xmi:id="slovnikyPackage-base_Package" name="base_Package" association="Package_slovnikyPackage">
 						<type href="http://schema.omg.org/spec/UML/2.1/Package"/>
 					</ownedAttribute>
-					<ownedAttribute xmi:type="uml:Property" xmi:id="slovnikyPackage-adresa lokálního katalogu dat, ve kterém bude slovník registrován" name="adresa lokálního katalogu dat, ve kterém bude slovník registrován">
-						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
-					</ownedAttribute>
 					<ownedAttribute xmi:type="uml:Property" xmi:id="slovnikyPackage-popis slovníku" name="popis slovníku">
 						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
 					</ownedAttribute>
@@ -1223,6 +1222,9 @@
 				<packagedElement xmi:type="uml:Stereotype" xmi:id="distribuceDatovaSluzba" name="distribuceDatovaSluzba">
 					<ownedAttribute xmi:type="uml:Property" xmi:id="distribuceDatovaSluzba-base_Class" name="base_Class" association="Class_distribuceDatovaSluzba">
 						<type href="http://schema.omg.org/spec/UML/2.1/Class"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="distribuceDatovaSluzba-identifikátor" name="identifikátor">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
 					</ownedAttribute>
 					<ownedAttribute xmi:type="uml:Property" xmi:id="distribuceDatovaSluzba-podmínky užití - osobní údaje" name="podmínky užití - osobní údaje">
 						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
@@ -1418,6 +1420,9 @@
 					<ownedAttribute xmi:type="uml:Property" xmi:id="datovaSada-base_Class" name="base_Class" association="Class_datovaSada">
 						<type href="http://schema.omg.org/spec/UML/2.1/Class"/>
 					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="datovaSada-identifikátor" name="identifikátor">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
 					<ownedAttribute xmi:type="uml:Property" xmi:id="datovaSada-časové pokrytí - konec" name="časové pokrytí - konec">
 						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
 					</ownedAttribute>
@@ -1514,6 +1519,9 @@
 				<packagedElement xmi:type="uml:Stereotype" xmi:id="distribuceSouborKeStazeni" name="distribuceSouborKeStazeni">
 					<ownedAttribute xmi:type="uml:Property" xmi:id="distribuceSouborKeStazeni-base_Class" name="base_Class" association="Class_distribuceSouborKeStazeni">
 						<type href="http://schema.omg.org/spec/UML/2.1/Class"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="distribuceSouborKeStazeni-identifikátor" name="identifikátor">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
 					</ownedAttribute>
 					<ownedAttribute xmi:type="uml:Property" xmi:id="distribuceSouborKeStazeni-podmínky užití - osobní údaje" name="podmínky užití - osobní údaje">
 						<type href="http://schema.omg.org/spec/UML/2.1/String"/>

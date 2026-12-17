@@ -10,7 +10,6 @@
 					</Apply>
 				</AppliesTo>
 				<TaggedValues>
-					<Tag name="adresa lokálního katalogu dat, ve kterém bude slovník registrován" type="String" description="" unit="" values="" default=""/>
 					<Tag name="popis slovníku" type="String" description="" unit="" values="" default=""/>
 				</TaggedValues>
 			</Stereotype>
@@ -114,6 +113,7 @@
 					<Apply type="Class"/>
 				</AppliesTo>
 				<TaggedValues>
+					<Tag name="identifikátor" type="String" description="" unit="" values="" default=""/>
 					<Tag name="metoda sbírání pojmů" type="enumeration" description="" unit="" values="podrobně,standard,agresivně" default=""/>
 					<Tag name="popis" type="String" description="" unit="" values="" default=""/>
 					<Tag name="poskytovatel" type="String" description="" unit="" values="" default=""/>
@@ -137,6 +137,7 @@
 					<Apply type="Class"/>
 				</AppliesTo>
 				<TaggedValues>
+					<Tag name="identifikátor" type="String" description="" unit="" values="" default=""/>
 					<Tag name="přístupové url" type="String" description="" unit="" values="" default=""/>
 					<Tag name="právní předpis" type="String" description="" unit="" values="" default=""/>
 					<Tag name="4. 360/2023 - způsob získání údaje" type="enumeration" description="" unit="" values="Základních registrů,Jiných agend,Vlastní,Provozní" default=""/>
@@ -161,6 +162,7 @@
 					<Apply type="Class"/>
 				</AppliesTo>
 				<TaggedValues>
+					<Tag name="identifikátor" type="String" description="" unit="" values="" default=""/>
 					<Tag name="přístupové url" type="String" description="" unit="" values="" default=""/>
 					<Tag name="právní předpis" type="String" description="" unit="" values="" default=""/>
 					<Tag name="4. 360/2023 - způsob získání údaje" type="enumeration" description="" unit="" values="Základních registrů,Jiných agend,Vlastní,Provozní" default=""/>

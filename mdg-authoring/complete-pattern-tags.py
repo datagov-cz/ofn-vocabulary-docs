@@ -103,7 +103,7 @@ def main():
                 bound_count += 1
         count += 1
     assert count == 16, count
-    assert bound_count == 72, bound_count
+    assert bound_count == 75, bound_count
     ids = [node.get('{' + ns['xmi'] + '}id') for node in root.iter('tag')]
     assert len(ids) == len(set(ids)), 'Duplicate XMI identifiers'
     PATH.write_bytes(text.encode('utf-8'))
